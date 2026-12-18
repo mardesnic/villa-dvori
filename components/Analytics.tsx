@@ -49,18 +49,28 @@ const bannerVisible = () => settingsOpen || readConsent() === null;
  * from Google before that, and a visitor who declines is not counted.
  */
 function loadGoogleAnalytics() {
-  if (window.gtag || !isLiveSite()) return;
+  if (!isLiveSite()) return;
+  // Re-accepting after a decline in the same visit: turn reporting back on.
+  (window as unknown as Record<string, unknown>)[
+    `ga-disable-${GA_MEASUREMENT_ID}`
+  ] = false;
+  if (window.gtag) {
+    window.gtag('consent', 'update', { analytics_storage: 'granted' });
+    return;
+  }
   window.dataLayer = window.dataLayer || [];
   // gtag must push the `arguments` object, not an array.
   window.gtag = function gtag() {
     // eslint-disable-next-line prefer-rest-params
     window.dataLayer!.push(arguments);
   };
+  // The banner asks only about Google Analytics, so advertising storage and
+  // signals stay off. Change the banner text before granting them.
   window.gtag('consent', 'default', {
     analytics_storage: 'granted',
-    ad_storage: 'granted',
-    ad_user_data: 'granted',
-    ad_personalization: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
   });
   window.gtag('js', new Date());
   window.gtag('config', GA_MEASUREMENT_ID);
@@ -122,13 +132,12 @@ export default function Analytics() {
     if (consent === 'granted') {
       loadGoogleAnalytics();
     } else if (window.gtag) {
-      // Withdrawn after an earlier accept: stop sending and drop GA cookies.
-      window.gtag('consent', 'update', {
-        analytics_storage: 'denied',
-        ad_storage: 'denied',
-        ad_user_data: 'denied',
-        ad_personalization: 'denied',
-      });
+      // Withdrawn after an earlier accept: stop all hits (not only cookies)
+      // and drop GA cookies.
+      (window as unknown as Record<string, unknown>)[
+        `ga-disable-${GA_MEASUREMENT_ID}`
+      ] = true;
+      window.gtag('consent', 'update', { analytics_storage: 'denied' });
       document.cookie.split(';').forEach(c => {
         const name = c.split('=')[0].trim();
         if (name.startsWith('_ga')) {
