@@ -90,9 +90,9 @@ export default function Hero() {
             </p>
             <Button
               variant='ghost'
-              onClick={() => document.getElementById('intro')?.scrollIntoView({ behavior: 'smooth' })}
+              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
             >
-              {t('learnMore')}
+              {t('sendInquiry')}
             </Button>
           </div>
         </div>
