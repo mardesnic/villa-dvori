@@ -51,6 +51,17 @@ function isOffSeason(date: Date): boolean {
   return m < 4 || m > 8;
 }
 
+/** Months from `today` to the first day that is in season and not booked. */
+function firstFreeOffset(today: Date, ranges: BookedRange[], maxOffset: number): number {
+  const last = new Date(today.getFullYear(), today.getMonth() + maxOffset + 1, 0);
+  for (const d = new Date(today); d <= last; d.setDate(d.getDate() + 1)) {
+    if (!isOffSeason(d) && !isBooked(d, ranges)) {
+      return (d.getFullYear() - today.getFullYear()) * 12 + d.getMonth() - today.getMonth();
+    }
+  }
+  return 0;
+}
+
 function MonthCalendar({
   year,
   month,
@@ -171,7 +182,6 @@ export default function AvailabilityCalendar({
   generated: string;
 }) {
   const MAX_OFFSET = 23;
-  const [offset, setOffset] = useState(0);
   const t = useTranslations('contact');
   const locale = useLocale();
 
@@ -179,6 +189,11 @@ export default function AvailabilityCalendar({
   today.setHours(0, 0, 0, 0);
 
   const effectiveBooked = mergeRanges(booked);
+
+  // Open on the month of the first bookable day, not on months that are all
+  // off-season or booked; earlier months are not shown.
+  const [minOffset] = useState(() => firstFreeOffset(today, effectiveBooked, MAX_OFFSET));
+  const [offset, setOffset] = useState(minOffset);
 
   // Mon 1 Jan 2024 is a Monday — use as anchor to get Mon–Sun short names
   const dayNames = Array.from(
@@ -203,16 +218,16 @@ export default function AvailabilityCalendar({
         }}
       >
         <button
-          onClick={() => setOffset(o => Math.max(0, o - 1))}
-          disabled={offset === 0}
+          onClick={() => setOffset(o => Math.max(minOffset, o - 1))}
+          disabled={offset <= minOffset}
           aria-label='Previous month'
           style={{
             background: 'none',
             border: 'none',
-            cursor: offset === 0 ? 'default' : 'pointer',
+            cursor: offset <= minOffset ? 'default' : 'pointer',
             fontSize: '2rem',
             fontWeight: 700,
-            color: offset === 0 ? '#ccc' : '#555',
+            color: offset <= minOffset ? '#ccc' : '#555',
             padding: '0 8px',
             lineHeight: 1,
           }}

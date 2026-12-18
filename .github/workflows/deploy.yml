@@ -43,8 +43,15 @@ jobs:
           git add data/availability.json
           git diff --staged --quiet || git commit -m "chore: update availability [skip ci]" && git push
 
+      # A broken translation or page stops the deploy; the live site stays as it was.
+      - name: Static checks
+        run: npm test
+
       - name: Build
         run: npm run build
+
+      - name: Check built pages
+        run: npm run test:build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

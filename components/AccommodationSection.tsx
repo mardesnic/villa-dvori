@@ -41,6 +41,14 @@ export default async function AccommodationSection() {
           <p className='mt-3' style={{ lineHeight: 1.8 }}>
             {t('p2')}
           </p>
+          <p
+            className='font-garamond mt-4 mb-0'
+            style={{ fontSize: '1.35rem', fontStyle: 'italic', lineHeight: 1.4, color: '#555' }}
+          >
+            {t('slogan')}
+            <br />
+            <span style={{ fontSize: '0.85em', color: '#888' }}>{t('sloganSub')}</span>
+          </p>
         </div>
 
         <div className='col-md-4 offset-md-1'>
