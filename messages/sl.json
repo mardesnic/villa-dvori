@@ -16,16 +16,20 @@
   "accommodation": {
     "heading": "VILLA DVORI",
     "subheading": "Mediteranska hiša za 12 oseb",
-    "p1": "Želite uživati v pogledu na more iz ogrevanega bazena, obdanega s čudovitimi mediteranskimi vrtovi? Vila je sestavljena iz treh samostojnih bivalnih enot, od katerih ima vsaka dve spalnici, kopalnico in dnevno sobo. Na voljo je tudi prostoren, popolnoma opremljen kuhinjski in jedilni prostor z lastno, pripadajočo kopalnico.",
-    "p2": "Zasnovana je bila z željo ustvariti popoln prostor za več družin ali skupine prijateljev, ki želijo preživeti kakovosten čas skupaj, a hkrati ohraniti popolno zasebnost in svoj osebni prostor. Vse bivalne enote so opremljene s televizorjem, Wi-Fi povezavo in klimatsko napravo.",
+    "p1": "Villa Dvori je zasebna mediteranska počitniška vila s pogledom na morje za do 12 gostov v očarljivi ribiški vasici Podobuče na polotoku Pelješac, le 5 minut hoje od mirnega zaliva s plažo in kristalno čistim morjem.",
+    "p2": "Idealna je za tri družine ali skupino prijateljev: ponuja tri samostojne apartmaje z dvema spalnicama, skupno popolnoma opremljeno kuhinjo, zasebni ogrevani bazen, prostorne terase in mediteranski vrt. Celotno posestvo se oddaja le eni skupini – skupaj, pa vendar vsak s svojo zasebnostjo. Vsak apartma ima televizor, Wi-Fi in klimatsko napravo.",
     "detailsLabel": "Podrobnosti nastanitve",
     "details": {
       "accommodates": "KAPACITETA",
       "rooms": "SOBE",
-      "beds": "ZAKONSKE POSTELJE (KING SIZE)",
+      "beds": "ZAKONSKE POSTELJE",
+      "singleBeds": "ENOJNE POSTELJE",
       "bathrooms": "KOPALNICE",
       "ac": "KLIMATSKA NAPRAVA",
       "wifi": "WI-FI",
+      "beach": "PLAŽA PEŠ",
+      "parking": "BREZPLAČNO PARKIRIŠČE",
+      "pets": "HIŠNI LJUBLJENČKI (NAJV. 1)",
       "minStay": "MIN. BIVANJE",
       "arrival": "PRIHOD",
       "area": "SKUPNA POVRŠINA"
@@ -38,7 +42,7 @@
   "location": {
     "heading": "LOKACIJA",
     "subtitle": "Podobuče, Pelješac, Hrvaška",
-    "description": "Podobuče je mirna ribiška vasica na polotoku Pelješac, ki se ponaša z dvema odličnima restavracijama, kristalno čistim morjem in čudovito sproščenim tempom življenja. Od tod se lahko s taksijem z ladjico enostavno odpravite na otok Korčulo, raziščete jezera in gozdove v Nacionalnem parku Mljet, poskusite vrhunska pelješka vina s položaja Dingač ali pa se z avtomobilom odpeljete na slikovit enodnevni izlet v Dubrovnik in raziščete zgodovinsko staro mestno jedro.",
+    "description": "Podobuče je mirna ribiška vasica na polotoku Pelješac, ki se ponaša z dvema odličnima restavracijama, kristalno čistim morjem in čudovito sproščenim tempom življenja. Od tod se lahko s taksijem z ladjico enostavno odpravite na otok Korčulo, raziščete jezera in gozdove v Nacionalnem parku Mljet, poskusite vrhunska pelješka vina s položaja Dingač ali pa se z avtomobilom odpeljete na slikovit enodnevni izlet v Dubrovnik in raziščete zgodovinsko staro mestno jedro. V kraju Podobuče ni trgovine – najbližje trgovine so v Orebiću, 9 km stran. Za ribjo večerjo v lokalni restavraciji je najbolje rezervirati vnaprej; z veseljem vam rezerviramo mizo ali organiziramo izlet z ladjo z domačim kapitanom.",
     "destinations": {
       "podobuce": {
         "name": "Podobuče",
@@ -73,6 +77,7 @@
     "heading": "KONTAKTIRAJTE NAS",
     "subtitle": "Pošljite nam povpraševanje in z velikim veseljem vam bomo pripravili našo najboljšo personalizirano ponudbo",
     "airbnbText": "Na voljo tudi na platformi",
+    "whatsappMessage": "Pozdravljeni, pišem glede bivanja v Villi Dvori.",
     "availabilityLabel": "Razpoložljivost",
     "calendarBooked": "zasedeno",
     "calendarAvailable": "prosto",
@@ -85,13 +90,14 @@
       "Villa Dvori se oddaja izključno po sistemu od sobote do sobote.",
       "Vila lahko sprejme največ 12 oseb, vključno z otroki in dojenčki.",
       "Ob rezervaciji je potrebno vplačati akontacijo v višini 25 % celotnega zneska najema.",
-      "Prijava je mogoča od 16:00, odjava pa do 10:00."
+      "Prijava je mogoča od 16:00, odjava pa do 10:00.",
+      "Nočni mir velja od 23:00 do 7:00."
     ]
   },
   "pages": {
     "home": {
-      "title": "Villa Dvori | Mediteranska hiša za 12 oseb | Pelješac, Hrvaška",
-      "description": "Villa Dvori — luksuzna počitniška vila v kraju Podobuče, Pelješac, Hrvaška. Ogrevan bazen, mediteranski vrtovi in čudovit pogled na morje. Udobje za do 12 gostov.",
+      "title": "Villa Dvori | Zasebna vila z bazenom za 12 oseb | Pelješac, Hrvaška",
+      "description": "Zasebna počitniška vila v kraju Podobuče, Pelješac, Hrvaška: trije samostojni apartmaji, šest spalnic, ogrevan zasebni bazen in mediteranski vrt. Idealna za 12 gostov.",
       "exteriorTitle": "Zunanji prostori",
       "exteriorSubtitle": "Vrtovi, bazen, terase in panoramski razgled na Jadran",
       "interiorTitle": "Notranji prostori",
@@ -152,7 +158,8 @@
     "headingItalic": "Tri stanovanja,",
     "headingStrong": "ENA SAMA VILA",
     "p1": "Nastanitev sestavljajo tri neodvisna stanovanja, od katerih vsako ponuja dve spalnici, dnevno sobo, zasebno kopalnico in ločeno stranišče — kar zagotavlja maksimalno udobje in zasebnost za vsako skupino.",
-    "p2": "Skupni prostori vključujejo prostorno, popolnoma opremljeno kuhinjo z žarom, ki bo prebudila vaš kulinarični navdih, prostrane terase z dvema mizama za obedovanje in udobnimi zunanjimi naslanjači ter teraso, namenjeno namiznemu tenisu. Ogrevani bazen z dvema predeloma za sončenje je ugnezden v bujen mediteranski vrt, v katerem kraljuje visoka palma.",
+    "p2": "Skupni prostori vključujejo prostorno, popolnoma opremljeno kuhinjo z žarom, ki bo prebudila vaš kulinarični navdih, prostrane terase z dvema mizama za obedovanje in udobnimi zunanjimi naslanjači ter teraso, namenjeno namiznemu tenisu. Ogrevani bazen z dvema predeloma za sončenje je ugnezden v bujen mediteranski vrt z oljkami in tremi visokimi palmami.",
+    "p3": "Za družine z majhnimi otroki sta na zahtevo na voljo otroška posteljica in stolček za hranjenje, pa tudi otroške knjige, igrače in družabne igre. Vila ima tudi pralni stroj, pomivalni stroj, kamin, zunanjo prho in brezplačno parkirišče na posestvu. Dobrodošel je tudi en hišni ljubljenček.",
     "floorPlanAlt": "Tloris Ville Dvori"
   },
   "reviews": {
@@ -161,5 +168,12 @@
     "headingStrong": "NAŠI GOSTJE",
     "viewAll": "Preberite vsa mnenja",
     "viewOnGoogle": "Oglejte si vsa mnenja na Google Zemljevidih"
+  },
+  "cookies": {
+    "title": "Piškotki",
+    "text": "Uporabljamo piškotke Google Analytics, da vidimo, kako obiskovalci najdejo in uporabljajo našo stran. Brez vašega soglasja se ne zbira nič.",
+    "decline": "Zavrni",
+    "accept": "Sprejmi",
+    "settings": "Nastavitve piškotkov"
   }
 }

@@ -16,16 +16,20 @@
   "accommodation": {
     "heading": "VILLA DVORI",
     "subheading": "Mediteranska kuća za 12 osoba",
-    "p1": "Želite li uživati u pogledu na more iz grijanog bazena okruženog predivnim mediteranskim vrtovima? Vila se sastoji od tri neovisne stambene jedinice, od kojih svaka ima dvije spavaće sobe, kupaonicu i dnevni boravak. Vila također nudi prostranu, potpuno opremljenu kuhinju i blagovaonicu s vlastitom pripadajućom kupaonicom.",
-    "p2": "Osmišljena je s idejom da stvori savršen prostor za više obitelji ili grupe prijatelja koji žele provesti kvalitetno vrijeme zajedno, uz zadržavanje potpune privatnosti i osobnog prostora. Sve stambene jedinice opremljene su televizorom, Wi-Fi pristupom i klima-uređajem.",
+    "p1": "Villa Dvori privatna je mediteranska vila za odmor s pogledom na more, za do 12 gostiju, u šarmantnom ribarskom selu Podobuče na poluotoku Pelješcu, samo 5 minuta hoda od mirne uvale s plažom i kristalno čistim morem.",
+    "p2": "Idealna je za tri obitelji ili grupu prijatelja: nudi tri samostalna apartmana s po dvije spavaće sobe, zajedničku potpuno opremljenu kuhinju, grijani privatni bazen, prostrane terase i mediteranski vrt. Cijeli posjed iznajmljuje se samo jednoj grupi – zajedno, a opet svatko sa svojom privatnošću. Svaki apartman ima televizor, Wi-Fi i klima-uređaj.",
     "detailsLabel": "Detalji smještaja",
     "details": {
       "accommodates": "KAPACITET",
       "rooms": "SOBE",
       "beds": "BRAČNI KREVETI",
+      "singleBeds": "KREVETI ZA JEDNU OSOBU",
       "bathrooms": "KUPAONICE",
       "ac": "KLIMA-UREĐAJ",
       "wifi": "WI-FI",
+      "beach": "PLAŽA PJEŠICE",
+      "parking": "BESPLATAN PARKING",
+      "pets": "KUĆNI LJUBIMCI (MAKS. 1)",
       "minStay": "MIN. BORAVAK",
       "arrival": "DOLAZAK",
       "area": "UKUPNA POVRŠINA"
@@ -38,7 +42,7 @@
   "location": {
     "heading": "LOKACIJA",
     "subtitle": "Podobuče, Pelješac, Hrvatska",
-    "description": "Podobuče je mirno ribarsko selo na poluotoku Pelješcu koje se ponosi dvama restoranima, kristalno čistim morem i predivno opuštenim tempom života. Odavde možete brodskim taksijem lako stići do otoka Korčule, istražiti jezera i šume Nacionalnog parka Mljet, kušati čuvena pelješka vina s položaja Dingač ili se odvesti na slikovit izlet do Dubrovnika i provesti dan u povijesnoj staroj gradskoj jezgri.",
+    "description": "Podobuče je mirno ribarsko selo na poluotoku Pelješcu koje se ponosi dvama restoranima, kristalno čistim morem i predivno opuštenim tempom života. Odavde možete brodskim taksijem lako stići do otoka Korčule, istražiti jezera i šume Nacionalnog parka Mljet, kušati čuvena pelješka vina s položaja Dingač ili se odvesti na slikovit izlet do Dubrovnika i provesti dan u povijesnoj staroj gradskoj jezgri. U mjestu Podobuče nema trgovine, a najbliži supermarketi su u Orebiću, 9 km dalje. Za riblju večeru u lokalnom restoranu najbolje je rezervirati unaprijed, a mi ćemo vam rado rezervirati stol ili organizirati izlet brodom s lokalnim kapetanom.",
     "destinations": {
       "podobuce": {
         "name": "Podobuče",
@@ -73,6 +77,7 @@
     "heading": "KONTAKTIRAJTE NAS",
     "subtitle": "Pošaljite nam upit i bit će nam iznimno drago pripremiti našu najbolju personaliziranu ponudu za vas",
     "airbnbText": "Dostupno i na platformi",
+    "whatsappMessage": "Pozdrav, javljam se u vezi boravka u Villi Dvori.",
     "availabilityLabel": "Dostupnost",
     "calendarBooked": "rezervirano",
     "calendarAvailable": "slobodno",
@@ -85,13 +90,14 @@
       "Villa Dvori iznajmljuje se isključivo od subote do subote.",
       "Vila može primiti najviše 12 gostiju, uključujući djecu i dojenčad.",
       "Prilikom rezervacije potrebno je uplatiti predujam u iznosu od 25% od ukupne cijene najma.",
-      "Prijava je od 16:00 sati, a odjava prije 10:00 sati."
+      "Prijava je od 16:00 sati, a odjava prije 10:00 sati.",
+      "Vrijeme mira je od 23:00 do 07:00 sati."
     ]
   },
   "pages": {
     "home": {
-      "title": "Villa Dvori | Mediteranska kuća za 12 osoba | Pelješac, Hrvatska",
-      "description": "Villa Dvori — luksuzna vila za odmor u mjestu Podobuče, Pelješac, Hrvatska. Grijani bazen, mediteranski vrtovi i predivan pogled na more. Smještaj za do 12 gostiju.",
+      "title": "Villa Dvori | Privatna vila s bazenom za 12 osoba | Pelješac, Hrvatska",
+      "description": "Privatna vila za odmor u mjestu Podobuče, Pelješac: tri samostalna apartmana, šest spavaćih soba, grijani privatni bazen i mediteranski vrt. Idealna za 12 gostiju.",
       "exteriorTitle": "Vanjski prostori",
       "exteriorSubtitle": "Vrtovi, bazen, terase i panoramski pogled na Jadran",
       "interiorTitle": "Unutarnji prostori",
@@ -152,7 +158,8 @@
     "headingItalic": "Tri apartmana,",
     "headingStrong": "JEDNA VILA",
     "p1": "Smještaj se sastoji od tri neovisna apartmana, a svaki nudi dvije spavaće sobe, dnevni boravak, privatnu kupaonicu i zaseban WC — pružajući maksimalnu udobnost i privatnost za svaku grupu.",
-    "p2": "Zajednički prostori obuhvaćaju prostranu, potpuno opremljenu kuhinju i roštilj koji će probuditi vašu kulinarsku kreativnost, raskošne terase s dva stola za objedovanje i udobnim vanjskim foteljama te terasu namijenjenu stolnom tenisu. Grijani bazen s dvama sunčalištima smješten je unutar bujnog mediteranskog vrta kojim dominira visoka palma.",
+    "p2": "Zajednički prostori obuhvaćaju prostranu, potpuno opremljenu kuhinju i roštilj koji će probuditi vašu kulinarsku kreativnost, raskošne terase s dva stola za objedovanje i udobnim vanjskim foteljama te terasu namijenjenu stolnom tenisu. Grijani bazen s dvama sunčalištima smješten je u bujnom mediteranskom vrtu s maslinama i tri velike palme.",
+    "p3": "Za obitelji s malom djecom na upit su dostupni dječji krevetić i hranilica, a tu su i dječje knjige, igračke i društvene igre. Vila ima i perilicu rublja, perilicu posuđa, kamin, vanjski tuš i besplatan parking na posjedu, a dobrodošao je i jedan kućni ljubimac.",
     "floorPlanAlt": "Tlocrt Ville Dvori"
   },
   "reviews": {
@@ -161,5 +168,12 @@
     "headingStrong": "KAŽU O NAMA",
     "viewAll": "Pročitajte sve recenzije",
     "viewOnGoogle": "Pogledajte sve recenzije na Google Mapsu"
+  },
+  "cookies": {
+    "title": "Kolačići",
+    "text": "Koristimo kolačiće Google Analyticsa kako bismo vidjeli kako posjetitelji pronalaze i koriste našu stranicu. Ništa se ne prikuplja dok ne prihvatite.",
+    "decline": "Odbij",
+    "accept": "Prihvati",
+    "settings": "Postavke kolačića"
   }
 }

@@ -16,16 +16,20 @@
   "accommodation": {
     "heading": "VILLA DVORI",
     "subheading": "Mediterranean house for 12",
-    "p1": "Would you like to enjoy a sea view from a heated swimming pool surrounded by beautiful Mediterranean gardens? The villa is composed of three independent residential units, each featuring two bedrooms, a bathroom, and a living room. It also includes a spacious, fully equipped kitchen and dining area with its own dedicated bathroom.",
-    "p2": "It was designed to create the perfect setting for multiple families or groups of friends who wish to spend quality time together while maintaining their own privacy and personal space. All units are equipped with a TV, Wi-Fi, and air conditioning.",
+    "p1": "Villa Dvori is a private Mediterranean holiday villa with sea views for up to 12 guests, set in the charming fishing village of Podobuče on the Pelješac peninsula, just a 5-minute walk from a quiet cove beach with crystal-clear water.",
+    "p2": "Ideal for three families or groups of friends, it offers three independent two-bedroom apartments, a shared fully equipped kitchen, a heated private pool, spacious terraces and a Mediterranean garden. The whole property is rented to one group only: together, yet each with your own privacy. Every apartment has a TV, Wi-Fi and air conditioning.",
     "detailsLabel": "Accommodation details",
     "details": {
       "accommodates": "ACCOMMODATES",
       "rooms": "ROOMS",
-      "beds": "KING-SIZE BEDS",
+      "beds": "DOUBLE BEDS",
+      "singleBeds": "SINGLE BEDS",
       "bathrooms": "BATHROOMS",
       "ac": "AIR CONDITIONING",
       "wifi": "WI-FI",
+      "beach": "BEACH ON FOOT",
+      "parking": "FREE PARKING",
+      "pets": "PETS (MAX. 1)",
       "minStay": "MIN. STAY",
       "arrival": "ARRIVAL",
       "area": "TOTAL AREA"
@@ -38,7 +42,7 @@
   "location": {
     "heading": "LOCATION",
     "subtitle": "Podobuče, Pelješac, Croatia",
-    "description": "Podobuče is a peaceful fishing village on the Pelješac peninsula — boasting two restaurants, crystal-clear water, and a wonderfully relaxed pace of life. From here, you can easily reach Korčula island by water taxi, explore the lakes and forests of Mljet National Park, sample the peninsula's famous Dingač wines, or take a scenic drive to Dubrovnik for a day in the historic Old Town.",
+    "description": "Podobuče is a peaceful fishing village on the Pelješac peninsula — boasting two restaurants, crystal-clear water, and a wonderfully relaxed pace of life. From here, you can easily reach Korčula island by water taxi, explore the lakes and forests of Mljet National Park, sample the peninsula's famous Dingač wines, or take a scenic drive to Dubrovnik for a day in the historic Old Town. There is no shop in Podobuče: the nearest supermarkets are in Orebić, 9 km away. For a fish dinner at a local restaurant it is best to book ahead, and we are happy to reserve a table for you or arrange a boat trip with a local captain.",
     "destinations": {
       "podobuce": {
         "name": "Podobuče",
@@ -73,6 +77,7 @@
     "heading": "CONTACT US",
     "subtitle": "Send us your inquiry and we will be delighted to prepare our best personalized offer for you",
     "airbnbText": "Also available on",
+    "whatsappMessage": "Hello, I'm writing about a stay at Villa Dvori.",
     "availabilityLabel": "Availability",
     "calendarBooked": "booked",
     "calendarAvailable": "available",
@@ -85,13 +90,14 @@
       "Villa Dvori is rented on a Saturday-to-Saturday basis.",
       "The villa accommodates a maximum of 12 guests, including children and infants.",
       "A booking deposit of 25% of the total rental price is required.",
-      "Check-in is from 16:00, check-out is before 10:00."
+      "Check-in is from 16:00, check-out is before 10:00.",
+      "Quiet hours are from 23:00 to 07:00."
     ]
   },
   "pages": {
     "home": {
-      "title": "Villa Dvori | Mediterranean House for 12 | Pelješac, Croatia",
-      "description": "Villa Dvori — a luxury holiday villa in Podobuče, Pelješac, Croatia. Heated pool, Mediterranean gardens, and stunning sea views. Sleeps up to 12 guests.",
+      "title": "Villa Dvori | Private Villa for 12 with Pool | Pelješac, Croatia",
+      "description": "Private holiday villa in Podobuče, Pelješac, Croatia: three independent apartments, six bedrooms, a heated private pool and a Mediterranean garden. Ideal for 12 guests.",
       "exteriorTitle": "Exterior Spaces",
       "exteriorSubtitle": "Gardens, pool, terraces & panoramic Adriatic views",
       "interiorTitle": "Interior Spaces",
@@ -152,7 +158,8 @@
     "headingItalic": "Three apartments,",
     "headingStrong": "ONE VILLA",
     "p1": "The accommodation comprises three independent apartments, each with two bedrooms, a living room, a private bathroom, and a separate toilet — offering comfort and privacy for every group.",
-    "p2": "Shared spaces include a spacious, fully equipped kitchen and barbecue area designed to inspire your culinary creativity, generous terraces with two dining tables and comfortable outdoor armchairs, and a terrace dedicated to table tennis. The heated pool is flanked by two sunbathing areas, set within a lush Mediterranean garden home to a towering palm tree.",
+    "p2": "Shared spaces include a spacious, fully equipped kitchen and barbecue area designed to inspire your culinary creativity, generous terraces with two dining tables and comfortable outdoor armchairs, and a terrace dedicated to table tennis. The heated pool is flanked by two sunbathing areas, set within a lush Mediterranean garden with olive trees and three tall palm trees.",
+    "p3": "Families with little ones will find a cot and a high chair on request, along with children's books, toys and board games. The villa also has a washing machine, a dishwasher, an indoor fireplace, an outdoor shower and free parking on the property, and one pet is welcome.",
     "floorPlanAlt": "Villa Dvori floor plan"
   },
   "reviews": {
@@ -161,5 +168,12 @@
     "headingStrong": "SAY ABOUT US",
     "viewAll": "Read all reviews",
     "viewOnGoogle": "See all reviews on Google Maps"
+  },
+  "cookies": {
+    "title": "Cookies",
+    "text": "We use Google Analytics cookies to see how visitors find and use our site. Nothing is collected unless you accept.",
+    "decline": "Decline",
+    "accept": "Accept",
+    "settings": "Cookie settings"
   }
 }

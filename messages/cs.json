@@ -16,16 +16,20 @@
   "accommodation": {
     "heading": "VILLA DVORI",
     "subheading": "Středomořský dům pro 12 osob",
-    "p1": "Chcete si užívat výhled na moře z vyhřívaného bazénu obklopeného krásnými středomořskými zahradami? Vila se skládá ze tří samostatných apartmánů, z nichž každý má dvě ložnice, koupelnu a obývací pokoj. Součástí je také prostorná, plně vybavená kuchyně s jídelnou a vlastní koupelnou.",
-    "p2": "Dům byl navržen tak, aby poskytoval ideální prostor pro více rodin nebo skupin přátel, kteří chtějí trávit čas společně, ale zároveň si chtějí zachovat své soukromí. Všechny jednotky jsou vybaveny televizí, Wi-Fi a klimatizací.",
+    "p1": "Villa Dvori je soukromá středomořská prázdninová vila s výhledem na moře pro až 12 hostů v půvabné rybářské vesnici Podobuče na poloostrově Pelješac, jen 5 minut chůze od klidné zátoky s pláží a křišťálově čistou vodou.",
+    "p2": "Je ideální pro tři rodiny nebo skupinu přátel: nabízí tři samostatné apartmány se dvěma ložnicemi, společnou plně vybavenou kuchyni, soukromý vyhřívaný bazén, prostorné terasy a středomořskou zahradu. Celý objekt se pronajímá vždy jen jedné skupině – spolu, a přesto každý se svým soukromím. Každý apartmán má televizi, Wi-Fi a klimatizaci.",
     "detailsLabel": "Podrobnosti o ubytování",
     "details": {
       "accommodates": "MAX. KAPACITA",
       "rooms": "POKOJE",
-      "beds": "MANŽELSKÉ POSTELE (KING SIZE)",
+      "beds": "MANŽELSKÉ POSTELE",
+      "singleBeds": "JEDNOLŮŽKA",
       "bathrooms": "KOUPELNY",
       "ac": "KLIMATIZACE",
       "wifi": "WI-FI",
+      "beach": "PLÁŽ PĚŠKY",
+      "parking": "PARKOVÁNÍ ZDARMA",
+      "pets": "DOMÁCÍ MAZLÍČCI (MAX. 1)",
       "minStay": "MIN. POBYT",
       "arrival": "PŘÍJEZD",
       "area": "CELKOVÁ PLOCHA"
@@ -38,7 +42,7 @@
   "location": {
     "heading": "LOKALITA",
     "subtitle": "Podobuče, Pelješac, Chorvatsko",
-    "description": "Podobuče je klidná rybářská vesnička na poloostrově Pelješac, která nabízí dvě restaurace, křišťálově čistou vodu a pohodové tempo života. Odtud se snadno dostanete lodí na ostrov Korčula, můžete prozkoumat jezera a lesy na Mljetu, ochutnat slavná pelješacká vína Dingač nebo zajet autem do Dubrovníku na jednodenní výlet do historického starého města.",
+    "description": "Podobuče je klidná rybářská vesnička na poloostrově Pelješac, která nabízí dvě restaurace, křišťálově čistou vodu a pohodové tempo života. Odtud se snadno dostanete lodí na ostrov Korčula, můžete prozkoumat jezera a lesy na Mljetu, ochutnat slavná pelješacká vína Dingač nebo zajet autem do Dubrovníku na jednodenní výlet do historického starého města. V Podobuče není obchod – nejbližší supermarkety jsou v Orebići, 9 km daleko. Na rybí večeři v místní restauraci je lepší rezervovat předem; rádi vám stůl zarezervujeme nebo domluvíme výlet lodí s místním kapitánem.",
     "destinations": {
       "podobuce": {
         "name": "Podobuče",
@@ -73,6 +77,7 @@
     "heading": "KONTAKTUJTE NÁS",
     "subtitle": "Zašlete nám poptávku a my vám rádi připravíme naši nejlepší nabídku na míru",
     "airbnbText": "Najdete nás také na platformě",
+    "whatsappMessage": "Dobrý den, píšu ohledně pobytu ve Ville Dvori.",
     "rulesLabel": "Domovní řád",
     "rules": [
       "Villa Dvori se pronajímá pouze jako celý objekt.",
@@ -80,13 +85,19 @@
       "Villa Dvori se pronajímá v cyklech od soboty do soboty.",
       "Kapacita vily je maximálně 12 osob, včetně dětí a kojenců.",
       "Záloha při rezervaci činí 25 % z celkové ceny pronájmu.",
-      "Příjezd je možný po 16:00, odjezd do 10:00."
-    ]
+      "Příjezd je možný po 16:00, odjezd do 10:00.",
+      "Noční klid je od 23:00 do 7:00."
+    ],
+    "availabilityLabel": "Dostupnost",
+    "calendarBooked": "obsazeno",
+    "calendarAvailable": "volno",
+    "calendarArrivalDay": "Sobota — den příjezdu",
+    "calendarUpdated": "Aktualizováno"
   },
   "pages": {
     "home": {
-      "title": "Villa Dvori | Středomořský dům pro 12 osob | Pelješac, Chorvatsko",
-      "description": "Villa Dvori — luxusní prázdninová vila v letovisku Podobuče na poloostrově Pelješac. Vyhřívaný bazén, středomořské zahrady, výhled na moře. Kapacita až 12 hostů.",
+      "title": "Villa Dvori | Soukromá vila s bazénem pro 12 osob | Pelješac, Chorvatsko",
+      "description": "Soukromá prázdninová vila v letovisku Podobuče na Pelješaci: tři samostatné apartmány, šest ložnic, vyhřívaný soukromý bazén a středomořská zahrada. Ideální pro 12 hostů.",
       "exteriorTitle": "Venkovní prostory",
       "exteriorSubtitle": "Zahrady, bazén, terasy a panoramatický výhled na Jadran",
       "interiorTitle": "Vnitřní prostory",
@@ -147,7 +158,8 @@
     "headingItalic": "Tři apartmány,",
     "headingStrong": "JEDNA VILA",
     "p1": "Ubytování se skládá ze tří nezávislých apartmánů, z nichž každý má dvě ložnice, obývací pokoj, soukromou koupelnu a samostatné WC — pro maximální pohodlí a soukromí každé skupiny.",
-    "p2": "Společné prostory zahrnují prostornou, plně vybavenou kuchyni s grilem, která probudí vaši kulinářskou kreativitu, velkorysé terasy se dvěma jídelními stoly a pohodlným venkovním posezením a také terasu se stolním tenisem. Vyhřívaný bazén se dvěma zónami na opalování je obklopen bujnou středomořskou zahradou, které dominuje vzrostlá palma.",
+    "p2": "Společné prostory zahrnují prostornou, plně vybavenou kuchyni s grilem, která probudí vaši kulinářskou kreativitu, velkorysé terasy se dvěma jídelními stoly a pohodlným venkovním posezením a také terasu se stolním tenisem. Vyhřívaný bazén se dvěma zónami na opalování je obklopen bujnou středomořskou zahradou s olivovníky a třemi vzrostlými palmami.",
+    "p3": "Pro rodiny s malými dětmi je na vyžádání k dispozici dětská postýlka a jídelní židlička a také dětské knížky, hračky a společenské hry. Vila má rovněž pračku, myčku nádobí, krb, venkovní sprchu a bezplatné parkování přímo na pozemku. Vítán je i jeden domácí mazlíček.",
     "floorPlanAlt": "Půdorys Villy Dvori"
   },
   "reviews": {
@@ -156,5 +168,12 @@
     "headingStrong": "NAŠI HOSTÉ",
     "viewAll": "Číst všechny recenze",
     "viewOnGoogle": "Zobrazit všechny recenze na Google Maps"
+  },
+  "cookies": {
+    "title": "Cookies",
+    "text": "Používáme cookies Google Analytics, abychom viděli, jak návštěvníci náš web nacházejí a používají. Bez vašeho souhlasu se nic neshromažďuje.",
+    "decline": "Odmítnout",
+    "accept": "Přijmout",
+    "settings": "Nastavení cookies"
   }
 }

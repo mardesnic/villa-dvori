@@ -200,3 +200,89 @@ body {
     grid-row: 2;
   }
 }
+
+/* WhatsApp button fixed to the bottom-right corner of every page.
+   Sits below the lightbox (z-index 9999) so it never covers an open photo. */
+.whatsapp-float {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 900;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.whatsapp-float:hover,
+.whatsapp-float:focus-visible {
+  color: #fff;
+  transform: scale(1.06);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+@media (max-width: 575.98px) {
+  .whatsapp-float {
+    right: 1rem;
+    bottom: 1rem;
+    width: 52px;
+    height: 52px;
+  }
+}
+
+/* Cookie consent banner (components/Analytics.tsx). Sits above the WhatsApp
+   button (z-index 900) and leaves the right corner free for it on desktop. */
+.cookie-banner {
+  position: fixed;
+  left: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 950;
+  max-width: 420px;
+  background: #fff;
+  color: #444;
+  border: 1px solid #d8d5cf;
+  border-radius: 4px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
+  padding: 1rem 1.25rem;
+}
+.cookie-banner__text {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin-bottom: 0.75rem;
+}
+.cookie-banner__actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+.cookie-banner__actions .btn-villa {
+  padding: 0.5rem 1.2rem;
+}
+@media (max-width: 575.98px) {
+  .cookie-banner {
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: 0.75rem;
+    max-width: none;
+  }
+  .cookie-banner__actions .btn-villa {
+    flex: 1;
+    text-align: center;
+  }
+}
+
+.footer-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}

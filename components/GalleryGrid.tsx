@@ -54,7 +54,7 @@ export default function GalleryGrid({
 
   const slides = images.map(img => ({ src: img.src, alt: img.alt }));
 
-  const SectionHeader = () =>
+  const sectionHeader =
     title || subtitle ? (
       <div className='mb-3'>
         {title && <p className='section-label'>{title}</p>}
@@ -69,7 +69,7 @@ export default function GalleryGrid({
   if (layout === 'exterior') {
     return (
       <div className='container-fluid px-3 px-md-4'>
-        <SectionHeader />
+        {sectionHeader}
         <div className='exterior-grid'>
           <button
             className='gallery-btn exterior-grid-main'
@@ -119,7 +119,7 @@ export default function GalleryGrid({
   if (layout === 'interior') {
     return (
       <div className='container-fluid px-3 px-md-4'>
-        <SectionHeader />
+        {sectionHeader}
         <div className='interior-grid'>
           <div className='interior-grid-rest'>
             {images.slice(1, 5).map((img, i) => (
@@ -168,7 +168,7 @@ export default function GalleryGrid({
 
   return (
     <div className='container-fluid px-3 px-md-4'>
-      <SectionHeader />
+      {sectionHeader}
       <div className='row g-2'>
         {images.map((img, i) => (
           <div key={i} className='col-6 col-md-4 col-lg-3'>

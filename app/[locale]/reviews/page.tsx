@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/metadata';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import ReviewsPageContent from '@/components/ReviewsPageContent';
 
@@ -8,13 +9,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'pages.reviews' });
-  const canonical = locale === 'en' ? 'https://villadvori.com/reviews/' : `https://villadvori.com/${locale}/reviews/`;
-  return {
-    title: t('title'),
-    description: t('description'),
-    alternates: { canonical },
-  };
+  return pageMetadata(locale, 'reviews', 'reviews');
 }
 
 export default async function ReviewsPage({

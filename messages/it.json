@@ -16,16 +16,20 @@
   "accommodation": {
     "heading": "VILLA DVORI",
     "subheading": "Dimora mediterranea per 12",
-    "p1": "Desiderate godervi la vista sul mare da una piscina riscaldata circondata da splendidi giardini mediterranei? La villa è composta da tre unità abitative indipendenti, ciascuna dotata di due camere da letto, un bagno e un soggiorno. Dispone inoltre di una spaziosa zona cucina/pranzo completamente attrezzata e servita da un proprio bagno dedicato.",
-    "p2": "La struttura è stata concepita per offrire lo spazio ideale a più famiglie o gruppi di amici che desiderano trascorrere le vacanze insieme, pur mantenendo la propria privacy e i propri spazi personali. Tutte le unità sono dotate di TV, Wi-Fi e aria condizionata.",
+    "p1": "Villa Dvori è una villa per vacanze mediterranea privata con vista mare, per un massimo di 12 ospiti, nel pittoresco villaggio di pescatori di Podobuče, sulla penisola di Pelješac, a soli 5 minuti a piedi da una tranquilla caletta con acqua cristallina.",
+    "p2": "Ideale per tre famiglie o gruppi di amici, offre tre appartamenti indipendenti con due camere da letto, una cucina comune completamente attrezzata, una piscina privata riscaldata, ampie terrazze e un giardino mediterraneo. L'intera proprietà viene affittata a un solo gruppo: insieme, ma ognuno con la propria privacy. Ogni appartamento dispone di TV, Wi-Fi e aria condizionata.",
     "detailsLabel": "Dettagli dell'alloggio",
     "details": {
       "accommodates": "CAPACITÀ MASSIMA",
       "rooms": "CAMERE",
-      "beds": "LETTI MATRIMONIALI (KING SIZE)",
+      "beds": "LETTI MATRIMONIALI",
+      "singleBeds": "LETTI SINGOLI",
       "bathrooms": "BAGNI",
       "ac": "ARIA CONDIZIONATA",
       "wifi": "WI-FI",
+      "beach": "SPIAGGIA A PIEDI",
+      "parking": "PARCHEGGIO GRATUITO",
+      "pets": "ANIMALI (MAX. 1)",
       "minStay": "SOGGIORNO MIN.",
       "arrival": "ARRIVO",
       "area": "SUPERFICIE TOTALE"
@@ -38,7 +42,7 @@
   "location": {
     "heading": "POSIZIONE",
     "subtitle": "Podobuče, Pelješac, Croazia",
-    "description": "Podobuče è un tranquillo villaggio di pescatori sulla penisola di Pelješac, che vanta due ristoranti, un mare cristallino e un ritmo di vita meravigliosamente rilassante. Da qui potrete raggiungere facilmente l'isola di Korčula in barca, esplorare i laghi e i boschi del Parco Nazionale di Mljet, degustare i rinomati vini Dingač della penisola o concedervi un'escursione in auto a Dubrovnik per una giornata nella splendida città vecchia storica.",
+    "description": "Podobuče è un tranquillo villaggio di pescatori sulla penisola di Pelješac, che vanta due ristoranti, un mare cristallino e un ritmo di vita meravigliosamente rilassante. Da qui potrete raggiungere facilmente l'isola di Korčula in barca, esplorare i laghi e i boschi del Parco Nazionale di Mljet, degustare i rinomati vini Dingač della penisola o concedervi un'escursione in auto a Dubrovnik per una giornata nella splendida città vecchia storica. A Podobuče non ci sono negozi: i supermercati più vicini sono a Orebić, a 9 km. Per una cena di pesce in un ristorante locale è meglio prenotare in anticipo; saremo lieti di prenotarvi un tavolo o di organizzare una gita in barca con un capitano del posto.",
     "destinations": {
       "podobuce": {
         "name": "Podobuče",
@@ -73,6 +77,7 @@
     "heading": "CONTATTACI",
     "subtitle": "Inviaci la tua richiesta e saremo lieti di preparare la nostra migliore offerta personalizzata",
     "airbnbText": "Disponibile anche su",
+    "whatsappMessage": "Buongiorno, vi scrivo per un soggiorno a Villa Dvori.",
     "availabilityLabel": "Disponibilità",
     "calendarBooked": "prenotato",
     "calendarAvailable": "disponibile",
@@ -85,13 +90,14 @@
       "Villa Dvori si affitta esclusivamente su base da sabato a sabato.",
       "La villa può ospitare un massimo di 12 persone, inclusi bambini e neonati.",
       "È richiesto un deposito cauzionale pari al 25% dell'importo totale della locazione.",
-      "Il check-in è previsto dalle 16:00, il check-out entro le 10:00."
+      "Il check-in è previsto dalle 16:00, il check-out entro le 10:00.",
+      "Il silenzio notturno va dalle 23:00 alle 7:00."
     ]
   },
   "pages": {
     "home": {
-      "title": "Villa Dvori | Casa Mediterranea per 12 persone | Pelješac, Croazia",
-      "description": "Villa Dvori — lussuosa villa per vacanze a Podobuče, Pelješac, Croazia. Piscina riscaldata, giardini mediterranei e splendida vista mare. Ospita fino a 12 persone.",
+      "title": "Villa Dvori | Villa privata con piscina per 12 | Pelješac, Croazia",
+      "description": "Villa per vacanze privata a Podobuče, Pelješac, Croazia: tre appartamenti indipendenti, sei camere da letto, piscina privata riscaldata e giardino mediterraneo. Ideale per 12 ospiti.",
       "exteriorTitle": "Spazi esterni",
       "exteriorSubtitle": "Giardini curati, piscina, terrazze e vista panoramica sull'Adriatico",
       "interiorTitle": "Spazi interni",
@@ -152,7 +158,8 @@
     "headingItalic": "Tre appartamenti,",
     "headingStrong": "UNA SOLA VILLA",
     "p1": "La struttura è composta da tre appartamenti indipendenti, ciascuno dei quali offre due camere da letto, un soggiorno, un bagno privato e una toilette separata — garantendo il massimo del comfort e della privacy per ogni gruppo.",
-    "p2": "Gli spazi comuni includono una cucina spaziosa e interamente attrezzata con barbecue ideale per stimolare la vostra creatività culinaria, ampie terrazze dotate di due tavoli da pranzo e comode poltrone da esterno, e una terrazza dedicata al ping-pong. La piscina riscaldata, affiancata da due aree solarium, è immersa in un lussureggiante giardino mediterraneo dominato da una maestosa palma.",
+    "p2": "Gli spazi comuni includono una cucina spaziosa e interamente attrezzata con barbecue ideale per stimolare la vostra creatività culinaria, ampie terrazze dotate di due tavoli da pranzo e comode poltrone da esterno, e una terrazza dedicata al ping-pong. La piscina riscaldata, affiancata da due aree solarium, è immersa in un lussureggiante giardino mediterraneo con ulivi e tre grandi palme.",
+    "p3": "Per le famiglie con bambini piccoli sono disponibili su richiesta culla e seggiolone, oltre a libri per bambini, giocattoli e giochi da tavolo. La villa dispone inoltre di lavatrice, lavastoviglie, camino, doccia esterna e parcheggio gratuito all'interno della proprietà. È benvenuto un animale domestico.",
     "floorPlanAlt": "Planimetria di Villa Dvori"
   },
   "reviews": {
@@ -161,5 +168,12 @@
     "headingStrong": "I NOSTRI OSPITI",
     "viewAll": "Leggi tutte le recensioni",
     "viewOnGoogle": "Vedi tutte le recensioni su Google Maps"
+  },
+  "cookies": {
+    "title": "Cookie",
+    "text": "Utilizziamo i cookie di Google Analytics per capire come i visitatori trovano e usano il nostro sito. Nulla viene raccolto senza il tuo consenso.",
+    "decline": "Rifiuta",
+    "accept": "Accetta",
+    "settings": "Impostazioni cookie"
   }
 }

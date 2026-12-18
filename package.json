@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "node --test tests/i18n.test.mjs",
+    "test:build": "node --test tests/build.test.mjs",
+    "check": "npm test && npm run lint && npm run build && npm run test:build"
   },
   "dependencies": {
     "bootstrap": "^5.3.8",

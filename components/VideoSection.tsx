@@ -53,6 +53,7 @@ export default async function VideoSection({
           <video
             controls
             playsInline
+            preload='metadata'
             style={{ width: '100%', display: 'block', aspectRatio: '16/9' }}
           >
             <source src='/videos/villa-dvori.mp4' type='video/mp4' />

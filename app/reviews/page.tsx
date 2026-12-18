@@ -1,18 +1,13 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/metadata';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import ReviewsPageContent from '@/components/ReviewsPageContent';
 import PageShell from '@/components/PageShell';
 import '../globals.css';
 
-export const metadata: Metadata = {
-  metadataBase: new URL('https://villadvori.com'),
-  alternates: {
-    canonical: 'https://villadvori.com/reviews/',
-  },
-  title: 'Guest Reviews | Villa Dvori — Pelješac, Croatia',
-  description:
-    'Read what our guests say about Villa Dvori — a luxury holiday villa in Podobuče, Pelješac, Croatia.',
-};
+export function generateMetadata(): Promise<Metadata> {
+  return pageMetadata('en', 'reviews', 'reviews');
+}
 
 export default async function ReviewsPage() {
   setRequestLocale('en');

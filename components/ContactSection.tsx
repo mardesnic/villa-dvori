@@ -2,6 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import availabilityData from '@/data/availability.json';
 import AvailabilityCalendarClient from './AvailabilityCalendarClient';
 import Button from '@/components/Button';
+import { WhatsAppIcon, whatsAppHref } from '@/components/WhatsApp';
 
 export default async function ContactSection() {
   const t = await getTranslations('contact');
@@ -33,7 +34,7 @@ export default async function ContactSection() {
               >
                 {t('subtitle')}
               </p>
-              <div className='d-flex flex-column flex-sm-row justify-content-center gap-3'>
+              <div className='d-flex flex-column flex-sm-row flex-sm-wrap justify-content-center gap-3'>
                 <Button
                   variant='solid'
                   as='a'
@@ -43,6 +44,17 @@ export default async function ContactSection() {
                 </Button>
                 <Button variant='solid' as='a' href='tel:+385914714378'>
                   +385 91 471 4378
+                </Button>
+                <Button
+                  variant='solid'
+                  as='a'
+                  href={whatsAppHref(t('whatsappMessage'))}
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  className='btn-villa btn-villa--solid d-inline-flex align-items-center justify-content-center gap-2'
+                >
+                  <WhatsAppIcon size={14} />
+                  WhatsApp
                 </Button>
               </div>
               <p

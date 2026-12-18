@@ -20,6 +20,9 @@ export default async function SpaceSection() {
           <p className='mt-3' style={{ lineHeight: 1.9, color: '#444' }}>
             {t('p2')}
           </p>
+          <p className='mt-3' style={{ lineHeight: 1.9, color: '#444' }}>
+            {t('p3')}
+          </p>
         </div>
         <div className='col-md-5 offset-md-1'>
           <FloorPlanLightbox alt={t('floorPlanAlt')} />

@@ -14,7 +14,7 @@ const jsonLd = {
   '@type': 'LodgingBusiness',
   name: 'Villa Dvori',
   description:
-    'Luxury holiday villa in Podobuče, Pelješac, Croatia. Heated pool, Mediterranean gardens, sea views. Sleeps up to 12 guests across three private apartments.',
+    'Private holiday villa in Podobuče, Pelješac, Croatia: three independent apartments, six bedrooms, a heated private pool, Mediterranean garden and sea views. Rented as a whole to one group of up to 12 guests.',
   url: 'https://villadvori.com',
   image: 'https://villadvori.com/images/hero.webp',
   telephone: '+385914714378',
@@ -25,6 +25,12 @@ const jsonLd = {
     addressRegion: 'Pelješac',
     addressCountry: 'HR',
   },
+  geo: { '@type': 'GeoCoordinates', latitude: 42.946739, longitude: 17.28394 },
+  hasMap: 'https://maps.google.com/?cid=15151812080760646286',
+  sameAs: [
+    'https://maps.google.com/?cid=15151812080760646286',
+    'https://www.airbnb.com/rooms/1560794423152204794',
+  ],
   amenityFeature: [
     {
       '@type': 'LocationFeatureSpecification',
@@ -38,6 +44,13 @@ const jsonLd = {
       value: true,
     },
     { '@type': 'LocationFeatureSpecification', name: 'Barbecue', value: true },
+    { '@type': 'LocationFeatureSpecification', name: 'Free parking on premises', value: true },
+    { '@type': 'LocationFeatureSpecification', name: 'Beach access', value: true },
+    { '@type': 'LocationFeatureSpecification', name: 'Washing machine', value: true },
+    { '@type': 'LocationFeatureSpecification', name: 'Dishwasher', value: true },
+    { '@type': 'LocationFeatureSpecification', name: 'Fireplace', value: true },
+    { '@type': 'LocationFeatureSpecification', name: 'Outdoor shower', value: true },
+    { '@type': 'LocationFeatureSpecification', name: 'Baby cot on request', value: true },
     {
       '@type': 'LocationFeatureSpecification',
       name: 'Table tennis',
@@ -45,6 +58,9 @@ const jsonLd = {
     },
   ],
   numberOfRooms: 6,
+  petsAllowed: true,
+  checkinTime: '16:00',
+  checkoutTime: '10:00',
   occupancy: { '@type': 'QuantitativeValue', maxValue: 12 },
 };
 

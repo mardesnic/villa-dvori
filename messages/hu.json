@@ -16,16 +16,20 @@
   "accommodation": {
     "heading": "VILLA DVORI",
     "subheading": "Mediterrán nyaralóház 12 fő részére",
-    "p1": "Szeretne egy fűtött úszómedencéből gyönyörködni a csodás tengeri panorámában, gyönyörű mediterrán kertekkel körülvéve? A villa három különálló lakóegységből áll, mindegyikben két hálószoba, egy fürdőszoba és egy kellemes nappali található. Emellett egy tágas, teljesen felszerelt konyha és étkező is a vendégek rendelkezésére áll, saját, dedikált fürdőszobával.",
-    "p2": "A házat kifejezetten úgy tervezték, hogy tökéletes helyszínt biztosítson több család vagy baráti társaság közös kikapcsolódásához, miközben mindenki megőrizheti a saját privát szféráját és személyes terét. Minden lakóegység televízióval, Wi-Fi-vel és légkondicionálóval felszerelt.",
+    "p1": "A Villa Dvori egy privát, tengerre néző mediterrán nyaralóvilla legfeljebb 12 vendég számára a Pelješac-félszigeten fekvő bájos halászfaluban, Podobučéban – mindössze 5 perc sétára egy csendes, kristálytiszta vizű öböltől és strandtól.",
+    "p2": "Ideális három család vagy baráti társaság számára: három különálló, kéthálószobás apartman, közös, teljesen felszerelt konyha, fűtött saját medence, tágas teraszok és mediterrán kert. Az egész birtokot egyszerre csak egy csoport bérelheti – együtt, mégis mindenkinek megvan a saját magánszférája. Minden apartmanban van tévé, Wi-Fi és légkondicionáló.",
     "detailsLabel": "Szállásinformációk",
     "details": {
       "accommodates": "MAX. FÉRŐHELY",
       "rooms": "SZOBÁK",
-      "beds": "FRANCIAÁGYAK (KING SIZE)",
+      "beds": "FRANCIAÁGYAK",
+      "singleBeds": "EGYSZEMÉLYES ÁGYAK",
       "bathrooms": "FÜRDŐSZOBÁK",
       "ac": "LÉGKONDICIONÁLÓ",
       "wifi": "WI-FI",
+      "beach": "STRAND GYALOG",
+      "parking": "INGYENES PARKOLÁS",
+      "pets": "HÁZIÁLLAT (MAX. 1)",
       "minStay": "MIN. TARTÓZKODÁS",
       "arrival": "ÉRKEZÉS",
       "area": "TELJES ALAPTERÜLET"
@@ -38,7 +42,7 @@
   "location": {
     "heading": "ELHELYEZKEDÉS",
     "subtitle": "Podobuče, Pelješac, Horvátország",
-    "description": "Podobuče egy festői, csendes halászfalu a Pelješac-félszigeten — két kiváló étteremmel, kristálytiszta tengerrel és csodálatosan nyugodt életritmussal. Innen vízi taxival könnyen elérhető Korčula szigete, felfedezhetők az Mljet Nemzeti Park tavai és erdői, megkóstolhatók a félsziget híres Dingač borai, vagy egy kellemes autós kirándulással bejárható Dubrovnik történelmi óvárosa is.",
+    "description": "Podobuče egy festői, csendes halászfalu a Pelješac-félszigeten — két kiváló étteremmel, kristálytiszta tengerrel és csodálatosan nyugodt életritmussal. Innen vízi taxival könnyen elérhető Korčula szigete, felfedezhetők az Mljet Nemzeti Park tavai és erdői, megkóstolhatók a félsziget híres Dingač borai, vagy egy kellemes autós kirándulással bejárható Dubrovnik történelmi óvárosa is. Podobučéban nincs bolt – a legközelebbi szupermarketek a 9 km-re fekvő Orebićben vannak. Egy halvacsorához a helyi étteremben érdemes előre asztalt foglalni; ebben, valamint egy helyi kapitánnyal tett hajókirándulás megszervezésében is szívesen segítünk.",
     "destinations": {
       "podobuce": {
         "name": "Podobuče",
@@ -73,6 +77,7 @@
     "heading": "KAPCSOLAT",
     "subtitle": "Küldje el nekünk ajánlatkérését — örömmel készítünk Önnek egy személyre szabott, egyedi ajánlatot",
     "airbnbText": "Elérhető az alábbi platformon is:",
+    "whatsappMessage": "Jó napot! A Villa Dvoriban való tartózkodás ügyében írok.",
     "availabilityLabel": "Elérhetőség",
     "calendarBooked": "foglalt",
     "calendarAvailable": "szabad",
@@ -85,13 +90,14 @@
       "A villa bérlése kizárólag szombattól szombatig tartó turnusokban lehetséges.",
       "A villa maximum 12 fő fogadására alkalmas, beleértve a gyermekeket és a csecsemőket is.",
       "A foglalás véglegesítéséhez a teljes bérleti díj 25%-ának megfelelő előleg fizetendő.",
-      "A bejelentkezés 16:00 órától lehetséges, a kijelentkezés délelőtt 10:00 óráig történik."
+      "A bejelentkezés 16:00 órától lehetséges, a kijelentkezés délelőtt 10:00 óráig történik.",
+      "Éjszakai csend 23:00 és 7:00 között."
     ]
   },
   "pages": {
     "home": {
-      "title": "Villa Dvori | Mediterrán nyaralóház 12 főre | Pelješac, Horvátország",
-      "description": "Villa Dvori — luxus nyaralóvilla Podobučéban, a Pelješac-félszigeten, Horvátországban. Fűtött medence, mediterrán kertek és lenyűgöző tengeri panoráma akár 12 vendég részére.",
+      "title": "Villa Dvori | Privát medencés villa 12 főre | Pelješac, Horvátország",
+      "description": "Privát nyaralóvilla Podobučéban, a Pelješac-félszigeten: három különálló apartman, hat hálószoba, fűtött saját medence és mediterrán kert. Ideális 12 vendég számára.",
       "exteriorTitle": "Külső terek",
       "exteriorSubtitle": "Gondozott kertek, medence, teraszok és panorámás kilátás az Adriai-tengerre",
       "interiorTitle": "Belső terek",
@@ -152,7 +158,8 @@
     "headingItalic": "Három apartman,",
     "headingStrong": "EGYETLEN VILLA",
     "p1": "A szálláshely három különálló apartmanból áll, amelyek mindegyike két hálószobát, egy nappalit, egy saját fürdőszobát és egy külön WC-t kínál — maximális kényelmet és privát szférát biztosítva minden csoport számára.",
-    "p2": "A közös használatú terek magukban foglalnak egy tágas, teljesen felszerelt konyhát beépített grillel, amely garantáltan inspirálja a kulináris kreativitást, valamint nagyméretű teraszokat két étkezőasztallal és kényelmes kerti fotelekkel, továbbá egy asztalitenisznek szentelt teraszt. A fűtött medence a két napozóterületével egy buja mediterrán kertben fekszik, melynek fénypontja egy gyönyörű, magasba nyúló pálmafa.",
+    "p2": "A közös használatú terek magukban foglalnak egy tágas, teljesen felszerelt konyhát beépített grillel, amely garantáltan inspirálja a kulináris kreativitást, valamint nagyméretű teraszokat két étkezőasztallal és kényelmes kerti fotelekkel, továbbá egy asztalitenisznek szentelt teraszt. A fűtött medence a két napozóterületével egy buja mediterrán kertben fekszik, olajfákkal és három magas pálmafával.",
+    "p3": "Kisgyermekes családok számára kérésre kiságy és etetőszék is rendelkezésre áll, valamint gyerekkönyvek, játékok és társasjátékok. A villában mosógép, mosogatógép, kandalló, kültéri zuhany és ingyenes parkolás is van a birtokon. Egy háziállat is szívesen látott vendég.",
     "floorPlanAlt": "A Villa Dvori alaprajza"
   },
   "reviews": {
@@ -161,5 +168,12 @@
     "headingStrong": "RÓLUNK",
     "viewAll": "Az összes vélemény megtekintése",
     "viewOnGoogle": "Összes vélemény megtekintése a Google Térképen"
+  },
+  "cookies": {
+    "title": "Sütik",
+    "text": "A Google Analytics sütijeit használjuk, hogy lássuk, hogyan találják meg és használják a látogatók az oldalunkat. Hozzájárulása nélkül semmilyen adatot nem gyűjtünk.",
+    "decline": "Elutasítom",
+    "accept": "Elfogadom",
+    "settings": "Süti beállítások"
   }
 }

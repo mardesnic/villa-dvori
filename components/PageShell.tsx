@@ -3,6 +3,8 @@ import { EB_Garamond, Josefin_Sans } from 'next/font/google';
 import { NextIntlClientProvider } from 'next-intl';
 import Navigation from './Navigation';
 import Footer from './Footer';
+import { WhatsAppFloatingButton } from './WhatsApp';
+import Analytics from './Analytics';
 
 const josefin = Josefin_Sans({
   variable: '--font-josefin',
@@ -40,6 +42,8 @@ export default function PageShell({
           <Navigation />
           {children}
           <Footer />
+          <WhatsAppFloatingButton />
+          <Analytics />
         </NextIntlClientProvider>
       </body>
     </html>

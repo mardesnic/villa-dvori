@@ -1,6 +1,7 @@
 'use client';
 
-import { useLocale } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
+import { openCookieSettings } from './Analytics';
 import { usePathname, useRouter } from '@/i18n/navigation';
 import { LOCALES } from '@/lib/locales';
 
@@ -8,6 +9,7 @@ export default function Footer() {
   const locale = useLocale();
   const pathname = usePathname();
   const router = useRouter();
+  const tc = useTranslations('cookies');
 
   const switchLocale = (next: string) => {
     router.replace(pathname, { locale: next });
@@ -48,6 +50,10 @@ export default function Footer() {
           suppressHydrationWarning
         >
           © {new Date().getFullYear()} Villa Dvori · Podobuče, Pelješac, Croatia
+          {' · '}
+          <button type='button' className='footer-link' onClick={openCookieSettings}>
+            {tc('settings')}
+          </button>
         </p>
       </div>
     </footer>

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/metadata';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import HomePageContent from '@/components/HomePageContent';
 
@@ -8,20 +9,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'pages.home' });
-  const canonical = locale === 'en' ? 'https://villadvori.com/' : `https://villadvori.com/${locale}/`;
-  return {
-    title: t('title'),
-    description: t('description'),
-    alternates: {
-      canonical,
-    },
-    openGraph: {
-      title: t('title'),
-      description: t('description'),
-      locale: locale === 'hr' ? 'hr_HR' : 'en_US',
-    },
-  };
+  return pageMetadata(locale, 'home', '');
 }
 
 export default async function Home({

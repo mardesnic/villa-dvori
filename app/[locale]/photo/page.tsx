@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/metadata';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import GalleryPageContent from '@/components/GalleryPageContent';
 
@@ -8,13 +9,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'pages.gallery' });
-  const canonical = locale === 'en' ? 'https://villadvori.com/photo/' : `https://villadvori.com/${locale}/photo/`;
-  return {
-    title: t('title'),
-    description: t('description'),
-    alternates: { canonical },
-  };
+  return pageMetadata(locale, 'gallery', 'photo');
 }
 
 export default async function GalleryPage({

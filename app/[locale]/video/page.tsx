@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/metadata';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import VideoPageContent from '@/components/VideoPageContent';
 
@@ -8,13 +9,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'pages.video' });
-  const canonical = locale === 'en' ? 'https://villadvori.com/video/' : `https://villadvori.com/${locale}/video/`;
-  return {
-    title: t('title'),
-    description: t('description'),
-    alternates: { canonical },
-  };
+  return pageMetadata(locale, 'video', 'video');
 }
 
 export default async function VideoPage({
