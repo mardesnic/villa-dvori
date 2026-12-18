@@ -1,14 +1,16 @@
-import { getTranslations } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
 
 export default async function AccommodationSection() {
   const t = await getTranslations('accommodation');
+  const locale = await getLocale();
 
   const details = [
     { key: 'accommodates', value: '12' },
     { key: 'rooms', value: '6' },
     { key: 'beds', value: '3' },
     { key: 'singleBeds', value: '6' },
-    { key: 'bathrooms', value: '6' },
+    // Counted as on Airbnb: a separate toilet is half a bathroom.
+    { key: 'bathrooms', value: new Intl.NumberFormat(locale).format(4.5) },
     { key: 'ac', value: '4' },
     { key: 'wifi', value: '✔' },
     { key: 'beach', value: '5 min' },
