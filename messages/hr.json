@@ -93,7 +93,10 @@
       "Vila može primiti najviše 12 gostiju, uključujući djecu i dojenčad.",
       "Prilikom rezervacije potrebno je uplatiti predujam u iznosu od 25% od ukupne cijene najma.",
       "Prijava je od 16:00 sati, a odjava prije 10:00 sati."
-    ]
+    ],
+    "freeDates": "Slobodni termini {year}. (od subote do subote, min. 7 noćenja): {dates}.",
+    "noFreeDates": "Sezona {year}. je popunjena.",
+    "price": "Okvirna cijena {year}.: {min} – {max} tjedno za cijelu vilu (do 12 gostiju), ovisno o terminu. Za točnu ponudu pošaljite nam upit."
   },
   "pages": {
     "home": {
@@ -176,5 +179,43 @@
     "decline": "Odbij",
     "accept": "Prihvati",
     "settings": "Postavke kolačića"
+  },
+  "faq": {
+    "label": "Česta pitanja",
+    "heading": "ČESTA PITANJA",
+    "items": [
+      {
+        "q": "Koliko gostiju može boraviti u Villi Dvori?",
+        "a": "Do 12 gostiju, uključujući djecu i bebe. Vila ima tri odvojena apartmana, svaki s dvije spavaće sobe, dnevnim boravkom, kupaonicom i zasebnim WC-om, pa odgovara trima obiteljima ili grupi prijatelja. Cijela vila iznajmljuje se samo jednoj grupi."
+      },
+      {
+        "q": "Koliko je daleko plaža?",
+        "a": "Mirna plaža u uvali s kristalno čistim morem udaljena je 5 minuta hoda od vile u Podobučama."
+      },
+      {
+        "q": "Je li bazen privatan i grijan?",
+        "a": "Da. Grijani bazen koriste samo gosti Ville Dvori, a uz njega su dva sunčališta u mediteranskom vrtu."
+      },
+      {
+        "q": "Ima li parkinga?",
+        "a": "Da, parkiranje na posjedu je besplatno."
+      },
+      {
+        "q": "Koliki je minimalni boravak?",
+        "a": "7 noćenja, od subote do subote. Prijava je od 16:00, a odjava do 10:00."
+      },
+      {
+        "q": "Koliko košta boravak?",
+        "a": "Okvirna cijena {year}.: {min} – {max} tjedno za cijelu vilu (do 12 gostiju), ovisno o terminu. Za točnu ponudu pošaljite nam upit."
+      },
+      {
+        "q": "Kako rezervirati?",
+        "a": "Pošaljite nam upit WhatsAppom, telefonom ili e-mailom i odgovorit ćemo osobnom ponudom. Rezervacija se potvrđuje kaparom od 25 % cijene najma. Vila je dostupna i na Airbnbu."
+      },
+      {
+        "q": "Jesu li dopušteni kućni ljubimci?",
+        "a": "Da, jedan kućni ljubimac je dobrodošao."
+      }
+    ]
   }
 }

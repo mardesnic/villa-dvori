@@ -93,7 +93,10 @@
       "La villa può ospitare un massimo di 12 persone, inclusi bambini e neonati.",
       "È richiesto un deposito cauzionale pari al 25% dell'importo totale della locazione.",
       "Il check-in è previsto dalle 16:00, il check-out entro le 10:00."
-    ]
+    ],
+    "freeDates": "Date libere {year} (da sabato a sabato, min. 7 notti): {dates}.",
+    "noFreeDates": "La stagione {year} è al completo.",
+    "price": "Prezzo indicativo {year}: {min} – {max} a settimana per l'intera villa (fino a 12 ospiti), secondo il periodo. Per un'offerta precisa inviateci una richiesta."
   },
   "pages": {
     "home": {
@@ -176,5 +179,43 @@
     "decline": "Rifiuta",
     "accept": "Accetta",
     "settings": "Impostazioni cookie"
+  },
+  "faq": {
+    "label": "FAQ",
+    "heading": "DOMANDE FREQUENTI",
+    "items": [
+      {
+        "q": "Quanti ospiti può accogliere Villa Dvori?",
+        "a": "Fino a 12 ospiti, bambini e neonati compresi. La villa ha tre appartamenti indipendenti, ciascuno con due camere da letto, soggiorno, bagno e WC separato: ideale per tre famiglie o un gruppo di amici. L'intera villa viene affittata a un solo gruppo."
+      },
+      {
+        "q": "Quanto dista la spiaggia?",
+        "a": "Una tranquilla spiaggia in una baia dall'acqua cristallina si trova a 5 minuti a piedi dalla villa, a Podobuče."
+      },
+      {
+        "q": "La piscina è privata e riscaldata?",
+        "a": "Sì. La piscina riscaldata è riservata agli ospiti di Villa Dvori, con due zone solarium in un giardino mediterraneo."
+      },
+      {
+        "q": "C'è il parcheggio?",
+        "a": "Sì, il parcheggio nella proprietà è gratuito."
+      },
+      {
+        "q": "Qual è il soggiorno minimo?",
+        "a": "7 notti, da sabato a sabato. Check-in dalle 16:00, check-out entro le 10:00."
+      },
+      {
+        "q": "Quanto costa un soggiorno?",
+        "a": "Prezzo indicativo {year}: {min} – {max} a settimana per l'intera villa (fino a 12 ospiti), secondo il periodo. Per un'offerta precisa inviateci una richiesta."
+      },
+      {
+        "q": "Come si prenota?",
+        "a": "Inviateci una richiesta via WhatsApp, telefono o e-mail e vi risponderemo con un'offerta personalizzata. Un acconto del 25% del prezzo conferma la prenotazione. La villa è disponibile anche su Airbnb."
+      },
+      {
+        "q": "Sono ammessi animali?",
+        "a": "Sì, un animale è il benvenuto."
+      }
+    ]
   }
 }

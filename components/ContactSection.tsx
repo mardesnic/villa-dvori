@@ -1,4 +1,6 @@
-import { getTranslations } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
+import { freePeriods } from '@/lib/availability';
+import { priceValues } from '@/lib/pricing';
 import availabilityData from '@/data/availability.json';
 import AvailabilityCalendarClient from './AvailabilityCalendarClient';
 import Button from '@/components/Button';
@@ -7,6 +9,26 @@ import { WhatsAppIcon, whatsAppHref } from '@/components/WhatsApp';
 export default async function ContactSection() {
   const t = await getTranslations('contact');
   const rules = t.raw('rules') as string[];
+  const locale = await getLocale();
+
+  // Free dates as plain text, worked out at build time from the same data and
+  // rules as the calendar, so search engines and AI assistants can read them.
+  const today = new Date();
+  const free = freePeriods(availabilityData.booked, today);
+  const seasonYear =
+    today.getMonth() > 8 ? today.getFullYear() + 1 : today.getFullYear();
+  const dayMonth = new Intl.DateTimeFormat(locale, {
+    day: 'numeric',
+    month: 'long',
+  });
+  const freeText = free.length
+    ? t('freeDates', {
+        year: String(seasonYear),
+        dates: free
+          .map(p => `${dayMonth.format(p.start)} – ${dayMonth.format(p.end)}`)
+          .join(', '),
+      })
+    : t('noFreeDates', { year: String(seasonYear) });
 
   return (
     <section id='contact'>
@@ -87,6 +109,18 @@ export default async function ContactSection() {
                 booked={availabilityData.booked}
                 generated={availabilityData.generated}
               />
+              <p
+                className='text-center mt-4 mb-2'
+                style={{ fontSize: '0.9rem', color: '#555', lineHeight: 1.7 }}
+              >
+                {freeText}
+              </p>
+              <p
+                className='text-center mb-0'
+                style={{ fontSize: '0.9rem', color: '#555', lineHeight: 1.7 }}
+              >
+                {t('price', priceValues(locale))}
+              </p>
             </div>
           </div>
         </div>

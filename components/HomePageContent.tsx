@@ -6,17 +6,25 @@ import LocationSection from '@/components/LocationSection';
 import TeamSection from '@/components/TeamSection';
 import ReviewsSection from '@/components/ReviewsSection';
 import ContactSection from '@/components/ContactSection';
+import FaqSection from '@/components/FaqSection';
+import { PRICE_WEEK_MAX, PRICE_WEEK_MIN } from '@/lib/pricing';
 import { Link } from '@/i18n/navigation';
 import Button from '@/components/Button';
 
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@type': 'LodgingBusiness',
+  '@type': ['LodgingBusiness', 'VacationRental'],
+  '@id': 'https://villadvori.com/#villa',
+  identifier: 'villa-dvori',
   name: 'Villa Dvori',
   description:
     'Private holiday villa in Podobuče, Pelješac, Croatia: three independent apartments, six bedrooms, a heated private pool, Mediterranean garden and sea views. Rented as a whole to one group of up to 12 guests.',
   url: 'https://villadvori.com',
-  image: 'https://villadvori.com/images/hero.webp',
+  image: [
+    'https://villadvori.com/images/hero.webp',
+    ...[38, 37, 1, 2, 3, 4, 5, 6].map(n => `https://villadvori.com/images/gallery/${n}.webp`),
+  ],
+  priceRange: `€${PRICE_WEEK_MIN}–${PRICE_WEEK_MAX} per week`,
   telephone: '+385914714378',
   email: 'sanda.desnica@gmail.com',
   address: {
@@ -62,6 +70,14 @@ const jsonLd = {
   checkinTime: '16:00',
   checkoutTime: '10:00',
   occupancy: { '@type': 'QuantitativeValue', maxValue: 12 },
+  containsPlace: {
+    '@type': 'Accommodation',
+    additionalType: 'EntirePlace',
+    numberOfBedrooms: 6,
+    occupancy: { '@type': 'QuantitativeValue', value: 12 },
+  },
+  latitude: 42.946739,
+  longitude: 17.28394,
 };
 
 interface Props {
@@ -102,6 +118,7 @@ export default function HomePageContent({
       <LocationSection />
       <TeamSection />
       <ReviewsSection preview />
+      <FaqSection />
       <ContactSection />
     </main>
   );

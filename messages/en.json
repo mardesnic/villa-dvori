@@ -93,7 +93,10 @@
       "The villa accommodates a maximum of 12 guests, including children and infants.",
       "A booking deposit of 25% of the total rental price is required.",
       "Check-in is from 16:00, check-out is before 10:00."
-    ]
+    ],
+    "freeDates": "Free dates in {year} (Saturday to Saturday, min. 7 nights): {dates}.",
+    "noFreeDates": "The {year} season is fully booked.",
+    "price": "Indicative price {year}: {min} – {max} per week for the whole villa (up to 12 guests), depending on dates. Send us an inquiry for an exact offer."
   },
   "pages": {
     "home": {
@@ -176,5 +179,43 @@
     "decline": "Decline",
     "accept": "Accept",
     "settings": "Cookie settings"
+  },
+  "faq": {
+    "label": "FAQ",
+    "heading": "FREQUENTLY ASKED QUESTIONS",
+    "items": [
+      {
+        "q": "How many guests can stay at Villa Dvori?",
+        "a": "Up to 12 guests, including children and infants. The villa has three independent apartments, each with two bedrooms, a living room, a bathroom and a separate toilet, so it suits three families or a group of friends. The whole villa is rented to one group only."
+      },
+      {
+        "q": "How far is the beach?",
+        "a": "A quiet cove beach with crystal-clear water is a 5-minute walk from the villa in Podobuče."
+      },
+      {
+        "q": "Is the pool private and heated?",
+        "a": "Yes. The heated pool is used only by Villa Dvori guests and has two sunbathing areas in a Mediterranean garden."
+      },
+      {
+        "q": "Is there parking?",
+        "a": "Yes, parking on the property is free."
+      },
+      {
+        "q": "What is the minimum stay?",
+        "a": "7 nights, Saturday to Saturday. Check-in is from 16:00 and check-out is before 10:00."
+      },
+      {
+        "q": "How much does a stay cost?",
+        "a": "Indicative price {year}: {min} – {max} per week for the whole villa (up to 12 guests), depending on dates. Send us an inquiry for an exact offer."
+      },
+      {
+        "q": "How do I book?",
+        "a": "Send us an inquiry by WhatsApp, phone or e-mail and we will reply with a personal offer. A deposit of 25% of the rental price confirms the booking. The villa is also available on Airbnb."
+      },
+      {
+        "q": "Are pets allowed?",
+        "a": "Yes, one pet is welcome."
+      }
+    ]
   }
 }

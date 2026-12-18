@@ -2,8 +2,12 @@
 
 import { useState } from 'react';
 import { useTranslations, useLocale } from 'next-intl';
-
-type BookedRange = { start: string; end: string };
+import {
+  type BookedRange,
+  isBooked,
+  isOffSeason,
+  mergeRanges,
+} from '@/lib/availability';
 
 function buildCells(year: number, month: number): (Date | null)[] {
   const first = new Date(year, month, 1);
@@ -16,39 +20,6 @@ function buildCells(year: number, month: number): (Date | null)[] {
   ];
   while (cells.length % 7 !== 0) cells.push(null);
   return cells;
-}
-
-function parseLocal(str: string): number {
-  const [y, m, d] = str.split('-').map(Number);
-  return new Date(y, m - 1, d).getTime();
-}
-
-// Merge ranges whose gap is shorter than MIN_STAY days — those gaps can never
-// hold a valid booking so they should display as unavailable.
-const MIN_STAY = 7;
-
-function mergeRanges(ranges: BookedRange[]): BookedRange[] {
-  const sorted = [...ranges].sort((a, b) => a.start.localeCompare(b.start));
-  const out: BookedRange[] = [];
-  for (const r of sorted) {
-    if (!out.length) { out.push({ ...r }); continue; }
-    const last = out[out.length - 1];
-    const gap = (parseLocal(r.start) - parseLocal(last.end)) / 86400000;
-    if (gap < MIN_STAY) { if (r.end > last.end) last.end = r.end; }
-    else out.push({ ...r });
-  }
-  return out;
-}
-
-function isBooked(date: Date, ranges: BookedRange[]): boolean {
-  const t = date.getTime();
-  return ranges.some(r => t > parseLocal(r.start) && t < parseLocal(r.end));
-}
-
-// Season is June–September; everything else is off-season
-function isOffSeason(date: Date): boolean {
-  const m = date.getMonth();
-  return m < 4 || m > 8;
 }
 
 /** Months from `today` to the first day that is in season and not booked. */

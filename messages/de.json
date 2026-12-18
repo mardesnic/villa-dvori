@@ -93,7 +93,10 @@
       "Die Villa ist für maximal 12 Personen zugelassen (einschließlich Kindern und Babys).",
       "Die Anzahlung bei Buchung beträgt 25 % des Gesamtmietpreises.",
       "Der Check-in ist ab 16:00 Uhr möglich, der Check-out erfolgt bis 10:00 Uhr."
-    ]
+    ],
+    "freeDates": "Freie Termine {year} (Samstag bis Samstag, mind. 7 Nächte): {dates}.",
+    "noFreeDates": "Die Saison {year} ist ausgebucht.",
+    "price": "Richtpreis {year}: {min} – {max} pro Woche für die ganze Villa (bis 12 Gäste), je nach Termin. Für ein genaues Angebot senden Sie uns eine Anfrage."
   },
   "pages": {
     "home": {
@@ -176,5 +179,43 @@
     "decline": "Ablehnen",
     "accept": "Akzeptieren",
     "settings": "Cookie-Einstellungen"
+  },
+  "faq": {
+    "label": "FAQ",
+    "heading": "HÄUFIGE FRAGEN",
+    "items": [
+      {
+        "q": "Wie viele Gäste können in der Villa Dvori wohnen?",
+        "a": "Bis zu 12 Gäste, einschließlich Kinder und Babys. Die Villa hat drei unabhängige Apartments mit je zwei Schlafzimmern, Wohnzimmer, Bad und separatem WC und eignet sich daher für drei Familien oder eine Gruppe von Freunden. Die ganze Villa wird nur an eine Gruppe vermietet."
+      },
+      {
+        "q": "Wie weit ist der Strand entfernt?",
+        "a": "Ein ruhiger Buchtstrand mit kristallklarem Wasser liegt 5 Gehminuten von der Villa in Podobuče entfernt."
+      },
+      {
+        "q": "Ist der Pool privat und beheizt?",
+        "a": "Ja. Den beheizten Pool nutzen nur die Gäste der Villa Dvori, mit zwei Sonnenterrassen in einem mediterranen Garten."
+      },
+      {
+        "q": "Gibt es Parkplätze?",
+        "a": "Ja, Parken auf dem Grundstück ist kostenlos."
+      },
+      {
+        "q": "Wie lange ist der Mindestaufenthalt?",
+        "a": "7 Nächte, von Samstag bis Samstag. Check-in ab 16:00 Uhr, Check-out bis 10:00 Uhr."
+      },
+      {
+        "q": "Was kostet ein Aufenthalt?",
+        "a": "Richtpreis {year}: {min} – {max} pro Woche für die ganze Villa (bis 12 Gäste), je nach Termin. Für ein genaues Angebot senden Sie uns eine Anfrage."
+      },
+      {
+        "q": "Wie kann ich buchen?",
+        "a": "Senden Sie uns eine Anfrage per WhatsApp, Telefon oder E-Mail, und wir antworten mit einem persönlichen Angebot. Eine Anzahlung von 25 % des Mietpreises bestätigt die Buchung. Die Villa ist auch auf Airbnb buchbar."
+      },
+      {
+        "q": "Sind Haustiere erlaubt?",
+        "a": "Ja, ein Haustier ist willkommen."
+      }
+    ]
   }
 }

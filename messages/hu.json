@@ -93,7 +93,10 @@
       "A villa maximum 12 fő fogadására alkalmas, beleértve a gyermekeket és a csecsemőket is.",
       "A foglalás véglegesítéséhez a teljes bérleti díj 25%-ának megfelelő előleg fizetendő.",
       "A bejelentkezés 16:00 órától lehetséges, a kijelentkezés délelőtt 10:00 óráig történik."
-    ]
+    ],
+    "freeDates": "Szabad időpontok {year} (szombattól szombatig, min. 7 éjszaka): {dates}",
+    "noFreeDates": "A {year}. évi szezon teljesen foglalt.",
+    "price": "Irányár {year}: heti {min} – {max} az egész villára (legfeljebb 12 vendég), az időponttól függően. Pontos ajánlatért küldjön ajánlatkérést."
   },
   "pages": {
     "home": {
@@ -176,5 +179,43 @@
     "decline": "Elutasítom",
     "accept": "Elfogadom",
     "settings": "Süti beállítások"
+  },
+  "faq": {
+    "label": "GYIK",
+    "heading": "GYAKORI KÉRDÉSEK",
+    "items": [
+      {
+        "q": "Hány vendég szállhat meg a Villa Dvoriban?",
+        "a": "Legfeljebb 12 vendég, a gyerekeket és csecsemőket is beleértve. A villában három különálló apartman van, mindegyikben két hálószoba, nappali, fürdőszoba és külön WC, így három családnak vagy baráti társaságnak ideális. Az egész villát csak egy csoport béreli."
+      },
+      {
+        "q": "Milyen messze van a strand?",
+        "a": "Egy csendes, kristálytiszta vizű öbölbeli strand 5 perc sétára van a villától Podobučéban."
+      },
+      {
+        "q": "A medence privát és fűtött?",
+        "a": "Igen. A fűtött medencét csak a Villa Dvori vendégei használják, mellette két napozóterasz van egy mediterrán kertben."
+      },
+      {
+        "q": "Van parkolási lehetőség?",
+        "a": "Igen, a telken belüli parkolás ingyenes."
+      },
+      {
+        "q": "Mennyi a minimális tartózkodás?",
+        "a": "7 éjszaka, szombattól szombatig. Érkezés 16:00-tól, távozás 10:00-ig."
+      },
+      {
+        "q": "Mennyibe kerül egy tartózkodás?",
+        "a": "Irányár {year}: heti {min} – {max} az egész villára (legfeljebb 12 vendég), az időponttól függően. Pontos ajánlatért küldjön ajánlatkérést."
+      },
+      {
+        "q": "Hogyan foglalhatok?",
+        "a": "Küldjön ajánlatkérést WhatsAppon, telefonon vagy e-mailben, és személyre szabott ajánlattal válaszolunk. A foglalást a bérleti díj 25%-ának megfelelő előleg erősíti meg. A villa az Airbnb-n is elérhető."
+      },
+      {
+        "q": "Hozhatok háziállatot?",
+        "a": "Igen, egy háziállat szívesen látott vendég."
+      }
+    ]
   }
 }

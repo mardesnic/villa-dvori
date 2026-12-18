@@ -93,7 +93,10 @@
     "calendarBooked": "obsazeno",
     "calendarAvailable": "volno",
     "calendarArrivalDay": "Sobota — den příjezdu",
-    "calendarUpdated": "Aktualizováno"
+    "calendarUpdated": "Aktualizováno",
+    "freeDates": "Volné termíny {year} (ze soboty na sobotu, min. 7 nocí): {dates}.",
+    "noFreeDates": "Sezóna {year} je plně obsazena.",
+    "price": "Orientační cena {year}: {min} – {max} za týden za celou vilu (až 12 hostů), podle termínu. Pro přesnou nabídku nám pošlete poptávku."
   },
   "pages": {
     "home": {
@@ -176,5 +179,43 @@
     "decline": "Odmítnout",
     "accept": "Přijmout",
     "settings": "Nastavení cookies"
+  },
+  "faq": {
+    "label": "Časté dotazy",
+    "heading": "ČASTÉ DOTAZY",
+    "items": [
+      {
+        "q": "Kolik hostů se ve Ville Dvori ubytuje?",
+        "a": "Až 12 hostů včetně dětí a kojenců. Vila má tři samostatné apartmány, každý se dvěma ložnicemi, obývacím pokojem, koupelnou a samostatným WC, takže se hodí pro tři rodiny nebo skupinu přátel. Celá vila se pronajímá jen jedné skupině."
+      },
+      {
+        "q": "Jak daleko je pláž?",
+        "a": "Klidná pláž v zátoce s křišťálově čistou vodou je 5 minut chůze od vily v Podobuči."
+      },
+      {
+        "q": "Je bazén soukromý a vyhřívaný?",
+        "a": "Ano. Vyhřívaný bazén používají jen hosté Villy Dvori a u něj jsou dvě místa k opalování ve středomořské zahradě."
+      },
+      {
+        "q": "Je k dispozici parkování?",
+        "a": "Ano, parkování na pozemku je zdarma."
+      },
+      {
+        "q": "Jaký je minimální pobyt?",
+        "a": "7 nocí, ze soboty na sobotu. Příjezd od 16:00, odjezd do 10:00."
+      },
+      {
+        "q": "Kolik stojí pobyt?",
+        "a": "Orientační cena {year}: {min} – {max} za týden za celou vilu (až 12 hostů), podle termínu. Pro přesnou nabídku nám pošlete poptávku."
+      },
+      {
+        "q": "Jak rezervovat?",
+        "a": "Pošlete nám poptávku přes WhatsApp, telefonicky nebo e-mailem a odpovíme osobní nabídkou. Rezervaci potvrzuje záloha 25 % z ceny pronájmu. Vila je k dispozici i na Airbnb."
+      },
+      {
+        "q": "Jsou povolena domácí zvířata?",
+        "a": "Ano, jedno zvíře je vítáno."
+      }
+    ]
   }
 }

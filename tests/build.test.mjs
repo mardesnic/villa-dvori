@@ -97,16 +97,46 @@ for (const locale of locales) {
   }
 }
 
-test('home pages carry the LodgingBusiness JSON-LD', () => {
+function jsonLdBlocks(html) {
+  return [
+    ...html.matchAll(
+      /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g
+    ),
+  ].map(m => JSON.parse(m[1]));
+}
+
+test('home pages carry the VacationRental and FAQPage JSON-LD', () => {
   for (const locale of locales) {
-    const html = read(outFile(locale, ''));
-    const json = html.match(
-      /<script type="application\/ld\+json">([\s\S]*?)<\/script>/
+    const blocks = jsonLdBlocks(read(outFile(locale, '')));
+    const villa = blocks.find(b =>
+      [].concat(b['@type']).includes('VacationRental')
     );
-    assert.ok(json, `${locale}: JSON-LD missing`);
-    const data = JSON.parse(json[1]);
-    assert.equal(data['@type'], 'LodgingBusiness');
-    assert.equal(data.occupancy.maxValue, 12);
+    assert.ok(villa, `${locale}: VacationRental JSON-LD missing`);
+    assert.ok([].concat(villa['@type']).includes('LodgingBusiness'));
+    assert.equal(villa.occupancy.maxValue, 12);
+    assert.ok(villa.image.length >= 8, `${locale}: fewer than 8 images`);
+    const faq = blocks.find(b => b['@type'] === 'FAQPage');
+    assert.ok(faq, `${locale}: FAQPage JSON-LD missing`);
+    assert.equal(faq.mainEntity.length, loadMessages(locale).faq.items.length);
+    for (const q of faq.mainEntity) {
+      assert.doesNotMatch(
+        q.acceptedAnswer.text,
+        /\{\w+\}/,
+        `${locale}: unfilled placeholder`
+      );
+    }
+  }
+});
+
+test('contact sections show free dates and the indicative price as text', () => {
+  for (const locale of locales) {
+    const html = decode(read(outFile(locale, 'contact')));
+    // The filled-in price sentence, e.g. "2027: €3,150 – €4,900", is in the HTML.
+    assert.match(
+      html,
+      /20\d\d[^<]{0,40}3[.,\s\u00a0\u202f]?150[^<]{0,10}–[^<]{0,10}4[.,\s\u00a0\u202f]?900/,
+      `${locale}: price missing`
+    );
   }
 });
 

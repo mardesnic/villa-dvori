@@ -1,0 +1,78 @@
+// Booking rules shared by the calendar (client) and the free-dates text
+// (rendered at build time), so the two can never disagree.
+
+export type BookedRange = { start: string; end: string };
+
+/** The villa is rented Saturday to Saturday, at least 7 nights. */
+export const MIN_STAY = 7;
+
+export function parseLocal(str: string): number {
+  const [y, m, d] = str.split('-').map(Number);
+  return new Date(y, m - 1, d).getTime();
+}
+
+/**
+ * Merge ranges whose gap is shorter than MIN_STAY days: those gaps can never
+ * hold a valid booking, so they count as unavailable.
+ */
+export function mergeRanges(ranges: BookedRange[]): BookedRange[] {
+  const sorted = [...ranges].sort((a, b) => a.start.localeCompare(b.start));
+  const out: BookedRange[] = [];
+  for (const r of sorted) {
+    if (!out.length) {
+      out.push({ ...r });
+      continue;
+    }
+    const last = out[out.length - 1];
+    const gap = (parseLocal(r.start) - parseLocal(last.end)) / 86400000;
+    if (gap < MIN_STAY) {
+      if (r.end > last.end) last.end = r.end;
+    } else out.push({ ...r });
+  }
+  return out;
+}
+
+/** Arrival and departure days stay free: only the nights in between are booked. */
+export function isBooked(date: Date, ranges: BookedRange[]): boolean {
+  const t = date.getTime();
+  return ranges.some(r => t > parseLocal(r.start) && t < parseLocal(r.end));
+}
+
+/** The season is May to September; everything else is off-season. */
+export function isOffSeason(date: Date): boolean {
+  const m = date.getMonth();
+  return m < 4 || m > 8;
+}
+
+/**
+ * Free in-season periods from `today` to the end of the next season, each at
+ * least MIN_STAY nights long. Dates are local midnight; `end` is the last
+ * possible departure day.
+ */
+export function freePeriods(
+  booked: BookedRange[],
+  today: Date
+): { start: Date; end: Date }[] {
+  const ranges = mergeRanges(booked);
+  const from = new Date(today);
+  from.setHours(0, 0, 0, 0);
+  // Cover the season in progress, or the next one if it has ended.
+  const year =
+    from.getMonth() > 8 ? from.getFullYear() + 1 : from.getFullYear();
+  const periods: { start: Date; end: Date }[] = [];
+  const seasonStart = new Date(year, 4, 1).getTime();
+  const seasonEnd = new Date(year, 8, 30).getTime(); // last departure: 30 September
+  let cursor = Math.max(seasonStart, from.getTime());
+  for (const r of ranges) {
+    const s = parseLocal(r.start);
+    const e = parseLocal(r.end);
+    if (e <= cursor || s >= seasonEnd) continue;
+    if (s > cursor) periods.push({ start: new Date(cursor), end: new Date(s) });
+    cursor = Math.max(cursor, e);
+  }
+  if (cursor < seasonEnd)
+    periods.push({ start: new Date(cursor), end: new Date(seasonEnd) });
+  return periods.filter(
+    p => (p.end.getTime() - p.start.getTime()) / 86400000 >= MIN_STAY
+  );
+}

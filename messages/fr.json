@@ -93,7 +93,10 @@
       "La villa peut accueillir un maximum de 12 personnes, enfants et nourrissons inclus.",
       "Un acompte de 25 % du montant total de la location est requis lors de la réservation.",
       "L'arrivée se fait à partir de 16h00 et le départ s'effectue avant 10h00."
-    ]
+    ],
+    "freeDates": "Dates libres en {year} (du samedi au samedi, 7 nuits min.) : {dates}.",
+    "noFreeDates": "La saison {year} est complète.",
+    "price": "Prix indicatif {year} : {min} – {max} par semaine pour toute la villa (jusqu'à 12 personnes), selon les dates. Envoyez-nous une demande pour une offre précise."
   },
   "pages": {
     "home": {
@@ -176,5 +179,43 @@
     "decline": "Refuser",
     "accept": "Accepter",
     "settings": "Paramètres des cookies"
+  },
+  "faq": {
+    "label": "FAQ",
+    "heading": "QUESTIONS FRÉQUENTES",
+    "items": [
+      {
+        "q": "Combien de personnes peuvent séjourner à la Villa Dvori ?",
+        "a": "Jusqu'à 12 personnes, enfants et bébés compris. La villa compte trois appartements indépendants, chacun avec deux chambres, un séjour, une salle de bain et des toilettes séparées : idéal pour trois familles ou un groupe d'amis. Toute la villa est louée à un seul groupe."
+      },
+      {
+        "q": "À quelle distance est la plage ?",
+        "a": "Une plage calme dans une crique aux eaux cristallines se trouve à 5 minutes à pied de la villa, à Podobuče."
+      },
+      {
+        "q": "La piscine est-elle privée et chauffée ?",
+        "a": "Oui. La piscine chauffée est réservée aux hôtes de la Villa Dvori, avec deux espaces bain de soleil dans un jardin méditerranéen."
+      },
+      {
+        "q": "Y a-t-il un parking ?",
+        "a": "Oui, le stationnement sur la propriété est gratuit."
+      },
+      {
+        "q": "Quelle est la durée minimale de séjour ?",
+        "a": "7 nuits, du samedi au samedi. Arrivée à partir de 16h00, départ avant 10h00."
+      },
+      {
+        "q": "Combien coûte un séjour ?",
+        "a": "Prix indicatif {year} : {min} – {max} par semaine pour toute la villa (jusqu'à 12 personnes), selon les dates. Envoyez-nous une demande pour une offre précise."
+      },
+      {
+        "q": "Comment réserver ?",
+        "a": "Envoyez-nous une demande par WhatsApp, téléphone ou e-mail et nous vous répondrons avec une offre personnalisée. Un acompte de 25 % du prix de location confirme la réservation. La villa est aussi disponible sur Airbnb."
+      },
+      {
+        "q": "Les animaux sont-ils acceptés ?",
+        "a": "Oui, un animal est le bienvenu."
+      }
+    ]
   }
 }

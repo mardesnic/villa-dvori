@@ -93,7 +93,10 @@
       "Willa może pomieścić maksymalnie 12 osób, wliczając w to dzieci i niemowlęta.",
       "Przy rezerwacji wymagany jest zadatek w wysokości 25% całkowitej ceny wynajmu.",
       "Zameldowanie odbywa się od godziny 16:00, a wymeldowanie do godziny 10:00."
-    ]
+    ],
+    "freeDates": "Wolne terminy {year} (od soboty do soboty, min. 7 nocy): {dates}.",
+    "noFreeDates": "Sezon {year} jest w pełni zarezerwowany.",
+    "price": "Orientacyjna cena {year}: {min} – {max} za tydzień za całą willę (do 12 gości), zależnie od terminu. Po dokładną ofertę prosimy o zapytanie."
   },
   "pages": {
     "home": {
@@ -176,5 +179,43 @@
     "decline": "Odrzuć",
     "accept": "Akceptuj",
     "settings": "Ustawienia cookie"
+  },
+  "faq": {
+    "label": "FAQ",
+    "heading": "CZĘSTO ZADAWANE PYTANIA",
+    "items": [
+      {
+        "q": "Ilu gości może zamieszkać w Villi Dvori?",
+        "a": "Do 12 gości, łącznie z dziećmi i niemowlętami. Willa ma trzy niezależne apartamenty, każdy z dwiema sypialniami, salonem, łazienką i osobną toaletą, więc pasuje dla trzech rodzin lub grupy przyjaciół. Cała willa jest wynajmowana tylko jednej grupie."
+      },
+      {
+        "q": "Jak daleko jest plaża?",
+        "a": "Spokojna plaża w zatoczce z krystalicznie czystą wodą jest 5 minut spacerem od willi w Podobučach."
+      },
+      {
+        "q": "Czy basen jest prywatny i podgrzewany?",
+        "a": "Tak. Z podgrzewanego basenu korzystają tylko goście Villi Dvori; obok są dwa miejsca do opalania w śródziemnomorskim ogrodzie."
+      },
+      {
+        "q": "Czy jest parking?",
+        "a": "Tak, parking na terenie posesji jest bezpłatny."
+      },
+      {
+        "q": "Jaki jest minimalny pobyt?",
+        "a": "7 nocy, od soboty do soboty. Zameldowanie od 16:00, wymeldowanie do 10:00."
+      },
+      {
+        "q": "Ile kosztuje pobyt?",
+        "a": "Orientacyjna cena {year}: {min} – {max} za tydzień za całą willę (do 12 gości), zależnie od terminu. Po dokładną ofertę prosimy o zapytanie."
+      },
+      {
+        "q": "Jak zarezerwować?",
+        "a": "Wyślij nam zapytanie przez WhatsApp, telefonicznie lub e-mailem, a odpowiemy indywidualną ofertą. Rezerwację potwierdza zaliczka w wysokości 25% ceny najmu. Willa jest dostępna także na Airbnb."
+      },
+      {
+        "q": "Czy zwierzęta są akceptowane?",
+        "a": "Tak, jedno zwierzę jest mile widziane."
+      }
+    ]
   }
 }

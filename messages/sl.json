@@ -93,7 +93,10 @@
       "Vila lahko sprejme največ 12 oseb, vključno z otroki in dojenčki.",
       "Ob rezervaciji je potrebno vplačati akontacijo v višini 25 % celotnega zneska najema.",
       "Prijava je mogoča od 16:00, odjava pa do 10:00."
-    ]
+    ],
+    "freeDates": "Prosti termini {year} (od sobote do sobote, min. 7 noči): {dates}.",
+    "noFreeDates": "Sezona {year} je zasedena.",
+    "price": "Okvirna cena {year}: {min} – {max} na teden za celotno vilo (do 12 gostov), odvisno od termina. Za natančno ponudbo nam pošljite povpraševanje."
   },
   "pages": {
     "home": {
@@ -176,5 +179,43 @@
     "decline": "Zavrni",
     "accept": "Sprejmi",
     "settings": "Nastavitve piškotkov"
+  },
+  "faq": {
+    "label": "Pogosta vprašanja",
+    "heading": "POGOSTA VPRAŠANJA",
+    "items": [
+      {
+        "q": "Koliko gostov lahko biva v Villi Dvori?",
+        "a": "Do 12 gostov, vključno z otroki in dojenčki. Vila ima tri ločene apartmaje, vsak z dvema spalnicama, dnevno sobo, kopalnico in ločenim WC-jem, zato je primerna za tri družine ali skupino prijateljev. Celotna vila se odda samo eni skupini."
+      },
+      {
+        "q": "Kako daleč je plaža?",
+        "a": "Mirna plaža v zalivu s kristalno čisto vodo je 5 minut hoje od vile v Podobučah."
+      },
+      {
+        "q": "Je bazen zaseben in ogrevan?",
+        "a": "Da. Ogrevani bazen uporabljajo samo gostje Ville Dvori, ob njem pa sta dve sončenji v sredozemskem vrtu."
+      },
+      {
+        "q": "Je na voljo parkirišče?",
+        "a": "Da, parkiranje na posesti je brezplačno."
+      },
+      {
+        "q": "Kakšno je minimalno bivanje?",
+        "a": "7 noči, od sobote do sobote. Prijava od 16:00, odjava do 10:00."
+      },
+      {
+        "q": "Koliko stane bivanje?",
+        "a": "Okvirna cena {year}: {min} – {max} na teden za celotno vilo (do 12 gostov), odvisno od termina. Za natančno ponudbo nam pošljite povpraševanje."
+      },
+      {
+        "q": "Kako rezerviram?",
+        "a": "Pošljite nam povpraševanje prek WhatsAppa, telefona ali e-pošte in odgovorili bomo z osebno ponudbo. Rezervacijo potrdi ara v višini 25 % cene najema. Vila je na voljo tudi na Airbnb."
+      },
+      {
+        "q": "So hišni ljubljenčki dovoljeni?",
+        "a": "Da, en hišni ljubljenček je dobrodošel."
+      }
+    ]
   }
 }
