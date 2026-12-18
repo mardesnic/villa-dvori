@@ -173,7 +173,7 @@
   },
   "cookies": {
     "title": "Cookies",
-    "text": "We use Google Analytics cookies to see how visitors find and use our site. Nothing is collected unless you accept.",
+    "text": "We use cookies for visitor statistics and advertising. Nothing is collected unless you accept.",
     "decline": "Decline",
     "accept": "Accept",
     "settings": "Cookie settings"

@@ -42,6 +42,20 @@ const subscribe = (l: () => void) => {
   listeners.add(l);
   return () => listeners.delete(l);
 };
+// One accept covers statistics and advertising, as the banner text says.
+const CONSENT_ALL = {
+  analytics_storage: 'granted',
+  ad_storage: 'granted',
+  ad_user_data: 'granted',
+  ad_personalization: 'granted',
+} as const;
+const CONSENT_NONE = {
+  analytics_storage: 'denied',
+  ad_storage: 'denied',
+  ad_user_data: 'denied',
+  ad_personalization: 'denied',
+} as const;
+
 const bannerVisible = () => settingsOpen || readConsent() === null;
 
 /**
@@ -55,7 +69,7 @@ function loadGoogleAnalytics() {
     `ga-disable-${GA_MEASUREMENT_ID}`
   ] = false;
   if (window.gtag) {
-    window.gtag('consent', 'update', { analytics_storage: 'granted' });
+    window.gtag('consent', 'update', CONSENT_ALL);
     return;
   }
   window.dataLayer = window.dataLayer || [];
@@ -64,14 +78,7 @@ function loadGoogleAnalytics() {
     // eslint-disable-next-line prefer-rest-params
     window.dataLayer!.push(arguments);
   };
-  // The banner asks only about Google Analytics, so advertising storage and
-  // signals stay off. Change the banner text before granting them.
-  window.gtag('consent', 'default', {
-    analytics_storage: 'granted',
-    ad_storage: 'denied',
-    ad_user_data: 'denied',
-    ad_personalization: 'denied',
-  });
+  window.gtag('consent', 'default', CONSENT_ALL);
   window.gtag('js', new Date());
   window.gtag('config', GA_MEASUREMENT_ID);
   const s = document.createElement('script');
@@ -133,14 +140,14 @@ export default function Analytics() {
       loadGoogleAnalytics();
     } else if (window.gtag) {
       // Withdrawn after an earlier accept: stop all hits (not only cookies)
-      // and drop GA cookies.
+      // and drop Google cookies.
       (window as unknown as Record<string, unknown>)[
         `ga-disable-${GA_MEASUREMENT_ID}`
       ] = true;
-      window.gtag('consent', 'update', { analytics_storage: 'denied' });
+      window.gtag('consent', 'update', CONSENT_NONE);
       document.cookie.split(';').forEach(c => {
         const name = c.split('=')[0].trim();
-        if (name.startsWith('_ga')) {
+        if (name.startsWith('_ga') || name.startsWith('_gcl')) {
           document.cookie = `${name}=; Max-Age=0; path=/; domain=.${window.location.hostname.replace(/^www\./, '')}`;
           document.cookie = `${name}=; Max-Age=0; path=/`;
         }

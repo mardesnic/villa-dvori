@@ -173,7 +173,7 @@
   },
   "cookies": {
     "title": "Cookies",
-    "text": "Nous utilisons les cookies de Google Analytics pour savoir comment les visiteurs trouvent et utilisent notre site. Rien n'est collecté sans votre accord.",
+    "text": "Nous utilisons des cookies pour les statistiques de visite et la publicité. Rien n'est collecté sans votre accord.",
     "decline": "Refuser",
     "accept": "Accepter",
     "settings": "Paramètres des cookies"

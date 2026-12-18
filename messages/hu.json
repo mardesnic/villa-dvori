@@ -173,7 +173,7 @@
   },
   "cookies": {
     "title": "Sütik",
-    "text": "A Google Analytics sütijeit használjuk, hogy lássuk, hogyan találják meg és használják a látogatók az oldalunkat. Hozzájárulása nélkül semmilyen adatot nem gyűjtünk.",
+    "text": "Sütiket használunk a látogatottsági statisztikákhoz és a hirdetésekhez. Hozzájárulása nélkül semmilyen adatot nem gyűjtünk.",
     "decline": "Elutasítom",
     "accept": "Elfogadom",
     "settings": "Süti beállítások"
