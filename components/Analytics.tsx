@@ -152,14 +152,14 @@ export default function Analytics() {
       <div className='cookie-banner__actions'>
         <button
           type='button'
-          className='btn-villa btn-villa--outline'
+          className='cookie-banner__decline'
           onClick={() => choose('denied')}
         >
           {t('decline')}
         </button>
         <button
           type='button'
-          className='btn-villa btn-villa--solid'
+          className='btn-villa cookie-banner__accept'
           onClick={() => choose('granted')}
         >
           {t('accept')}

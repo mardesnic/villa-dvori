@@ -260,8 +260,35 @@ body {
   justify-content: flex-end;
   flex-wrap: wrap;
 }
-.cookie-banner__actions .btn-villa {
-  padding: 0.5rem 1.2rem;
+.cookie-banner__actions {
+  align-items: center;
+}
+/* Accept is the prominent choice; Decline stays visible and one click away. */
+.cookie-banner__accept {
+  padding: 0.6rem 1.8rem;
+  border: 1.5px solid #333;
+  background: #333;
+  color: #fff;
+  font-weight: 600;
+}
+.cookie-banner__accept:hover {
+  background: #000;
+  border-color: #000;
+  color: #fff;
+}
+.cookie-banner__decline {
+  background: none;
+  border: none;
+  padding: 0.5rem 0.75rem;
+  font-family: var(--font-josefin), 'Josefin Sans', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  color: #888;
+  cursor: pointer;
+}
+.cookie-banner__decline:hover {
+  color: #333;
+  text-decoration: underline;
 }
 @media (max-width: 575.98px) {
   .cookie-banner {
@@ -270,9 +297,8 @@ body {
     bottom: 0.75rem;
     max-width: none;
   }
-  .cookie-banner__actions .btn-villa {
+  .cookie-banner__accept {
     flex: 1;
-    text-align: center;
   }
 }
 
