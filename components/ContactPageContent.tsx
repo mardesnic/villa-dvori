@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import TeamSection from '@/components/TeamSection';
 import ContactSection from '@/components/ContactSection';
+import FaqSection from '@/components/FaqSection';
 
 interface Props {
   heading: string;
@@ -57,6 +58,7 @@ export default function ContactPageContent({ heading, subtitle }: Props) {
       </div>
       <TeamSection />
       <ContactSection />
+      <FaqSection />
     </main>
   );
 }

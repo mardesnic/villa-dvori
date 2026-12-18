@@ -7,7 +7,15 @@ function fill(text: string, values: Record<string, string>) {
   return text.replace(/\{(\w+)\}/g, (m, k) => values[k] ?? m);
 }
 
-export default async function FaqSection() {
+/**
+ * `structuredData` adds the FAQPage JSON-LD. Google wants the same questions
+ * marked up on one page only, so only the homepage sets it.
+ */
+export default async function FaqSection({
+  structuredData = false,
+}: {
+  structuredData?: boolean;
+}) {
   const t = await getTranslations('faq');
   const locale = await getLocale();
   const values = priceValues(locale);
@@ -29,10 +37,12 @@ export default async function FaqSection() {
 
   return (
     <section id='faq' style={{ background: '#fff' }}>
-      <script
-        type='application/ld+json'
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      {structuredData && (
+        <script
+          type='application/ld+json'
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      )}
       <div className='container py-5'>
         <p className='section-label text-center mb-2'>{t('label')}</p>
         <h2

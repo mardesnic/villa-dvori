@@ -118,7 +118,7 @@ export default function HomePageContent({
       <LocationSection />
       <TeamSection />
       <ReviewsSection preview />
-      <FaqSection />
+      <FaqSection structuredData />
       <ContactSection />
     </main>
   );

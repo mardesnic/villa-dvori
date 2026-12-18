@@ -128,6 +128,18 @@ test('home pages carry the VacationRental and FAQPage JSON-LD', () => {
   }
 });
 
+test('contact pages show the FAQ without repeating its JSON-LD', () => {
+  for (const locale of locales) {
+    const html = read(outFile(locale, 'contact'));
+    const firstQ = loadMessages(locale).faq.items[0].q;
+    assert.ok(decode(html).includes(firstQ), `${locale}: FAQ missing`);
+    assert.ok(
+      !jsonLdBlocks(html).some(b => b['@type'] === 'FAQPage'),
+      `${locale}: FAQPage JSON-LD should only be on the homepage`
+    );
+  }
+});
+
 test('contact sections show free dates and the indicative price as text', () => {
   for (const locale of locales) {
     const html = decode(read(outFile(locale, 'contact')));
