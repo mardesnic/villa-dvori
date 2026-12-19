@@ -72,7 +72,18 @@ export function freePeriods(
   }
   if (cursor < seasonEnd)
     periods.push({ start: new Date(cursor), end: new Date(seasonEnd) });
-  return periods.filter(
-    p => (p.end.getTime() - p.start.getTime()) / 86400000 >= MIN_STAY
-  );
+  // Arrivals and departures are on Saturdays: move each start forward and
+  // each end back to a Saturday.
+  return periods
+    .map(p => {
+      const start = new Date(p.start);
+      start.setDate(start.getDate() + ((6 - start.getDay() + 7) % 7));
+      const end = new Date(p.end);
+      end.setDate(end.getDate() - ((end.getDay() + 1) % 7));
+      return { start, end };
+    })
+    .filter(
+      p =>
+        Math.round((p.end.getTime() - p.start.getTime()) / 86400000) >= MIN_STAY
+    );
 }
