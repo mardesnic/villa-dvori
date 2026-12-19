@@ -4,6 +4,7 @@ import SpaceSection from '@/components/SpaceSection';
 import GalleryGrid from '@/components/GalleryGrid';
 import ContactSection from '@/components/ContactSection';
 import { allPhotos } from '@/data/images';
+import { withAlts } from '@/lib/photos';
 
 interface Props {
   imgAlt: string;
@@ -16,7 +17,7 @@ interface Props {
   allPhotosTitle: string;
 }
 
-export default function GalleryPageContent({
+export default async function GalleryPageContent({
   imgAlt,
   heading,
   subtitle,
@@ -26,6 +27,7 @@ export default function GalleryPageContent({
   interiorSubtitle,
   allPhotosTitle,
 }: Props) {
+  const photos = await withAlts(allPhotos);
   return (
     <main style={{ paddingTop: 56 }}>
       <div style={{ position: 'relative', height: 320, overflow: 'hidden' }}>
@@ -82,7 +84,7 @@ export default function GalleryPageContent({
       />
 
       <div className='pb-4'>
-        <GalleryGrid images={allPhotos} layout='grid' title={allPhotosTitle} />
+        <GalleryGrid images={photos} layout='grid' title={allPhotosTitle} />
       </div>
 
       <SpaceSection />

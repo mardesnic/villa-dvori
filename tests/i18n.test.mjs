@@ -188,3 +188,14 @@ test('sitemap image entries point to files in public/', () => {
   assert.ok(urls.length > 0);
   for (const [, p] of urls) assert.ok(exists(`public${p}`), `${p} missing`);
 });
+
+test('every photo key in data/images.ts has a text in messages', () => {
+  const src = read('data/images.ts');
+  const keys = new Set(Object.keys(loadMessages('en').photos));
+  for (const n of Array.from({ length: 40 }, (_, i) => `p${i + 1}`)) {
+    assert.ok(keys.has(n), `photos.${n} missing`);
+  }
+  for (const [, key] of src.matchAll(/'((?:p|ext|int)\d+)'/g)) {
+    assert.ok(keys.has(key), `photos.${key} missing`);
+  }
+});

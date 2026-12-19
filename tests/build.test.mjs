@@ -229,3 +229,19 @@ test('location pages show how to get here and what is nearby', () => {
       assert.ok(html.includes(item.text), `${locale}: "${item.title}" missing`);
   }
 });
+
+test('photo pages describe every photo in the page language', () => {
+  for (const loc of locales) {
+    const html = decode(read(outFile(loc, 'photo')));
+    const photos = loadMessages(loc).photos;
+    for (const [key, text] of Object.entries(photos)) {
+      if (key.startsWith('p')) {
+        assert.ok(html.includes(`alt="${text}"`), `${loc} photo ${key} alt`);
+        assert.ok(
+          html.includes(`title="${text}"`),
+          `${loc} photo ${key} title`
+        );
+      }
+    }
+  }
+});

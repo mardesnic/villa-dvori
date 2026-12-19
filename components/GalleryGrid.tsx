@@ -7,6 +7,8 @@ import 'yet-another-react-lightbox/styles.css';
 import Counter from 'yet-another-react-lightbox/plugins/counter';
 import 'yet-another-react-lightbox/plugins/counter.css';
 import Zoom from 'yet-another-react-lightbox/plugins/zoom';
+import Captions from 'yet-another-react-lightbox/plugins/captions';
+import 'yet-another-react-lightbox/plugins/captions.css';
 
 interface GalleryImage {
   src: string;
@@ -20,6 +22,8 @@ interface Props {
   title?: string;
   subtitle?: string;
 }
+
+const captions = { descriptionTextAlign: 'center' as const };
 
 const btnStyle: React.CSSProperties = {
   padding: 0,
@@ -52,14 +56,20 @@ export default function GalleryGrid({
     setOpen(true);
   }, []);
 
-  const slides = images.map(img => ({ src: img.src, alt: img.alt }));
+  const slides = images.map(img => ({
+    src: img.src,
+    alt: img.alt,
+    description: img.alt,
+  }));
 
   const sectionHeader =
     title || subtitle ? (
       <div className='mb-3'>
         {title && <p className='section-label'>{title}</p>}
         {subtitle && (
-          <p style={{ color: '#666', fontSize: '0.9rem', marginTop: '0.25rem' }}>
+          <p
+            style={{ color: '#666', fontSize: '0.9rem', marginTop: '0.25rem' }}
+          >
             {subtitle}
           </p>
         )}
@@ -74,6 +84,7 @@ export default function GalleryGrid({
           <button
             className='gallery-btn exterior-grid-main'
             onClick={() => openLightbox(0)}
+            title={images[0].alt}
             onMouseEnter={hoverIn}
             onMouseLeave={hoverOut}
             style={btnStyle}
@@ -91,6 +102,7 @@ export default function GalleryGrid({
                 key={i}
                 className='gallery-btn'
                 onClick={() => openLightbox(i + 1)}
+                title={img.alt}
                 onMouseEnter={hoverIn}
                 onMouseLeave={hoverOut}
                 style={{ ...btnStyle, position: 'relative' }}
@@ -110,7 +122,8 @@ export default function GalleryGrid({
           close={() => setOpen(false)}
           index={index}
           slides={slides}
-          plugins={[Counter, Zoom]}
+          plugins={[Counter, Zoom, Captions]}
+          captions={captions}
         />
       </div>
     );
@@ -127,6 +140,7 @@ export default function GalleryGrid({
                 key={i}
                 className='gallery-btn'
                 onClick={() => openLightbox(i + 1)}
+                title={img.alt}
                 onMouseEnter={hoverIn}
                 onMouseLeave={hoverOut}
                 style={{ ...btnStyle, position: 'relative' }}
@@ -143,6 +157,7 @@ export default function GalleryGrid({
           <button
             className='gallery-btn interior-grid-main'
             onClick={() => openLightbox(0)}
+            title={images[0].alt}
             onMouseEnter={hoverIn}
             onMouseLeave={hoverOut}
             style={btnStyle}
@@ -160,7 +175,8 @@ export default function GalleryGrid({
           close={() => setOpen(false)}
           index={index}
           slides={slides}
-          plugins={[Counter, Zoom]}
+          plugins={[Counter, Zoom, Captions]}
+          captions={captions}
         />
       </div>
     );
@@ -175,6 +191,7 @@ export default function GalleryGrid({
             <button
               className='gallery-btn'
               onClick={() => openLightbox(i)}
+              title={img.alt}
               onMouseEnter={hoverIn}
               onMouseLeave={hoverOut}
               style={{
@@ -201,7 +218,8 @@ export default function GalleryGrid({
         close={() => setOpen(false)}
         index={index}
         slides={slides}
-        plugins={[Counter, Zoom]}
+        plugins={[Counter, Zoom, Captions]}
+        captions={captions}
       />
     </div>
   );
