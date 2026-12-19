@@ -32,6 +32,10 @@ Stack, deploy and the availability pipeline are described in README.md. This fil
 - Tests use the built-in `node:test`; no test framework is installed.
 - Format with Prettier (`.prettierrc`).
 
+## llms.txt
+
+- `public/llms.txt` is a plain summary of the villa for AI agents. It repeats facts from `messages/en.json` (capacity, rules, contact), so update it when those change. `npm test` checks that its links are in the sitemap.
+
 ## Analytics and Search Console
 
 - Google Analytics (GA4 `G-8E0LXCYR05`) lives in `components/Analytics.tsx`. gtag.js loads only after the visitor accepts the cookie banner, and only on villadvori.com, so localhost sends nothing. Clicks on WhatsApp, phone, e-mail and Airbnb links send one `contact_click` event with a `method` parameter.
