@@ -62,6 +62,56 @@
         "name": "Dubrownik",
         "sub": "2 godz. samochodem"
       }
+    },
+    "gettingThere": {
+      "heading": "DOJAZD",
+      "items": [
+        {
+          "title": "Lotnisko Dubrownik",
+          "text": "Około 2 godzin 15 minut samochodem (120–130 km)."
+        },
+        {
+          "title": "Lotnisko Split",
+          "text": "Około 3 godzin samochodem (około 230 km)."
+        },
+        {
+          "title": "Prom z Ploče",
+          "text": "Prom samochodowy Ploče – Trpanj skraca drogę z północy; Trpanj jest około 30 minut od willi."
+        },
+        {
+          "title": "Samochodem",
+          "text": "Polecamy samochód. Parking przy willi jest bezpłatny, a Orebić ze sklepami jest około 20 minut drogi."
+        }
+      ]
+    },
+    "nearby": {
+      "heading": "W POBLIŻU",
+      "items": [
+        {
+          "title": "Korčula",
+          "text": "Stare miasto na wyspie po drugiej stronie kanału, około 30 minut łodzią lub promem z Orebicia."
+        },
+        {
+          "title": "Park Narodowy Mljet",
+          "text": "Jeziora, lasy sosnowe i klasztor na wysepce, około 1 godziny łodzią."
+        },
+        {
+          "title": "Wina Dingač i Postup",
+          "text": "Winnice i rodzinne winiarnie wokół Potomje, około 25 minut samochodem."
+        },
+        {
+          "title": "Ston",
+          "text": "Mury miejskie oraz hodowle ostryg i małży w zatoce Mali Ston, około 1 godziny samochodem."
+        },
+        {
+          "title": "Orebić",
+          "text": "Plaże, nadmorska promenada i prom na Korčulę, około 20 minut samochodem."
+        },
+        {
+          "title": "Dubrownik",
+          "text": "Stare Miasto i mury obronne, około 2 godzin samochodem."
+        }
+      ]
     }
   },
   "team": {

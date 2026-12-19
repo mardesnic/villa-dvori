@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import LocationSection from '@/components/LocationSection';
+import GettingThereSection from '@/components/GettingThereSection';
 import ContactSection from '@/components/ContactSection';
 
 interface Props {
@@ -58,6 +59,7 @@ export default function LocationPageContent({ imgAlt, heading, subtitle }: Props
       </div>
 
       <LocationSection hideHeading />
+      <GettingThereSection />
       <ContactSection />
     </main>
   );

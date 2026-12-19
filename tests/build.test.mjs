@@ -220,3 +220,12 @@ test('video pages carry VideoObject JSON-LD with files that exist', () => {
     assert.match(video.uploadDate, /^\d{4}-\d{2}-\d{2}$/);
   }
 });
+
+test('location pages show how to get here and what is nearby', () => {
+  for (const locale of locales) {
+    const html = decode(read(outFile(locale, 'location')));
+    const { gettingThere, nearby } = loadMessages(locale).location;
+    for (const item of [...gettingThere.items, ...nearby.items])
+      assert.ok(html.includes(item.text), `${locale}: "${item.title}" missing`);
+  }
+});

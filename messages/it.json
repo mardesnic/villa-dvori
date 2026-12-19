@@ -62,6 +62,56 @@
         "name": "Dubrovnik",
         "sub": "2 ore in auto"
       }
+    },
+    "gettingThere": {
+      "heading": "COME ARRIVARE",
+      "items": [
+        {
+          "title": "Aeroporto di Dubrovnik",
+          "text": "Circa 2 ore e 15 minuti in auto (120–130 km)."
+        },
+        {
+          "title": "Aeroporto di Spalato",
+          "text": "Circa 3 ore in auto (circa 230 km)."
+        },
+        {
+          "title": "Traghetto da Ploče",
+          "text": "Il traghetto Ploče – Trpanj accorcia il viaggio da nord; Trpanj è a circa 30 minuti dalla villa."
+        },
+        {
+          "title": "In auto",
+          "text": "Consigliamo l’auto. Il parcheggio alla villa è gratuito e Orebić, con i suoi negozi, è a circa 20 minuti."
+        }
+      ]
+    },
+    "nearby": {
+      "heading": "NEI DINTORNI",
+      "items": [
+        {
+          "title": "Korčula",
+          "text": "La città vecchia sull’isola di fronte, a circa 30 minuti in barca o in traghetto da Orebić."
+        },
+        {
+          "title": "Parco nazionale di Mljet",
+          "text": "Laghi, pinete e un monastero su un isolotto, a circa 1 ora in barca."
+        },
+        {
+          "title": "Vini Dingač e Postup",
+          "text": "Vigneti e cantine di famiglia intorno a Potomje, a circa 25 minuti in auto."
+        },
+        {
+          "title": "Ston",
+          "text": "Le mura e gli allevamenti di ostriche e cozze della baia di Mali Ston, a circa 1 ora in auto."
+        },
+        {
+          "title": "Orebić",
+          "text": "Spiagge, lungomare e traghetto per Korčula, a circa 20 minuti in auto."
+        },
+        {
+          "title": "Dubrovnik",
+          "text": "La città vecchia e le sue mura, a circa 2 ore in auto."
+        }
+      ]
     }
   },
   "team": {

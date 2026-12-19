@@ -62,6 +62,56 @@
         "name": "Dubrovník",
         "sub": "2 hod. autem"
       }
+    },
+    "gettingThere": {
+      "heading": "JAK SE K NÁM DOSTAT",
+      "items": [
+        {
+          "title": "Letiště Dubrovník",
+          "text": "Asi 2 hodiny 15 minut autem (120–130 km)."
+        },
+        {
+          "title": "Letiště Split",
+          "text": "Asi 3 hodiny autem (zhruba 230 km)."
+        },
+        {
+          "title": "Trajekt z Ploče",
+          "text": "Trajekt Ploče – Trpanj zkracuje cestu ze severu; Trpanj je asi 30 minut od vily."
+        },
+        {
+          "title": "Autem",
+          "text": "Doporučujeme auto. Parkování u vily je zdarma a Orebić s obchody je asi 20 minut daleko."
+        }
+      ]
+    },
+    "nearby": {
+      "heading": "V OKOLÍ",
+      "items": [
+        {
+          "title": "Korčula",
+          "text": "Staré město na ostrově přes kanál, asi 30 minut lodí nebo trajektem z Orebiće."
+        },
+        {
+          "title": "Národní park Mljet",
+          "text": "Jezera, borové lesy a klášter na ostrůvku, asi 1 hodinu lodí."
+        },
+        {
+          "title": "Vína Dingač a Postup",
+          "text": "Vinice a rodinná vinařství kolem Potomje, asi 25 minut autem."
+        },
+        {
+          "title": "Ston",
+          "text": "Městské hradby a chovy ústřic a slávek v zálivu Mali Ston, asi 1 hodinu autem."
+        },
+        {
+          "title": "Orebić",
+          "text": "Pláže, promenáda u moře a trajekt na Korčulu, asi 20 minut autem."
+        },
+        {
+          "title": "Dubrovník",
+          "text": "Staré město a hradby, asi 2 hodiny autem."
+        }
+      ]
     }
   },
   "team": {

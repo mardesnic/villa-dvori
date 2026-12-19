@@ -62,6 +62,56 @@
         "name": "Dubrovnik",
         "sub": "2 uri z avtom"
       }
+    },
+    "gettingThere": {
+      "heading": "KAKO DO NAS",
+      "items": [
+        {
+          "title": "Letališče Dubrovnik",
+          "text": "Približno 2 uri in 15 minut z avtom (120–130 km)."
+        },
+        {
+          "title": "Letališče Split",
+          "text": "Približno 3 ure z avtom (okoli 230 km)."
+        },
+        {
+          "title": "Trajekt iz Ploč",
+          "text": "Trajekt Ploče – Trpanj skrajša pot s severa; Trpanj je približno 30 minut od vile."
+        },
+        {
+          "title": "Z avtom",
+          "text": "Priporočamo avto. Parkiranje pri vili je brezplačno, Orebić s trgovinami pa je oddaljen približno 20 minut."
+        }
+      ]
+    },
+    "nearby": {
+      "heading": "V BLIŽINI",
+      "items": [
+        {
+          "title": "Korčula",
+          "text": "Staro mesto na otoku čez kanal, približno 30 minut z ladjo ali s trajektom iz Orebića."
+        },
+        {
+          "title": "Narodni park Mljet",
+          "text": "Jezera, borovi gozdovi in samostan na otočku, približno 1 uro z ladjo."
+        },
+        {
+          "title": "Vina Dingač in Postup",
+          "text": "Vinogradi in družinske kleti okoli Potomja, približno 25 minut z avtom."
+        },
+        {
+          "title": "Ston",
+          "text": "Mestno obzidje ter gojišča ostrig in školjk v zalivu Mali Ston, približno 1 uro z avtom."
+        },
+        {
+          "title": "Orebić",
+          "text": "Plaže, obmorsko sprehajališče in trajekt za Korčulo, približno 20 minut z avtom."
+        },
+        {
+          "title": "Dubrovnik",
+          "text": "Staro mestno jedro in obzidje, približno 2 uri z avtom."
+        }
+      ]
     }
   },
   "team": {
