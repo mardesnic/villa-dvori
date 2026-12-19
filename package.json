@@ -9,7 +9,8 @@
     "lint": "eslint",
     "test": "node --experimental-strip-types --no-warnings --test tests/i18n.test.mjs tests/availability.test.mjs",
     "test:build": "node --test tests/build.test.mjs",
-    "check": "npm test && npm run lint && npm run build && npm run test:build"
+    "check": "npm test && npm run lint && npm run build && npm run test:build",
+    "health": "node scripts/health-check.mjs"
   },
   "dependencies": {
     "bootstrap": "^5.3.8",
