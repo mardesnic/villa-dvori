@@ -80,6 +80,8 @@
     "subtitle": "Küldje el nekünk ajánlatkérését — örömmel készítünk Önnek egy személyre szabott, egyedi ajánlatot",
     "airbnbText": "Elérhető az alábbi platformon is:",
     "whatsappMessage": "Jó napot! A Villa Dvoriban való tartózkodás ügyében írok.",
+    "whatsappWeek": "Jó napot! A Villa Dvori iránt érdeklődöm erre a hétre: {start} – {end}",
+    "calendarHint": "Kattintson egy szabad szombatra, és kérdezzen rá arra a hétre WhatsAppon.",
     "availabilityLabel": "Elérhetőség",
     "calendarBooked": "foglalt",
     "calendarAvailable": "szabad",

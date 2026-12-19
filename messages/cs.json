@@ -80,6 +80,8 @@
     "subtitle": "Zašlete nám poptávku a my vám rádi připravíme naši nejlepší nabídku na míru",
     "airbnbText": "Najdete nás také na platformě",
     "whatsappMessage": "Dobrý den, píšu ohledně pobytu ve Ville Dvori.",
+    "whatsappWeek": "Dobrý den, mám zájem o Villu Dvori na týden {start} – {end}.",
+    "calendarHint": "Klikněte na volnou sobotu a zeptejte se na ten týden přes WhatsApp.",
     "rulesLabel": "Domovní řád",
     "rules": [
       "Villa Dvori se pronajímá pouze jako celý objekt.",

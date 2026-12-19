@@ -5,9 +5,11 @@ import { useTranslations, useLocale } from 'next-intl';
 import {
   type BookedRange,
   isBooked,
+  isFreeWeek,
   isOffSeason,
   mergeRanges,
 } from '@/lib/availability';
+import { whatsAppHref } from './WhatsApp';
 
 function buildCells(year: number, month: number): (Date | null)[] {
   const first = new Date(year, month, 1);
@@ -40,6 +42,7 @@ function MonthCalendar({
   today,
   locale,
   dayNames,
+  weekHref,
 }: {
   year: number;
   month: number;
@@ -47,6 +50,9 @@ function MonthCalendar({
   today: Date;
   locale: string;
   dayNames: string[];
+  weekHref: (
+    saturday: Date
+  ) => { href: string; label: string; iso: string } | null;
 }) {
   const cells = buildCells(year, month);
   const monthLabel = new Intl.DateTimeFormat(locale, {
@@ -100,10 +106,28 @@ function MonthCalendar({
           const isSat = date.getDay() === 6;
           const muted = past || offSeason;
 
+          const week = isSat && !muted && !booked_ ? weekHref(date) : null;
+          const Cell = week ? 'a' : 'div';
+
           return (
-            <div
+            <Cell
               key={i}
+              {...(week && {
+                href: week.href,
+                target: '_blank',
+                rel: 'noopener noreferrer',
+                title: week.label,
+                'aria-label': week.label,
+                'data-week': week.iso,
+              })}
               style={{
+                display: 'block',
+                cursor: week ? 'pointer' : 'default',
+                textDecoration: booked_
+                  ? 'line-through'
+                  : week
+                    ? 'underline'
+                    : 'none',
                 textAlign: 'center',
                 padding: '6px 0',
                 fontSize: '1.15rem',
@@ -117,7 +141,6 @@ function MonthCalendar({
                       ? '#b08d6a'
                       : '#333',
                 fontWeight: isToday ? 800 : 600,
-                textDecoration: booked_ ? 'line-through' : 'none',
                 position: 'relative',
               }}
             >
@@ -137,7 +160,7 @@ function MonthCalendar({
                   }}
                 />
               )}
-            </div>
+            </Cell>
           );
         })}
       </div>
@@ -160,6 +183,25 @@ export default function AvailabilityCalendar({
   today.setHours(0, 0, 0, 0);
 
   const effectiveBooked = mergeRanges(booked);
+
+  // A free Saturday links to WhatsApp with that week already in the message.
+  const fullDate = new Intl.DateTimeFormat(locale, {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+  });
+  const weekHref = (saturday: Date) => {
+    if (!isFreeWeek(saturday, booked, today)) return null;
+    const end = new Date(saturday);
+    end.setDate(end.getDate() + 7);
+    const dates = { start: fullDate.format(saturday), end: fullDate.format(end) };
+    return {
+      href: whatsAppHref(t('whatsappWeek', dates)),
+      label: `${dates.start} – ${dates.end}`,
+      // Arrival date as YYYY-MM-DD for Analytics, the same in every language.
+      iso: `${saturday.getFullYear()}-${String(saturday.getMonth() + 1).padStart(2, '0')}-${String(saturday.getDate()).padStart(2, '0')}`,
+    };
+  };
 
   // Open on the month of the first bookable day, not on months that are all
   // off-season or booked; earlier months are not shown.
@@ -251,6 +293,7 @@ export default function AvailabilityCalendar({
             today={today}
             locale={locale}
             dayNames={dayNames}
+            weekHref={weekHref}
           />
         </div>
         <div className='col-12 col-md-6'>
@@ -261,10 +304,22 @@ export default function AvailabilityCalendar({
             today={today}
             locale={locale}
             dayNames={dayNames}
+            weekHref={weekHref}
           />
         </div>
       </div>
 
+      <p
+        style={{
+          fontSize: '0.85rem',
+          color: '#b08d6a',
+          marginTop: '1.25rem',
+          marginBottom: 0,
+          textAlign: 'center',
+        }}
+      >
+        {t('calendarHint')}
+      </p>
       <p
         style={{
           fontSize: '0.72rem',

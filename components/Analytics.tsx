@@ -118,8 +118,10 @@ export default function Analytics() {
     const onClick = (e: MouseEvent) => {
       const link = (e.target as Element | null)?.closest?.('a[href]');
       const method = link && contactMethod(link.getAttribute('href') ?? '');
-      if (method && window.gtag)
-        window.gtag('event', 'contact_click', { method });
+      if (!method || !window.gtag) return;
+      // Calendar links carry the requested week (data-week), sent as `week`.
+      const week = link.getAttribute('data-week');
+      window.gtag('event', 'contact_click', week ? { method, week } : { method });
     };
     document.addEventListener('click', onClick, true);
 

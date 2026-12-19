@@ -80,6 +80,8 @@
     "subtitle": "Send us your inquiry and we will be delighted to prepare our best personalized offer for you",
     "airbnbText": "Also available on",
     "whatsappMessage": "Hello, I'm writing about a stay at Villa Dvori.",
+    "whatsappWeek": "Hello, I'm interested in Villa Dvori for the week {start} – {end}.",
+    "calendarHint": "Click a free Saturday to ask about that week on WhatsApp.",
     "availabilityLabel": "Availability",
     "calendarBooked": "booked",
     "calendarAvailable": "available",

@@ -80,6 +80,8 @@
     "subtitle": "Inviaci la tua richiesta e saremo lieti di preparare la nostra migliore offerta personalizzata",
     "airbnbText": "Disponibile anche su",
     "whatsappMessage": "Buongiorno, vi scrivo per un soggiorno a Villa Dvori.",
+    "whatsappWeek": "Buongiorno, mi interessa Villa Dvori per la settimana {start} – {end}.",
+    "calendarHint": "Fai clic su un sabato libero per chiedere quella settimana su WhatsApp.",
     "availabilityLabel": "Disponibilità",
     "calendarBooked": "prenotato",
     "calendarAvailable": "disponibile",

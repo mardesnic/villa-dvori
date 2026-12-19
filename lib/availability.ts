@@ -87,3 +87,25 @@ export function freePeriods(
         Math.round((p.end.getTime() - p.start.getTime()) / 86400000) >= MIN_STAY
     );
 }
+
+/**
+ * Whether a guest can book the week that starts on `saturday`: it must be a
+ * Saturday from today on, the whole week in season (last departure 30
+ * September) and no booking overlapping it. Matches what freePeriods lists.
+ */
+export function isFreeWeek(
+  saturday: Date,
+  ranges: BookedRange[],
+  today: Date
+): boolean {
+  if (saturday.getDay() !== 6 || saturday < today || isOffSeason(saturday))
+    return false;
+  const end = new Date(saturday);
+  end.setDate(end.getDate() + MIN_STAY);
+  if (end > new Date(saturday.getFullYear(), 8, 30)) return false;
+  const s = saturday.getTime();
+  const e = end.getTime();
+  return !mergeRanges(ranges).some(
+    r => parseLocal(r.start) < e && parseLocal(r.end) > s
+  );
+}

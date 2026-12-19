@@ -38,6 +38,6 @@ Stack, deploy and the availability pipeline are described in README.md. This fil
 
 ## Analytics and Search Console
 
-- Google Analytics (GA4 `G-8E0LXCYR05`) lives in `components/Analytics.tsx`. gtag.js loads only after the visitor accepts the cookie banner, and only on villadvori.com, so localhost sends nothing. Clicks on WhatsApp, phone, e-mail and Airbnb links send one `contact_click` event with a `method` parameter.
+- Google Analytics (GA4 `G-8E0LXCYR05`) lives in `components/Analytics.tsx`. gtag.js loads only after the visitor accepts the cookie banner, and only on villadvori.com, so localhost sends nothing. Clicks on WhatsApp, phone, e-mail and Airbnb links send one `contact_click` event with a `method` parameter; free Saturdays in the calendar are WhatsApp links that also send the requested `week` (GA custom dimension "Week").
 - Do not add Google scripts to the static HTML; `test:build` fails if one appears before consent.
 - `GOOGLE_SITE_VERIFICATION` in `lib/metadata.ts` keeps the Search Console property verified. Do not remove it.

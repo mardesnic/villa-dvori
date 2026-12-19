@@ -80,6 +80,8 @@
     "subtitle": "Pošaljite nam upit i bit će nam iznimno drago pripremiti našu najbolju personaliziranu ponudu za vas",
     "airbnbText": "Dostupno i na platformi",
     "whatsappMessage": "Pozdrav, javljam se u vezi boravka u Villi Dvori.",
+    "whatsappWeek": "Pozdrav, zanima me Villa Dvori za tjedan {start} – {end}",
+    "calendarHint": "Kliknite slobodnu subotu i pitajte za taj tjedan na WhatsAppu.",
     "availabilityLabel": "Dostupnost",
     "calendarBooked": "rezervirano",
     "calendarAvailable": "slobodno",
