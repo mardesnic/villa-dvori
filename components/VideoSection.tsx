@@ -16,7 +16,11 @@ export default async function VideoSection({
 
   return (
     <section
-      style={{ position: 'relative', background: '#0a0a0a', overflow: 'hidden' }}
+      style={{
+        position: 'relative',
+        background: '#0a0a0a',
+        overflow: 'hidden',
+      }}
     >
       <Image
         src='/images/hero.webp'
@@ -30,7 +34,10 @@ export default async function VideoSection({
           transform: 'scale(1.05)',
         }}
       />
-      <div style={{ position: 'relative', zIndex: 1 }} className='container py-5'>
+      <div
+        style={{ position: 'relative', zIndex: 1 }}
+        className='container py-5'
+      >
         <div className='text-center mb-4'>
           <p
             className='section-label mb-2'
@@ -49,11 +56,15 @@ export default async function VideoSection({
           </Heading>
         </div>
 
-        <div className='mx-auto' style={{ maxWidth: 860, boxShadow: '0 20px 60px rgba(0,0,0,0.6)' }}>
+        <div
+          className='mx-auto'
+          style={{ maxWidth: 860, boxShadow: '0 20px 60px rgba(0,0,0,0.6)' }}
+        >
           <video
             controls
             playsInline
             preload='metadata'
+            poster='/videos/villa-dvori-poster.jpg'
             style={{ width: '100%', display: 'block', aspectRatio: '16/9' }}
           >
             <source src='/videos/villa-dvori.mp4' type='video/mp4' />

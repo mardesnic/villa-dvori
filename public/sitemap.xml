@@ -1,8 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://villadvori.com/</loc>
+    <image:image><image:loc>https://villadvori.com/images/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/exterior/1.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/exterior/2.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/exterior/3.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/exterior/4.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/exterior/5.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/38.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/37.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/interior/1.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/interior/2.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/interior/3.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/interior/4.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/interior/5.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://villadvori.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://villadvori.com/"/>
     <xhtml:link rel="alternate" hreflang="hr" href="https://villadvori.com/hr/"/>
@@ -273,6 +287,46 @@
   </url>
   <url>
     <loc>https://villadvori.com/photo/</loc>
+    <image:image><image:loc>https://villadvori.com/images/gallery/1.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/2.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/3.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/4.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/5.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/6.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/7.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/8.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/9.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/10.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/11.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/12.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/13.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/14.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/15.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/16.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/17.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/18.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/19.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/20.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/21.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/22.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/23.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/24.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/25.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/26.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/27.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/28.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/29.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/30.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/31.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/32.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/33.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/34.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/35.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/36.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/37.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/38.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/39.webp</image:loc></image:image>
+    <image:image><image:loc>https://villadvori.com/images/gallery/40.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://villadvori.com/photo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://villadvori.com/photo/"/>
     <xhtml:link rel="alternate" hreflang="hr" href="https://villadvori.com/hr/photo/"/>

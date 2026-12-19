@@ -178,3 +178,13 @@ test('llms.txt links only to pages listed in the sitemap', () => {
       `${url} is not in the sitemap`
     );
 });
+
+test('sitemap image entries point to files in public/', () => {
+  const urls = [
+    ...read('public/sitemap.xml').matchAll(
+      /<image:loc>https:\/\/villadvori\.com(\/[^<]+)<\/image:loc>/g
+    ),
+  ];
+  assert.ok(urls.length > 0);
+  for (const [, p] of urls) assert.ok(exists(`public${p}`), `${p} missing`);
+});

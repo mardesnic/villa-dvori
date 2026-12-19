@@ -205,3 +205,18 @@ test('every page carries the Search Console verification tag', () => {
     }
   }
 });
+
+test('video pages carry VideoObject JSON-LD with files that exist', () => {
+  for (const locale of locales) {
+    const video = jsonLdBlocks(read(outFile(locale, 'video'))).find(
+      b => b['@type'] === 'VideoObject'
+    );
+    assert.ok(video, `${locale}: VideoObject JSON-LD missing`);
+    for (const url of [video.contentUrl, video.thumbnailUrl])
+      assert.ok(
+        exists(`out${new URL(url).pathname}`),
+        `${locale}: ${url} not in out/`
+      );
+    assert.match(video.uploadDate, /^\d{4}-\d{2}-\d{2}$/);
+  }
+});

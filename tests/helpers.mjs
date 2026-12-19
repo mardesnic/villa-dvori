@@ -17,7 +17,9 @@ export function localePages() {
   const dir = path.join(root, 'app/[locale]');
   const pages = fs
     .readdirSync(dir, { withFileTypes: true })
-    .filter(d => d.isDirectory() && fs.existsSync(path.join(dir, d.name, 'page.tsx')))
+    .filter(
+      d => d.isDirectory() && fs.existsSync(path.join(dir, d.name, 'page.tsx'))
+    )
     .map(d => d.name);
   return ['', ...pages.sort()];
 }
@@ -30,7 +32,8 @@ export function loadMessages(locale) {
 export function flatten(obj, prefix = '', out = {}) {
   for (const [key, value] of Object.entries(obj)) {
     const p = prefix ? `${prefix}.${key}` : key;
-    if (value && typeof value === 'object' && !Array.isArray(value)) flatten(value, p, out);
+    if (value && typeof value === 'object' && !Array.isArray(value))
+      flatten(value, p, out);
     else out[p] = value;
   }
   return out;
