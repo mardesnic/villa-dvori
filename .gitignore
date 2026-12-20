@@ -42,3 +42,6 @@ next-env.d.ts
 
 # local scratch files
 /.temp/
+
+# Local Claude Code skills and settings (contain account details)
+.claude/
