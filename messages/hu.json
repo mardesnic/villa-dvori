@@ -112,7 +112,8 @@
           "text": "Az óváros és a városfalak, autóval körülbelül 2 óra."
         }
       ]
-    }
+    },
+    "guideLink": "Autóval érkezik? Olvassa el útikalauzunkat: útvonal, távolságok és strandok."
   },
   "team": {
     "label": "Az Önök házigazdái",
@@ -207,6 +208,13 @@
       "heading": "VÉLEMÉNYEK",
       "subtitle": "Ahol emlékek születnek és történetek íródnak",
       "imgAlt": "A Villa Dvori medencéje és mediterrán kertje"
+    },
+    "guide": {
+      "title": "Útikalauz: autóval a Pelješacra | Villa Dvori, Horvátország",
+      "description": "Autóval a Villa Dvoriba a Pelješacon: a Pelješaci híd, a Ploče–Trpanj komp, távolságok Közép-Európából, matricák és útdíj, mikor érdemes jönni és a közeli strandok.",
+      "heading": "ÚTIKALAUZ",
+      "subtitle": "Autóval a Pelješacra, strandok és gyakorlati tippek",
+      "imgAlt": "A podobučei öböl a Pelješac-félszigeten"
     }
   },
   "space": {
@@ -314,5 +322,105 @@
     "ext2": "Kőgrill és kültéri étkezőasztal a kertben",
     "int4": "Nyitott konyha étkezőasztallal",
     "int5": "Franciaágyas hálószoba szekrénnyel és pálmafára néző ablakkal"
+  },
+  "guide": {
+    "intro": "Vendégeink többsége autóval érkezik. Itt leírjuk, hogyan juthat el Magyarországról és Közép-Európából Podobučébe, mire számíthat útközben, mikor a legmelegebb a tenger, és milyen strandok vannak a közelben.",
+    "locationLink": "Többet Podobučéről és a környékről",
+    "footerLink": "Útikalauz",
+    "sections": [
+      {
+        "heading": "AUTÓVAL A PELJEŠACRA",
+        "items": [
+          {
+            "title": "Pelješaci híd",
+            "text": "Az A1-es autópályán haladjon délre a Ploče melletti végéig, majd keljen át a Pelješaci hídon Komarnától Brijestáig. A híd ingyenes, az út végig Horvátországban halad, így Neumnál nincs határellenőrzés."
+          },
+          {
+            "title": "Komp Ploče – Trpanj",
+            "text": "A Pločéből induló autós komp Trpanjban köt ki, kb. 30 percre a villától. Nyáron nézze meg a menetrendet, és érkezzen korábban."
+          },
+          {
+            "title": "Útdíj és matricák",
+            "text": "A horvát autópályákon a megtett távolság után kell útdíjat fizetni. Ausztria, Szlovénia, Magyarország, Csehország és Szlovákia e-matricát kér, amelyet az autópálya használata előtt online vásárolhat meg."
+          },
+          {
+            "title": "Parkolás",
+            "text": "A villánál a parkolás ingyenes."
+          }
+        ]
+      },
+      {
+        "heading": "TÁVOLSÁGOK AUTÓVAL",
+        "note": "Hozzávetőleges közúti távolság a villáig a Pelješaci hídon át. A pontos útvonalat a navigáció mutatja.",
+        "items": [
+          {
+            "title": "Budapest",
+            "text": "kb. 950 km"
+          },
+          {
+            "title": "Bécs",
+            "text": "kb. 950 km"
+          },
+          {
+            "title": "Ljubljana",
+            "text": "kb. 750 km"
+          },
+          {
+            "title": "München",
+            "text": "kb. 1 150 km"
+          },
+          {
+            "title": "Prága",
+            "text": "kb. 1 250 km"
+          },
+          {
+            "title": "Varsó",
+            "text": "kb. 1 650 km"
+          }
+        ]
+      },
+      {
+        "heading": "MIKOR ÉRDEMES JÖNNI",
+        "items": [
+          {
+            "title": "A tenger hőmérséklete",
+            "text": "A tenger augusztusban a legmelegebb, 25 °C körül. Júniusban és szeptemberben általában 22–24 °C, a strandok és az utak pedig nyugodtabbak."
+          },
+          {
+            "title": "Fűtött medence",
+            "text": "A privát medence fűtött, így akkor is kellemes, amikor a tenger még hűvös."
+          },
+          {
+            "title": "Szabad hetek",
+            "text": "A tartózkodás szombattól szombatig tart. A szabad heteket a kapcsolat oldalon lévő naptár mutatja."
+          }
+        ]
+      },
+      {
+        "heading": "STRANDOK ÉS TIPPEK",
+        "items": [
+          {
+            "title": "Podobuče",
+            "text": "Csendes öbölbeli strand kristálytiszta vízzel, 5 percnyi sétára a villától."
+          },
+          {
+            "title": "Trstenica, Orebić",
+            "text": "Orebić fő strandja, kavics és finom homok, fokozatosan mélyülő vízzel. Orebić autóval kb. 20 perc."
+          },
+          {
+            "title": "Divna",
+            "text": "Homokos-kavicsos öböl a félsziget északi oldalán, Trpanj közelében."
+          },
+          {
+            "title": "Bevásárlás",
+            "text": "Podobučében nincs bolt. A legközelebbi szupermarketek Orebićben vannak, 9 km-re, ezért érdemes útközben bevásárolni."
+          },
+          {
+            "title": "Halvacsora",
+            "text": "Podobučében két étterem van. A halvacsorát érdemes előre lefoglalni; szívesen foglalunk asztalt Önöknek."
+          }
+        ]
+      }
+    ]
   }
 }

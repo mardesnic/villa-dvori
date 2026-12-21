@@ -112,7 +112,8 @@
           "text": "Stare Miasto i mury obronne, około 2 godzin samochodem."
         }
       ]
-    }
+    },
+    "guideLink": "Przyjeżdżasz samochodem? Przeczytaj nasz przewodnik: trasa, odległości i plaże."
   },
   "team": {
     "label": "Wasi Gospodarze",
@@ -207,6 +208,13 @@
       "heading": "OPINIE",
       "subtitle": "Wspomnienia tworzone, historie dzielone",
       "imgAlt": "Basen i ogród Villa Dvori"
+    },
+    "guide": {
+      "title": "Przewodnik: samochodem na Pelješac | Villa Dvori, Chorwacja",
+      "description": "Jak dojechać samochodem do Villa Dvori na Pelješcu: most Pelješki, prom Ploče–Trpanj, odległości z Polski i Europy, winiety i opłaty, kiedy przyjechać i plaże w okolicy.",
+      "heading": "PRZEWODNIK",
+      "subtitle": "Samochodem na Pelješac, plaże i praktyczne wskazówki",
+      "imgAlt": "Zatoka Podobuče na półwyspie Pelješac"
     }
   },
   "space": {
@@ -314,5 +322,105 @@
     "ext2": "Kamienny grill i stół w ogrodzie",
     "int4": "Otwarta kuchnia ze stołem",
     "int5": "Sypialnia z podwójnym łóżkiem, szafą i oknem z widokiem na palmę"
+  },
+  "guide": {
+    "intro": "Większość naszych gości przyjeżdża samochodem. Tutaj opisujemy, jak dojechać do Podobuče z Polski i Europy Środkowej, czego spodziewać się w drodze, kiedy morze jest najcieplejsze i jakie plaże są w pobliżu.",
+    "locationLink": "Więcej o Podobuče i okolicy",
+    "footerLink": "Przewodnik",
+    "sections": [
+      {
+        "heading": "SAMOCHODEM NA PELJEŠAC",
+        "items": [
+          {
+            "title": "Most Pelješki",
+            "text": "Jedź autostradą A1 na południe do jej końca koło Ploče, a potem przejedź mostem Pelješkim z Komarny do Brijesty. Most jest bezpłatny, a droga cały czas biegnie przez Chorwację, więc nie ma kontroli granicznej w Neum."
+          },
+          {
+            "title": "Prom Ploče – Trpanj",
+            "text": "Prom samochodowy z Ploče przypływa do Trpanj, około 30 minut od willi. Latem sprawdź rozkład i przyjedź wcześniej."
+          },
+          {
+            "title": "Opłaty drogowe",
+            "text": "Na chorwackich autostradach płaci się za przejechany odcinek. Austria, Słowenia, Węgry, Czechy i Słowacja wymagają e-winiety, którą kupuje się online przed wjazdem na ich autostrady."
+          },
+          {
+            "title": "Parking",
+            "text": "Parking przy willi jest bezpłatny."
+          }
+        ]
+      },
+      {
+        "heading": "ODLEGŁOŚCI SAMOCHODEM",
+        "note": "Przybliżona odległość drogowa do willi przez most Pelješki. Dokładną trasę pokaże nawigacja.",
+        "items": [
+          {
+            "title": "Warszawa",
+            "text": "ok. 1650 km"
+          },
+          {
+            "title": "Praga",
+            "text": "ok. 1250 km"
+          },
+          {
+            "title": "Monachium",
+            "text": "ok. 1150 km"
+          },
+          {
+            "title": "Wiedeń",
+            "text": "ok. 950 km"
+          },
+          {
+            "title": "Budapeszt",
+            "text": "ok. 950 km"
+          },
+          {
+            "title": "Lublana",
+            "text": "ok. 750 km"
+          }
+        ]
+      },
+      {
+        "heading": "KIEDY PRZYJECHAĆ",
+        "items": [
+          {
+            "title": "Temperatura morza",
+            "text": "Morze jest najcieplejsze w sierpniu, około 25 °C. W czerwcu i wrześniu ma zwykle 22–24 °C, a plaże i drogi są spokojniejsze."
+          },
+          {
+            "title": "Podgrzewany basen",
+            "text": "Prywatny basen jest podgrzewany, więc jest przyjemny nawet wtedy, gdy morze jest jeszcze chłodne."
+          },
+          {
+            "title": "Wolne terminy",
+            "text": "Pobyty trwają od soboty do soboty. Wolne tygodnie są w kalendarzu na stronie kontaktowej."
+          }
+        ]
+      },
+      {
+        "heading": "PLAŻE I WSKAZÓWKI",
+        "items": [
+          {
+            "title": "Podobuče",
+            "text": "Spokojna plaża w zatoce z krystalicznie czystą wodą, 5 minut pieszo od willi."
+          },
+          {
+            "title": "Trstenica, Orebić",
+            "text": "Główna plaża Orebića, żwir i drobny piasek z łagodnym zejściem do morza. Do Orebića jest około 20 minut samochodem."
+          },
+          {
+            "title": "Divna",
+            "text": "Zatoka z piaskiem i żwirem na północnej stronie półwyspu, niedaleko Trpanj."
+          },
+          {
+            "title": "Zakupy",
+            "text": "W Podobuče nie ma sklepu. Najbliższe supermarkety są w Orebiću, 9 km dalej, więc warto zrobić zakupy po drodze."
+          },
+          {
+            "title": "Kolacja z rybą",
+            "text": "W Podobuče są dwie restauracje. Kolację z rybą najlepiej zarezerwować wcześniej; chętnie zarezerwujemy dla Was stolik."
+          }
+        ]
+      }
+    ]
   }
 }

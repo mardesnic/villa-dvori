@@ -1,4 +1,5 @@
 import { getTranslations } from 'next-intl/server';
+import { Link } from '@/i18n/navigation';
 
 type Item = { title: string; text: string };
 
@@ -39,6 +40,11 @@ export default async function GettingThereSection() {
             </div>
           ))}
         </div>
+        <p className='text-center mt-4 mb-0'>
+          <Link href='/guide' style={{ color: '#555' }}>
+            {t('guideLink')}
+          </Link>
+        </p>
       </div>
     </section>
   );

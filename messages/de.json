@@ -112,7 +112,8 @@
           "text": "Die Altstadt und ihre Mauern, etwa 2 Stunden mit dem Auto."
         }
       ]
-    }
+    },
+    "guideLink": "Sie kommen mit dem Auto? Lesen Sie unseren Reiseführer: Route, Entfernungen und Strände."
   },
   "team": {
     "label": "Ihre Gastgeber",
@@ -207,6 +208,13 @@
       "heading": "BEWERTUNGEN",
       "subtitle": "Erinnerungen geschaffen, Geschichten geteilt",
       "imgAlt": "Pool und Garten der Villa Dvori"
+    },
+    "guide": {
+      "title": "Reiseführer: mit dem Auto nach Pelješac | Villa Dvori, Kroatien",
+      "description": "Mit dem Auto zur Villa Dvori auf Pelješac: Pelješac-Brücke, Fähre Ploče–Trpanj, Entfernungen aus Mitteleuropa, Vignetten und Maut, beste Reisezeit und Strände in der Nähe.",
+      "heading": "REISEFÜHRER",
+      "subtitle": "Mit dem Auto nach Pelješac, Strände und praktische Tipps",
+      "imgAlt": "Bucht von Podobuče auf der Halbinsel Pelješac"
     }
   },
   "space": {
@@ -314,5 +322,105 @@
     "ext2": "Steingrill und Esstisch im Freien im Garten",
     "int4": "Offene Küche mit Esstisch",
     "int5": "Doppelzimmer mit Kleiderschrank und Fenster mit Blick auf eine Palme"
+  },
+  "guide": {
+    "intro": "Die meisten unserer Gäste reisen mit dem Auto an. Hier steht, wie Sie aus Deutschland, Österreich und Mitteleuropa nach Podobuče kommen, was Sie unterwegs erwartet, wann das Meer am wärmsten ist und welche Strände in der Nähe liegen.",
+    "locationLink": "Mehr über Podobuče und die Umgebung",
+    "footerLink": "Reiseführer",
+    "sections": [
+      {
+        "heading": "MIT DEM AUTO NACH PELJEŠAC",
+        "items": [
+          {
+            "title": "Pelješac-Brücke",
+            "text": "Fahren Sie auf der Autobahn A1 nach Süden bis zu ihrem Ende bei Ploče und überqueren Sie dann die Pelješac-Brücke von Komarna nach Brijesta. Die Brücke ist kostenlos und die Straße bleibt in Kroatien, es gibt also keine Grenzkontrolle bei Neum."
+          },
+          {
+            "title": "Fähre Ploče – Trpanj",
+            "text": "Die Autofähre aus Ploče legt in Trpanj an, etwa 30 Minuten von der Villa. Prüfen Sie im Sommer den Fahrplan und seien Sie früh da."
+          },
+          {
+            "title": "Maut und Vignetten",
+            "text": "Auf kroatischen Autobahnen zahlt man Maut nach gefahrener Strecke. Österreich, Slowenien, Ungarn, Tschechien und die Slowakei verlangen eine digitale Vignette, die Sie vor der Fahrt auf ihren Autobahnen online kaufen."
+          },
+          {
+            "title": "Parken",
+            "text": "Parken an der Villa ist kostenlos."
+          }
+        ]
+      },
+      {
+        "heading": "ENTFERNUNGEN MIT DEM AUTO",
+        "note": "Ungefähre Straßenentfernung zur Villa über die Pelješac-Brücke. Die genaue Route zeigt Ihr Navi.",
+        "items": [
+          {
+            "title": "München",
+            "text": "ca. 1.150 km"
+          },
+          {
+            "title": "Wien",
+            "text": "ca. 950 km"
+          },
+          {
+            "title": "Ljubljana",
+            "text": "ca. 750 km"
+          },
+          {
+            "title": "Budapest",
+            "text": "ca. 950 km"
+          },
+          {
+            "title": "Prag",
+            "text": "ca. 1.250 km"
+          },
+          {
+            "title": "Warschau",
+            "text": "ca. 1.650 km"
+          }
+        ]
+      },
+      {
+        "heading": "WANN ANREISEN",
+        "items": [
+          {
+            "title": "Wassertemperatur",
+            "text": "Am wärmsten ist das Meer im August, um 25 °C. Im Juni und September hat es meist 22–24 °C, und Strände und Straßen sind ruhiger."
+          },
+          {
+            "title": "Beheizter Pool",
+            "text": "Der private Pool ist beheizt und daher auch angenehm, wenn das Meer noch kühl ist."
+          },
+          {
+            "title": "Freie Wochen",
+            "text": "Aufenthalte gehen von Samstag bis Samstag. Freie Wochen sehen Sie im Kalender auf der Kontaktseite."
+          }
+        ]
+      },
+      {
+        "heading": "STRÄNDE UND TIPPS",
+        "items": [
+          {
+            "title": "Podobuče",
+            "text": "Ein ruhiger Strand in einer Bucht mit kristallklarem Wasser, 5 Gehminuten von der Villa."
+          },
+          {
+            "title": "Trstenica, Orebić",
+            "text": "Der Hauptstrand von Orebić, Kies und feiner Sand mit flachem Einstieg ins Meer. Orebić ist etwa 20 Autominuten entfernt."
+          },
+          {
+            "title": "Divna",
+            "text": "Eine Bucht mit Sand und Kies an der Nordseite der Halbinsel, bei Trpanj."
+          },
+          {
+            "title": "Einkaufen",
+            "text": "In Podobuče gibt es keinen Laden. Die nächsten Supermärkte sind in Orebić, 9 km entfernt, also am besten unterwegs einkaufen."
+          },
+          {
+            "title": "Fischessen",
+            "text": "In Podobuče gibt es zwei Restaurants. Reservieren Sie ein Fischessen im Voraus; wir reservieren gern einen Tisch für Sie."
+          }
+        ]
+      }
+    ]
   }
 }

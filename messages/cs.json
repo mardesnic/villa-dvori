@@ -112,7 +112,8 @@
           "text": "Staré město a hradby, asi 2 hodiny autem."
         }
       ]
-    }
+    },
+    "guideLink": "Přijedete autem? Přečtěte si náš průvodce: trasa, vzdálenosti a pláže."
   },
   "team": {
     "label": "Vaši hostitelé",
@@ -207,6 +208,13 @@
       "heading": "RECENZE",
       "subtitle": "Kde se rodí vzpomínky a sdílejí příběhy",
       "imgAlt": "Bazén a zahrada Villa Dvori"
+    },
+    "guide": {
+      "title": "Průvodce: autem na Pelješac | Villa Dvori, Chorvatsko",
+      "description": "Jak dojet autem do Villa Dvori na Pelješci: Pelješský most, trajekt Ploče–Trpanj, vzdálenosti ze střední Evropy, dálniční známky a mýto, kdy přijet a pláže v okolí.",
+      "heading": "PRŮVODCE",
+      "subtitle": "Autem na Pelješac, pláže a praktické tipy",
+      "imgAlt": "Zátoka Podobuče na poloostrově Pelješac"
     }
   },
   "space": {
@@ -314,5 +322,105 @@
     "ext2": "Kamenný gril a venkovní jídelní stůl v zahradě",
     "int4": "Otevřená kuchyně s jídelním stolem",
     "int5": "Ložnice s manželskou postelí, skříní a oknem s výhledem na palmu"
+  },
+  "guide": {
+    "intro": "Většina našich hostů přijíždí autem. Zde najdete, jak se do Podobuče dostat z Česka a střední Evropy, co vás čeká na cestě, kdy je moře nejteplejší a jaké pláže jsou nablízku.",
+    "locationLink": "Více o Podobuče a okolí",
+    "footerLink": "Průvodce",
+    "sections": [
+      {
+        "heading": "AUTEM NA PELJEŠAC",
+        "items": [
+          {
+            "title": "Pelješský most",
+            "text": "Jeďte po dálnici A1 na jih až na její konec u Ploče a pak přejeďte Pelješský most z Komarny do Brijesty. Most je zdarma a silnice vede celou dobu Chorvatskem, takže u Neumu není hraniční kontrola."
+          },
+          {
+            "title": "Trajekt Ploče – Trpanj",
+            "text": "Trajekt pro auta z Ploče připlouvá do Trpanje, asi 30 minut od vily. V létě si zkontrolujte jízdní řád a přijeďte s předstihem."
+          },
+          {
+            "title": "Mýto a dálniční známky",
+            "text": "Na chorvatských dálnicích se platí mýto podle ujeté vzdálenosti. Rakousko, Slovinsko, Maďarsko, Česko a Slovensko vyžadují elektronickou dálniční známku, kterou koupíte online před jízdou po jejich dálnicích."
+          },
+          {
+            "title": "Parkování",
+            "text": "Parkování u vily je zdarma."
+          }
+        ]
+      },
+      {
+        "heading": "VZDÁLENOSTI AUTEM",
+        "note": "Přibližná vzdálenost po silnici k vile přes Pelješský most. Přesnou trasu ukáže navigace.",
+        "items": [
+          {
+            "title": "Praha",
+            "text": "asi 1 250 km"
+          },
+          {
+            "title": "Vídeň",
+            "text": "asi 950 km"
+          },
+          {
+            "title": "Budapešť",
+            "text": "asi 950 km"
+          },
+          {
+            "title": "Mnichov",
+            "text": "asi 1 150 km"
+          },
+          {
+            "title": "Lublaň",
+            "text": "asi 750 km"
+          },
+          {
+            "title": "Varšava",
+            "text": "asi 1 650 km"
+          }
+        ]
+      },
+      {
+        "heading": "KDY PŘIJET",
+        "items": [
+          {
+            "title": "Teplota moře",
+            "text": "Moře je nejteplejší v srpnu, kolem 25 °C. V červnu a září mívá 22–24 °C a pláže i silnice jsou klidnější."
+          },
+          {
+            "title": "Vyhřívaný bazén",
+            "text": "Soukromý bazén je vyhřívaný, takže je příjemný, i když je moře ještě chladné."
+          },
+          {
+            "title": "Volné termíny",
+            "text": "Pobyty jsou od soboty do soboty. Volné týdny najdete v kalendáři na stránce kontaktu."
+          }
+        ]
+      },
+      {
+        "heading": "PLÁŽE A TIPY",
+        "items": [
+          {
+            "title": "Podobuče",
+            "text": "Klidná pláž v zátoce s křišťálově čistou vodou, 5 minut chůze od vily."
+          },
+          {
+            "title": "Trstenica, Orebić",
+            "text": "Hlavní pláž v Orebići, oblázky a jemný písek s pozvolným vstupem do moře. Do Orebiće je to autem asi 20 minut."
+          },
+          {
+            "title": "Divna",
+            "text": "Zátoka s pískem a oblázky na severní straně poloostrova, nedaleko Trpanje."
+          },
+          {
+            "title": "Nákupy",
+            "text": "V Podobuče není obchod. Nejbližší supermarkety jsou v Orebići, 9 km odsud, proto nakupte cestou."
+          },
+          {
+            "title": "Rybí večeře",
+            "text": "V Podobuče jsou dvě restaurace. Rybí večeři si rezervujte předem; stůl vám rádi zarezervujeme."
+          }
+        ]
+      }
+    ]
   }
 }

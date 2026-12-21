@@ -112,7 +112,8 @@
           "text": "The Old Town and its walls, about 2 hours by car."
         }
       ]
-    }
+    },
+    "guideLink": "Coming by car? Read our travel guide: route, distances and beaches."
   },
   "team": {
     "label": "Your Hosts",
@@ -207,6 +208,13 @@
       "heading": "REVIEWS",
       "subtitle": "Memories made, stories shared",
       "imgAlt": "Villa Dvori pool and garden"
+    },
+    "guide": {
+      "title": "Travel Guide: Driving to Pelješac | Villa Dvori, Croatia",
+      "description": "How to drive to Villa Dvori on Pelješac: the Pelješac Bridge, the Ploče–Trpanj ferry, distances from Central Europe, vignettes and tolls, when to come and nearby beaches.",
+      "heading": "TRAVEL GUIDE",
+      "subtitle": "By car to Pelješac, beaches and practical tips",
+      "imgAlt": "Podobuče bay on the Pelješac peninsula"
     }
   },
   "space": {
@@ -314,5 +322,105 @@
     "ext2": "Stone barbecue and outdoor dining table in the garden",
     "int4": "Open kitchen with a dining table",
     "int5": "Double bedroom with a wardrobe and a window onto a palm tree"
+  },
+  "guide": {
+    "intro": "Most of our guests arrive by car. Here is how to reach Podobuče from Central Europe, what to expect on the road, when the sea is warmest and which beaches are close by.",
+    "locationLink": "More about Podobuče and the places nearby",
+    "footerLink": "Travel guide",
+    "sections": [
+      {
+        "heading": "BY CAR TO PELJEŠAC",
+        "items": [
+          {
+            "title": "Pelješac Bridge",
+            "text": "Follow the A1 motorway south to its end near Ploče, then cross the Pelješac Bridge from Komarna to Brijesta. The bridge is free and the road stays in Croatia, so there is no border check at Neum."
+          },
+          {
+            "title": "Ferry Ploče – Trpanj",
+            "text": "The car ferry from Ploče lands in Trpanj, about 30 minutes from the villa. In summer, check the timetable and arrive early."
+          },
+          {
+            "title": "Motorway charges",
+            "text": "Croatian motorways charge a toll by distance. Austria, Slovenia, Hungary, the Czech Republic and Slovakia need an e-vignette, which you buy online before you drive on their motorways."
+          },
+          {
+            "title": "Parking",
+            "text": "Parking at the villa is free."
+          }
+        ]
+      },
+      {
+        "heading": "DRIVING DISTANCES",
+        "note": "Approximate road distance to the villa via the Pelješac Bridge. Your navigation will show the exact route.",
+        "items": [
+          {
+            "title": "Ljubljana",
+            "text": "about 750 km"
+          },
+          {
+            "title": "Vienna",
+            "text": "about 950 km"
+          },
+          {
+            "title": "Budapest",
+            "text": "about 950 km"
+          },
+          {
+            "title": "Munich",
+            "text": "about 1,150 km"
+          },
+          {
+            "title": "Prague",
+            "text": "about 1,250 km"
+          },
+          {
+            "title": "Warsaw",
+            "text": "about 1,650 km"
+          }
+        ]
+      },
+      {
+        "heading": "WHEN TO COME",
+        "items": [
+          {
+            "title": "Sea temperature",
+            "text": "The sea is warmest in August, around 25 °C. In June and September it is usually 22–24 °C, and the beaches and roads are quieter."
+          },
+          {
+            "title": "Heated pool",
+            "text": "The private pool is heated, so it is pleasant even when the sea is still cool."
+          },
+          {
+            "title": "Free weeks",
+            "text": "Stays run Saturday to Saturday. Free weeks are shown in the calendar on the contact page."
+          }
+        ]
+      },
+      {
+        "heading": "BEACHES AND TIPS",
+        "items": [
+          {
+            "title": "Podobuče",
+            "text": "A quiet cove beach with crystal-clear water, a 5-minute walk from the villa."
+          },
+          {
+            "title": "Trstenica, Orebić",
+            "text": "Orebić’s main beach, pebbles and fine sand with a gentle slope into the sea. Orebić is about 20 minutes by car."
+          },
+          {
+            "title": "Divna",
+            "text": "A cove of sand and pebbles on the north side of the peninsula, near Trpanj."
+          },
+          {
+            "title": "Shopping",
+            "text": "There is no shop in Podobuče. The nearest supermarkets are in Orebić, 9 km away, so stock up on the way."
+          },
+          {
+            "title": "Fish dinner",
+            "text": "Podobuče has two restaurants. Book a fish dinner ahead; we are happy to reserve a table for you."
+          }
+        ]
+      }
+    ]
   }
 }

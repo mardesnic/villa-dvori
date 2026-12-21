@@ -261,3 +261,27 @@ test('internal links point to built files and English links have no /en/ prefix'
     }
   }
 });
+
+test('guide pages show every section and link back to the location page', () => {
+  for (const locale of locales) {
+    const html = decode(read(outFile(locale, 'guide')));
+    const { guide, location } = loadMessages(locale);
+    for (const { heading, items } of guide.sections) {
+      assert.ok(html.includes(heading), `${locale}: "${heading}" missing`);
+      for (const item of items)
+        assert.ok(
+          html.includes(item.text),
+          `${locale}: "${item.title}" missing`
+        );
+    }
+    assert.ok(
+      html.includes(guide.locationLink),
+      `${locale}: location link missing`
+    );
+    const loc = decode(read(outFile(locale, 'location')));
+    assert.ok(
+      loc.includes(location.guideLink),
+      `${locale}: guide link missing on location page`
+    );
+  }
+});

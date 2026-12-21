@@ -2,7 +2,7 @@
 
 import { useLocale, useTranslations } from 'next-intl';
 import { openCookieSettings } from './Analytics';
-import { usePathname, localePath } from '@/i18n/navigation';
+import { Link, usePathname, localePath } from '@/i18n/navigation';
 import { useRouter } from 'next/navigation';
 import { LOCALES } from '@/lib/locales';
 import { rememberLanguageChoice } from './LanguageSuggest';
@@ -12,6 +12,7 @@ export default function Footer() {
   const pathname = usePathname();
   const router = useRouter();
   const tc = useTranslations('cookies');
+  const tg = useTranslations('guide');
 
   const switchLocale = (next: string) => {
     rememberLanguageChoice();
@@ -42,7 +43,13 @@ export default function Footer() {
                   cursor: active ? 'default' : 'pointer',
                 }}
               >
-                <img src={flag} alt={label} width={18} height={13} style={{ display: 'block', opacity: active ? 1 : 0.6 }} />
+                <img
+                  src={flag}
+                  alt={label}
+                  width={18}
+                  height={13}
+                  style={{ display: 'block', opacity: active ? 1 : 0.6 }}
+                />
               </button>
             );
           })}
@@ -54,7 +61,15 @@ export default function Footer() {
         >
           © {new Date().getFullYear()} Villa Dvori · Podobuče, Pelješac, Croatia
           {' · '}
-          <button type='button' className='footer-link' onClick={openCookieSettings}>
+          <Link href='/guide' className='footer-link'>
+            {tg('footerLink')}
+          </Link>
+          {' · '}
+          <button
+            type='button'
+            className='footer-link'
+            onClick={openCookieSettings}
+          >
             {tc('settings')}
           </button>
         </p>

@@ -112,7 +112,8 @@
           "text": "Staro mestno jedro in obzidje, približno 2 uri z avtom."
         }
       ]
-    }
+    },
+    "guideLink": "Prihajate z avtom? Preberite naš vodnik: pot, razdalje in plaže."
   },
   "team": {
     "label": "Vaši gostitelji",
@@ -207,6 +208,13 @@
       "heading": "MNENJA",
       "subtitle": "Ustvarjeni spomini, deljene zgodbe",
       "imgAlt": "Bazen in vrt Villa Dvori"
+    },
+    "guide": {
+      "title": "Vodnik: z avtom na Pelješac | Villa Dvori, Hrvaška",
+      "description": "Kako z avtom do Ville Dvori na Pelješcu: Pelješki most, trajekt Ploče–Trpanj, razdalje iz srednje Evrope, vinjete in cestnine, kdaj priti in plaže v bližini.",
+      "heading": "POTOVALNI VODNIK",
+      "subtitle": "Z avtom na Pelješac, plaže in praktični nasveti",
+      "imgAlt": "Zaliv Podobuče na polotoku Pelješac"
     }
   },
   "space": {
@@ -314,5 +322,105 @@
     "ext2": "Kamniti žar in zunanja jedilna miza na vrtu",
     "int4": "Odprta kuhinja z jedilno mizo",
     "int5": "Spalnica z zakonsko posteljo, omaro in oknom s pogledom na palmo"
+  },
+  "guide": {
+    "intro": "Večina naših gostov pride z avtom. Tukaj piše, kako iz Slovenije in srednje Evrope priti do Podobuč, kaj vas čaka na cesti, kdaj je morje najtoplejše in katere plaže so blizu.",
+    "locationLink": "Več o Podobučah in okolici",
+    "footerLink": "Potovalni vodnik",
+    "sections": [
+      {
+        "heading": "Z AVTOM NA PELJEŠAC",
+        "items": [
+          {
+            "title": "Pelješki most",
+            "text": "Po avtocesti A1 se peljite proti jugu do njenega konca pri Pločah, nato prečkajte Pelješki most od Komarne do Brijeste. Most je brezplačen, cesta pa ves čas poteka po Hrvaški, zato pri Neumu ni mejne kontrole."
+          },
+          {
+            "title": "Trajekt Ploče – Trpanj",
+            "text": "Trajekt iz Ploč pristane v Trpnju, približno 30 minut od vile. Poleti preverite vozni red in pridite prej."
+          },
+          {
+            "title": "Cestnine in vinjete",
+            "text": "Na hrvaških avtocestah se cestnina plača glede na prevoženo razdaljo. Avstrija, Slovenija, Madžarska, Češka in Slovaška zahtevajo e-vinjeto, ki jo kupite na spletu pred vožnjo po njihovih avtocestah."
+          },
+          {
+            "title": "Parkiranje",
+            "text": "Parkiranje pri vili je brezplačno."
+          }
+        ]
+      },
+      {
+        "heading": "RAZDALJE Z AVTOM",
+        "note": "Približna razdalja po cesti do vile čez Pelješki most. Natančno pot vam bo pokazala navigacija.",
+        "items": [
+          {
+            "title": "Ljubljana",
+            "text": "približno 750 km"
+          },
+          {
+            "title": "Dunaj",
+            "text": "približno 950 km"
+          },
+          {
+            "title": "Budimpešta",
+            "text": "približno 950 km"
+          },
+          {
+            "title": "München",
+            "text": "približno 1.150 km"
+          },
+          {
+            "title": "Praga",
+            "text": "približno 1.250 km"
+          },
+          {
+            "title": "Varšava",
+            "text": "približno 1.650 km"
+          }
+        ]
+      },
+      {
+        "heading": "KDAJ PRITI",
+        "items": [
+          {
+            "title": "Temperatura morja",
+            "text": "Morje je najtoplejše avgusta, okoli 25 °C. Junija in septembra ima običajno 22–24 °C, plaže in ceste pa so bolj mirne."
+          },
+          {
+            "title": "Ogrevan bazen",
+            "text": "Zasebni bazen je ogrevan, zato je prijeten tudi, ko je morje še hladno."
+          },
+          {
+            "title": "Prosti termini",
+            "text": "Bivanja so od sobote do sobote. Prosti tedni so prikazani v koledarju na strani za kontakt."
+          }
+        ]
+      },
+      {
+        "heading": "PLAŽE IN NASVETI",
+        "items": [
+          {
+            "title": "Podobuče",
+            "text": "Mirna plaža v zalivu s kristalno čistim morjem, 5 minut hoje od vile."
+          },
+          {
+            "title": "Trstenica, Orebić",
+            "text": "Glavna plaža v Orebiću, prodnata z drobnim peskom in položnim vstopom v morje. Do Orebića je z avtom približno 20 minut."
+          },
+          {
+            "title": "Divna",
+            "text": "Zaliv s peskom in prodom na severni strani polotoka, blizu Trpnja."
+          },
+          {
+            "title": "Nakupi",
+            "text": "V Podobučah ni trgovine. Najbližji supermarketi so v Orebiću, 9 km stran, zato nakupite po poti."
+          },
+          {
+            "title": "Ribja večerja",
+            "text": "V Podobučah sta dve restavraciji. Ribjo večerjo rezervirajte vnaprej; z veseljem vam rezerviramo mizo."
+          }
+        ]
+      }
+    ]
   }
 }
