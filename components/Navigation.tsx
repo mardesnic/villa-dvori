@@ -2,7 +2,8 @@
 
 import { useState, useRef, useEffect } from 'react';
 import { useTranslations, useLocale } from 'next-intl';
-import { Link, usePathname, useRouter } from '@/i18n/navigation';
+import { Link, usePathname, localePath } from '@/i18n/navigation';
+import { useRouter } from 'next/navigation';
 import { LOCALES } from '@/lib/locales';
 import { rememberLanguageChoice } from './LanguageSuggest';
 
@@ -32,7 +33,7 @@ export default function Navigation() {
 
   const switchLocale = (next: string) => {
     rememberLanguageChoice();
-    router.replace(pathname, { locale: next });
+    router.replace(localePath(pathname, next));
     setLangOpen(false);
     setOpen(false);
   };

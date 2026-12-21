@@ -2,7 +2,8 @@
 
 import { useLocale, useTranslations } from 'next-intl';
 import { openCookieSettings } from './Analytics';
-import { usePathname, useRouter } from '@/i18n/navigation';
+import { usePathname, localePath } from '@/i18n/navigation';
+import { useRouter } from 'next/navigation';
 import { LOCALES } from '@/lib/locales';
 import { rememberLanguageChoice } from './LanguageSuggest';
 
@@ -14,7 +15,7 @@ export default function Footer() {
 
   const switchLocale = (next: string) => {
     rememberLanguageChoice();
-    router.replace(pathname, { locale: next });
+    router.replace(localePath(pathname, next));
   };
 
   return (

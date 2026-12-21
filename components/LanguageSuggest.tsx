@@ -2,7 +2,8 @@
 
 import { useSyncExternalStore } from 'react';
 import { useLocale } from 'next-intl';
-import { Link, usePathname } from '@/i18n/navigation';
+import NextLink from 'next/link';
+import { localePath, usePathname } from '@/i18n/navigation';
 import { LOCALES } from '@/lib/locales';
 import { SUGGEST_TEXT, suggestLocale } from '@/lib/languageSuggest';
 
@@ -50,9 +51,8 @@ export default function LanguageSuggest() {
 
   return (
     <div className='lang-suggest' lang={target} role='region' aria-label={text}>
-      <Link
-        href={pathname}
-        locale={target}
+      <NextLink
+        href={localePath(pathname, target)}
         className='lang-suggest__link'
         onClick={() => {
           window.gtag?.('event', 'language_suggest_click', {
@@ -63,7 +63,7 @@ export default function LanguageSuggest() {
       >
         {flag && <img src={flag} alt='' width={20} height={14} />}
         <span>{text} →</span>
-      </Link>
+      </NextLink>
       <button
         type='button'
         className='lang-suggest__close'

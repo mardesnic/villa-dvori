@@ -245,3 +245,19 @@ test('photo pages describe every photo in the page language', () => {
     }
   }
 });
+
+test('internal links point to built files and English links have no /en/ prefix', () => {
+  for (const loc of locales) {
+    for (const page of pages) {
+      const file = outFile(loc, page);
+      const html = read(file);
+      for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
+        assert.ok(!/^\/en(\/|$)/.test(url), `${file}: ${url} has /en/`);
+        const target = decodeURI(url).endsWith('/')
+          ? `out${decodeURI(url)}index.html`
+          : `out${decodeURI(url)}`;
+        assert.ok(exists(target), `${file}: ${url} is missing`);
+      }
+    }
+  }
+});
