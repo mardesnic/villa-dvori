@@ -5,7 +5,6 @@ import Navigation from './Navigation';
 import Footer from './Footer';
 import { WhatsAppFloatingButton } from './WhatsApp';
 import Analytics from './Analytics';
-import LanguageSuggest from './LanguageSuggest';
 
 const josefin = Josefin_Sans({
   variable: '--font-josefin',
@@ -46,7 +45,6 @@ export default function PageShell({
       <body suppressHydrationWarning>
         <NextIntlClientProvider messages={messages}>
           <Navigation />
-          <LanguageSuggest />
           {children}
           <Footer />
           <WhatsAppFloatingButton />

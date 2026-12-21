@@ -320,42 +320,31 @@ body {
 
 /* Suggests the visitor's browser language (components/LanguageSuggest.tsx). */
 .lang-suggest {
-  position: fixed;
-  top: 68px;
+  position: absolute;
+  top: calc(100% + 1.1rem);
   left: 50%;
   transform: translateX(-50%);
-  z-index: 940;
   display: flex;
   align-items: center;
-  gap: 0.25rem;
-  max-width: calc(100% - 1.5rem);
-  background: #fff;
-  border: 1px solid #d8d5cf;
-  border-radius: 4px;
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
-  padding: 0.35rem 0.35rem 0.35rem 0.9rem;
-}
-.lang-suggest__link {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  color: #333;
-  font-size: 0.9rem;
-  font-weight: 600;
+  gap: 0.5rem;
+  white-space: nowrap;
+  color: #fff;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
   text-decoration: none;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
 }
-.lang-suggest__link:hover span {
+.lang-suggest span {
   text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
 }
-.lang-suggest__close {
-  background: none;
-  border: none;
-  font-size: 1.3rem;
-  line-height: 1;
-  color: #888;
-  padding: 0.25rem 0.5rem;
-  cursor: pointer;
+.lang-suggest:hover {
+  color: #fff;
 }
-.lang-suggest__close:hover {
-  color: #333;
+.lang-suggest:hover span {
+  text-decoration-thickness: 2px;
+}
+.lang-suggest img {
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
 }

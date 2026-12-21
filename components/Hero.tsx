@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import Button from '@/components/Button';
+import LanguageSuggest from '@/components/LanguageSuggest';
 
 export default function Hero() {
   const t = useTranslations('hero');
@@ -88,12 +89,15 @@ export default function Hero() {
             >
               {t('tagline')}
             </p>
-            <Button
-              variant='ghost'
-              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-            >
-              {t('sendInquiry')}
-            </Button>
+            <div style={{ position: 'relative' }}>
+              <Button
+                variant='ghost'
+                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+              >
+                {t('sendInquiry')}
+              </Button>
+              <LanguageSuggest />
+            </div>
           </div>
         </div>
       </div>

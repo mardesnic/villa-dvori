@@ -9,7 +9,7 @@ import { SUGGEST_TEXT, suggestLocale } from '@/lib/languageSuggest';
 
 const DISMISS_KEY = 'villadvori-lang-chosen';
 
-// Set when the visitor closes the bar or picks a language in the menu,
+// Set when the visitor follows the suggestion or picks a language in the menu,
 // so a deliberate choice is never questioned again.
 export function rememberLanguageChoice() {
   try {
@@ -46,32 +46,23 @@ export default function LanguageSuggest() {
   );
   if (!target) return null;
 
-  const { text, close } = SUGGEST_TEXT[target];
+  const { text } = SUGGEST_TEXT[target];
   const flag = LOCALES.find(l => l.code === target)?.flag;
 
+  // Positioned under its parent (which must be position: relative), so it
+  // appears after hydration without moving the page.
   return (
-    <div className='lang-suggest' lang={target} role='region' aria-label={text}>
-      <NextLink
-        href={localePath(pathname, target)}
-        className='lang-suggest__link'
-        onClick={() => {
-          window.gtag?.('event', 'language_suggest_click', {
-            language: target,
-          });
-          rememberLanguageChoice();
-        }}
-      >
-        {flag && <img src={flag} alt='' width={20} height={14} />}
-        <span>{text} →</span>
-      </NextLink>
-      <button
-        type='button'
-        className='lang-suggest__close'
-        aria-label={close}
-        onClick={rememberLanguageChoice}
-      >
-        ×
-      </button>
-    </div>
+    <NextLink
+      href={localePath(pathname, target)}
+      className='lang-suggest'
+      lang={target}
+      onClick={() => {
+        window.gtag?.('event', 'language_suggest_click', { language: target });
+        rememberLanguageChoice();
+      }}
+    >
+      {flag && <img src={flag} alt='' width={20} height={14} />}
+      <span>{text}</span>
+    </NextLink>
   );
 }

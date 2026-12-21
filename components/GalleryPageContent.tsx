@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import LanguageSuggest from '@/components/LanguageSuggest';
 import ExteriorInteriorGalleries from '@/components/ExteriorInteriorGalleries';
 import SpaceSection from '@/components/SpaceSection';
 import GalleryGrid from '@/components/GalleryGrid';
@@ -62,17 +63,20 @@ export default async function GalleryPageContent({
           >
             {heading}
           </h1>
-          <p
-            className='font-garamond'
-            style={{
-              color: 'rgba(255,255,255,0.85)',
-              fontStyle: 'italic',
-              fontSize: '1.2rem',
-              margin: 0,
-            }}
-          >
-            {subtitle}
-          </p>
+          <div style={{ position: 'relative' }}>
+            <p
+              className='font-garamond'
+              style={{
+                color: 'rgba(255,255,255,0.85)',
+                fontStyle: 'italic',
+                fontSize: '1.2rem',
+                margin: 0,
+              }}
+            >
+              {subtitle}
+            </p>
+            <LanguageSuggest />
+          </div>
         </div>
       </div>
 

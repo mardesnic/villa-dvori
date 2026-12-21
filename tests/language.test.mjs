@@ -21,7 +21,6 @@ test('stays quiet when the page already matches or the language is missing', () 
 test('every locale has a suggestion text', () => {
   for (const { code } of LOCALES) {
     assert.ok(SUGGEST_TEXT[code]?.text, code);
-    assert.ok(SUGGEST_TEXT[code]?.close, code);
   }
 });
 
