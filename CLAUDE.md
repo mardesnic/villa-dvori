@@ -19,7 +19,7 @@ Stack, deploy and the availability pipeline are described in README.md. This fil
 ## Translations
 
 - 9 locales: en, hr, pl, fr, cs, de, sl, it, hu. Every new message key goes into all 9 `messages/*.json` files.
-- To add a locale, update `i18n/routing.ts`, `lib/locales.ts` (plus a flag SVG in `public/images/flags/`), add `messages/<code>.json` and add the new entries to `public/sitemap.xml`.
+- To add a locale, update `i18n/routing.ts`, `lib/locales.ts` (plus a flag SVG in `public/images/flags/`), the language-suggestion text in `lib/languageSuggest.ts`, add `messages/<code>.json` and add the new entries to `public/sitemap.xml`.
 
 ## Static export
 

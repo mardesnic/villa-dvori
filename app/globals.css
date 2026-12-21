@@ -56,7 +56,7 @@ body {
   padding: 4px 0;
   z-index: 200;
   min-width: 150px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 @media (min-width: 992px) {
@@ -80,7 +80,10 @@ body {
   text-decoration: none;
   cursor: pointer;
   text-align: center;
-  transition: background 0.15s, color 0.15s, border-color 0.15s;
+  transition:
+    background 0.15s,
+    color 0.15s,
+    border-color 0.15s;
 }
 
 .btn-villa--solid {
@@ -217,7 +220,9 @@ body {
   align-items: center;
   justify-content: center;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
-  transition: transform 0.15s, box-shadow 0.15s;
+  transition:
+    transform 0.15s,
+    box-shadow 0.15s;
 }
 .whatsapp-float:hover,
 .whatsapp-float:focus-visible {
@@ -311,4 +316,46 @@ body {
   letter-spacing: inherit;
   text-decoration: underline;
   cursor: pointer;
+}
+
+/* Suggests the visitor's browser language (components/LanguageSuggest.tsx). */
+.lang-suggest {
+  position: fixed;
+  top: 68px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 940;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  max-width: calc(100% - 1.5rem);
+  background: #fff;
+  border: 1px solid #d8d5cf;
+  border-radius: 4px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
+  padding: 0.35rem 0.35rem 0.35rem 0.9rem;
+}
+.lang-suggest__link {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #333;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.lang-suggest__link:hover span {
+  text-decoration: underline;
+}
+.lang-suggest__close {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  line-height: 1;
+  color: #888;
+  padding: 0.25rem 0.5rem;
+  cursor: pointer;
+}
+.lang-suggest__close:hover {
+  color: #333;
 }

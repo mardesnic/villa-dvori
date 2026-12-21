@@ -5,6 +5,7 @@ import Navigation from './Navigation';
 import Footer from './Footer';
 import { WhatsAppFloatingButton } from './WhatsApp';
 import Analytics from './Analytics';
+import LanguageSuggest from './LanguageSuggest';
 
 const josefin = Josefin_Sans({
   variable: '--font-josefin',
@@ -35,11 +36,17 @@ export default function PageShell({
       suppressHydrationWarning
     >
       <head>
-        <link rel='preload' href='/images/hero.webp' as='image' type='image/webp' />
+        <link
+          rel='preload'
+          href='/images/hero.webp'
+          as='image'
+          type='image/webp'
+        />
       </head>
       <body suppressHydrationWarning>
         <NextIntlClientProvider messages={messages}>
           <Navigation />
+          <LanguageSuggest />
           {children}
           <Footer />
           <WhatsAppFloatingButton />

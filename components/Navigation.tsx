@@ -4,6 +4,7 @@ import { useState, useRef, useEffect } from 'react';
 import { useTranslations, useLocale } from 'next-intl';
 import { Link, usePathname, useRouter } from '@/i18n/navigation';
 import { LOCALES } from '@/lib/locales';
+import { rememberLanguageChoice } from './LanguageSuggest';
 
 const navKeys = [
   { href: '/' as const, key: 'home' },
@@ -30,6 +31,7 @@ export default function Navigation() {
     href === '/' ? pathname === '/' : pathname.startsWith(href);
 
   const switchLocale = (next: string) => {
+    rememberLanguageChoice();
     router.replace(pathname, { locale: next });
     setLangOpen(false);
     setOpen(false);
