@@ -113,7 +113,12 @@
         }
       ]
     },
-    "guideLink": "Vous venez en voiture ? Lisez notre guide : itinéraire, distances et plages."
+    "guideLink": "Vous venez en voiture ? Lisez notre guide : itinéraire, distances et plages.",
+    "map": {
+      "show": "Afficher la carte",
+      "open": "Ouvrir dans Google Maps",
+      "note": "La carte est fournie par Google et peut utiliser des cookies."
+    }
   },
   "team": {
     "label": "Vos Hôtes",
@@ -242,7 +247,7 @@
   },
   "cookies": {
     "title": "Cookies",
-    "text": "Nous utilisons des cookies pour les statistiques de visite et la publicité. Rien n'est collecté sans votre accord.",
+    "text": "Nous utilisons des cookies pour les statistiques de visite, la publicité et la carte Google. Rien n'est collecté sans votre accord.",
     "decline": "Refuser",
     "accept": "Accepter",
     "settings": "Paramètres des cookies"
@@ -458,7 +463,7 @@
       "map": {
         "heading": "Carte Google",
         "text": [
-          "La page d’accueil et la page de localisation affichent une carte Google. Votre navigateur la charge directement depuis Google lorsque vous faites défiler la page jusqu’à proximité de la carte, que vous acceptiez ou non les cookies. Google reçoit alors votre adresse IP et peut déposer ses propres cookies."
+          "La page d’accueil et la page de localisation peuvent afficher une carte Google. Elle n’est chargée que si vous acceptez les cookies ou cliquez sur « Afficher la carte ». Google reçoit alors votre adresse IP et peut déposer ses propres cookies."
         ]
       },
       "inquiries": {

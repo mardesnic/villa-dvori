@@ -113,7 +113,12 @@
         }
       ]
     },
-    "guideLink": "Prihajate z avtom? Preberite naš vodnik: pot, razdalje in plaže."
+    "guideLink": "Prihajate z avtom? Preberite naš vodnik: pot, razdalje in plaže.",
+    "map": {
+      "show": "Prikaži zemljevid",
+      "open": "Odpri v Google Zemljevidih",
+      "note": "Zemljevid zagotavlja Google in lahko uporablja piškotke."
+    }
   },
   "team": {
     "label": "Vaši gostitelji",
@@ -242,7 +247,7 @@
   },
   "cookies": {
     "title": "Piškotki",
-    "text": "Piškotke uporabljamo za statistiko obiskov in oglaševanje. Brez vašega soglasja se ne zbira nič.",
+    "text": "Piškotke uporabljamo za statistiko obiskov, oglaševanje in zemljevid Google. Brez vašega soglasja se ne zbira nič.",
     "decline": "Zavrni",
     "accept": "Sprejmi",
     "settings": "Nastavitve piškotkov"
@@ -458,7 +463,7 @@
       "map": {
         "heading": "Zemljevid Google",
         "text": [
-          "Domača stran in stran z lokacijo prikazujeta zemljevid Google. Brskalnik ga naloži neposredno iz Googla, ko se mu med drsenjem približate, ne glede na to, ali sprejmete piškotke. Google takrat prejme vaš naslov IP in lahko nastavi lastne piškotke."
+          "Domača stran in stran z lokacijo lahko prikažeta zemljevid Google. Naloži se šele, ko sprejmete piškotke ali kliknete »Prikaži zemljevid«. Google takrat prejme vaš naslov IP in lahko nastavi lastne piškotke."
         ]
       },
       "inquiries": {

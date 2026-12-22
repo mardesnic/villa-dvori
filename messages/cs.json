@@ -113,7 +113,12 @@
         }
       ]
     },
-    "guideLink": "Přijedete autem? Přečtěte si náš průvodce: trasa, vzdálenosti a pláže."
+    "guideLink": "Přijedete autem? Přečtěte si náš průvodce: trasa, vzdálenosti a pláže.",
+    "map": {
+      "show": "Zobrazit mapu",
+      "open": "Otevřít v Mapách Google",
+      "note": "Mapu poskytuje Google a může používat cookies."
+    }
   },
   "team": {
     "label": "Vaši hostitelé",
@@ -242,7 +247,7 @@
   },
   "cookies": {
     "title": "Cookies",
-    "text": "Používáme cookies pro statistiku návštěvnosti a reklamu. Bez vašeho souhlasu se nic neshromažďuje.",
+    "text": "Používáme cookies pro statistiku návštěvnosti, reklamu a mapu Google. Bez vašeho souhlasu se nic neshromažďuje.",
     "decline": "Odmítnout",
     "accept": "Přijmout",
     "settings": "Nastavení cookies"
@@ -458,7 +463,7 @@
       "map": {
         "heading": "Mapa Google",
         "text": [
-          "Úvodní stránka a stránka s polohou zobrazují mapu Google. Prohlížeč ji načte přímo z Googlu, když se k ní při posouvání stránky přiblížíte, bez ohledu na to, zda přijmete cookies. Google pak obdrží vaši IP adresu a může uložit vlastní cookies."
+          "Úvodní stránka a stránka s polohou mohou zobrazit mapu Google. Načte se až poté, co přijmete cookies nebo kliknete na „Zobrazit mapu“. Google pak obdrží vaši IP adresu a může uložit vlastní cookies."
         ]
       },
       "inquiries": {

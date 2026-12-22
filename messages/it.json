@@ -113,7 +113,12 @@
         }
       ]
     },
-    "guideLink": "Arrivate in auto? Leggete la nostra guida: percorso, distanze e spiagge."
+    "guideLink": "Arrivate in auto? Leggete la nostra guida: percorso, distanze e spiagge.",
+    "map": {
+      "show": "Mostra la mappa",
+      "open": "Apri in Google Maps",
+      "note": "La mappa è fornita da Google e può utilizzare cookie."
+    }
   },
   "team": {
     "label": "I vostri host",
@@ -242,7 +247,7 @@
   },
   "cookies": {
     "title": "Cookie",
-    "text": "Utilizziamo i cookie per le statistiche delle visite e per la pubblicità. Nulla viene raccolto senza il tuo consenso.",
+    "text": "Utilizziamo i cookie per le statistiche delle visite, la pubblicità e la mappa di Google. Nulla viene raccolto senza il tuo consenso.",
     "decline": "Rifiuta",
     "accept": "Accetta",
     "settings": "Impostazioni cookie"
@@ -458,7 +463,7 @@
       "map": {
         "heading": "Mappa di Google",
         "text": [
-          "La home page e la pagina sulla posizione mostrano una mappa di Google. Il browser la carica direttamente da Google quando, scorrendo la pagina, ti avvicini alla mappa, che tu accetti o meno i cookie. Google riceve allora il tuo indirizzo IP e può impostare i propri cookie."
+          "La home page e la pagina sulla posizione possono mostrare una mappa di Google. Viene caricata solo dopo che accetti i cookie o clicchi su «Mostra la mappa». Google riceve allora il tuo indirizzo IP e può impostare i propri cookie."
         ]
       },
       "inquiries": {

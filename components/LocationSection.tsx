@@ -1,3 +1,4 @@
+import MapEmbed from '@/components/MapEmbed';
 import Image from 'next/image';
 import { getTranslations } from 'next-intl/server';
 
@@ -96,16 +97,7 @@ export default async function LocationSection({ hideHeading }: { hideHeading?: b
         </div>
       </div>
 
-      <iframe
-        src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d375604.40992908017!2d17.806227972055552!3d42.652677897418094!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x134a52c984316863%3A0xd2460ccf4935ea8e!2sVilla+Dvori!5e0!3m2!1sen!2shr!4v1502970605959'
-        width='100%'
-        height='380'
-        style={{ border: 0, display: 'block' }}
-        allowFullScreen
-        loading='lazy'
-        referrerPolicy='no-referrer-when-downgrade'
-        title='Villa Dvori location map'
-      />
+      <MapEmbed />
     </section>
   );
 }

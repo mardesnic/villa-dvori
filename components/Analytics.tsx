@@ -43,7 +43,8 @@ const subscribe = (l: () => void) => {
   listeners.add(l);
   return () => listeners.delete(l);
 };
-// One accept covers statistics and advertising, as the banner text says.
+// One accept covers statistics, advertising and the map (MapEmbed.tsx), as the
+// banner text says.
 const CONSENT_ALL = {
   analytics_storage: 'granted',
   ad_storage: 'granted',
@@ -58,6 +59,15 @@ const CONSENT_NONE = {
 } as const;
 
 const bannerVisible = () => settingsOpen || readConsent() === null;
+
+/** True once the visitor has accepted cookies; follows later changes of mind. */
+export function useConsentGranted() {
+  return useSyncExternalStore(
+    subscribe,
+    () => readConsent() === 'granted',
+    () => false
+  );
+}
 
 /**
  * Loads gtag.js only after the visitor accepts cookies. Nothing is requested

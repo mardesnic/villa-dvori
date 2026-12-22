@@ -113,7 +113,12 @@
         }
       ]
     },
-    "guideLink": "Sie kommen mit dem Auto? Lesen Sie unseren Reiseführer: Route, Entfernungen und Strände."
+    "guideLink": "Sie kommen mit dem Auto? Lesen Sie unseren Reiseführer: Route, Entfernungen und Strände.",
+    "map": {
+      "show": "Karte anzeigen",
+      "open": "In Google Maps öffnen",
+      "note": "Die Karte wird von Google bereitgestellt und kann Cookies verwenden."
+    }
   },
   "team": {
     "label": "Ihre Gastgeber",
@@ -242,7 +247,7 @@
   },
   "cookies": {
     "title": "Cookies",
-    "text": "Wir verwenden Cookies für Besucherstatistiken und Werbung. Ohne Ihre Zustimmung wird nichts erfasst.",
+    "text": "Wir verwenden Cookies für Besucherstatistiken, Werbung und die Google-Karte. Ohne Ihre Zustimmung wird nichts erfasst.",
     "decline": "Ablehnen",
     "accept": "Akzeptieren",
     "settings": "Cookie-Einstellungen"
@@ -458,7 +463,7 @@
       "map": {
         "heading": "Google-Karte",
         "text": [
-          "Die Startseite und die Seite zur Lage zeigen eine Google-Karte. Ihr Browser lädt sie direkt von Google, sobald Sie in ihre Nähe scrollen, unabhängig davon, ob Sie Cookies akzeptieren. Google erhält dann Ihre IP-Adresse und kann eigene Cookies setzen."
+          "Die Startseite und die Seite zur Lage können eine Google-Karte anzeigen. Sie wird erst geladen, wenn Sie Cookies akzeptieren oder auf „Karte anzeigen“ klicken. Google erhält dann Ihre IP-Adresse und kann eigene Cookies setzen."
         ]
       },
       "inquiries": {

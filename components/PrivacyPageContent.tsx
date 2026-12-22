@@ -22,7 +22,7 @@ const SECTIONS = [
 
 /**
  * Privacy and cookies. Keep it in step with what the site does: Analytics.tsx
- * (consent, cookies), the map in LocationSection.tsx, and the Google signals
+ * (consent, cookies), the map in MapEmbed.tsx, and the Google signals
  * and data retention settings in Google Analytics.
  */
 export default async function PrivacyPageContent({

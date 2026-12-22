@@ -113,7 +113,12 @@
         }
       ]
     },
-    "guideLink": "Coming by car? Read our travel guide: route, distances and beaches."
+    "guideLink": "Coming by car? Read our travel guide: route, distances and beaches.",
+    "map": {
+      "show": "Show map",
+      "open": "Open in Google Maps",
+      "note": "The map is provided by Google and may use cookies."
+    }
   },
   "team": {
     "label": "Your Hosts",
@@ -242,7 +247,7 @@
   },
   "cookies": {
     "title": "Cookies",
-    "text": "We use cookies for visitor statistics and advertising. Nothing is collected unless you accept.",
+    "text": "We use cookies for visitor statistics, advertising and Google Maps. Nothing is collected unless you accept.",
     "decline": "Decline",
     "accept": "Accept",
     "settings": "Cookie settings"
@@ -458,7 +463,7 @@
       "map": {
         "heading": "Google map",
         "text": [
-          "The home page and the location page show a Google map. Your browser loads it directly from Google when you scroll near it, whether or not you accept cookies. Google then receives your IP address and may set its own cookies."
+          "The home page and the location page can show a Google map. It loads only after you accept cookies or click “Show map”. Google then receives your IP address and may set its own cookies."
         ]
       },
       "inquiries": {

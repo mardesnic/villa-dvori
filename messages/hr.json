@@ -113,7 +113,12 @@
         }
       ]
     },
-    "guideLink": "Dolazite autom? Pročitajte naš vodič: ruta, udaljenosti i plaže."
+    "guideLink": "Dolazite autom? Pročitajte naš vodič: ruta, udaljenosti i plaže.",
+    "map": {
+      "show": "Prikaži kartu",
+      "open": "Otvori u Google kartama",
+      "note": "Kartu pruža Google i može koristiti kolačiće."
+    }
   },
   "team": {
     "label": "Vaši domaćini",
@@ -242,7 +247,7 @@
   },
   "cookies": {
     "title": "Kolačići",
-    "text": "Koristimo kolačiće za statistiku posjeta i oglašavanje. Ništa se ne prikuplja dok ne prihvatite.",
+    "text": "Koristimo kolačiće za statistiku posjeta, oglašavanje i Google kartu. Ništa se ne prikuplja dok ne prihvatite.",
     "decline": "Odbij",
     "accept": "Prihvati",
     "settings": "Postavke kolačića"
@@ -458,7 +463,7 @@
       "map": {
         "heading": "Google karta",
         "text": [
-          "Početna stranica i stranica s lokacijom prikazuju Google kartu. Preglednik je učitava izravno s Googlea kad joj se približite listanjem, bez obzira na to jeste li prihvatili kolačiće. Google tada prima vašu IP adresu i može postaviti vlastite kolačiće."
+          "Početna stranica i stranica s lokacijom mogu prikazati Google kartu. Ona se učitava tek kad prihvatite kolačiće ili kliknete „Prikaži kartu”. Google tada prima vašu IP adresu i može postaviti vlastite kolačiće."
         ]
       },
       "inquiries": {

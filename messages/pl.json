@@ -113,7 +113,12 @@
         }
       ]
     },
-    "guideLink": "Przyjeżdżasz samochodem? Przeczytaj nasz przewodnik: trasa, odległości i plaże."
+    "guideLink": "Przyjeżdżasz samochodem? Przeczytaj nasz przewodnik: trasa, odległości i plaże.",
+    "map": {
+      "show": "Pokaż mapę",
+      "open": "Otwórz w Mapach Google",
+      "note": "Mapę udostępnia Google i może ona używać plików cookie."
+    }
   },
   "team": {
     "label": "Wasi Gospodarze",
@@ -242,7 +247,7 @@
   },
   "cookies": {
     "title": "Pliki cookie",
-    "text": "Używamy plików cookie do statystyk odwiedzin i reklamy. Nic nie jest zbierane bez Twojej zgody.",
+    "text": "Używamy plików cookie do statystyk odwiedzin, reklamy i mapy Google. Nic nie jest zbierane bez Twojej zgody.",
     "decline": "Odrzuć",
     "accept": "Akceptuj",
     "settings": "Ustawienia cookie"
@@ -458,7 +463,7 @@
       "map": {
         "heading": "Mapa Google",
         "text": [
-          "Na stronie głównej i na stronie z lokalizacją znajduje się mapa Google. Przeglądarka wczytuje ją bezpośrednio z Google, gdy przewiniesz stronę w jej pobliże, niezależnie od zgody na pliki cookie. Google otrzymuje wtedy Twój adres IP i może zapisać własne pliki cookie."
+          "Na stronie głównej i na stronie z lokalizacją można wyświetlić mapę Google. Wczytuje się ona dopiero po zaakceptowaniu plików cookie lub kliknięciu „Pokaż mapę”. Google otrzymuje wtedy Twój adres IP i może zapisać własne pliki cookie."
         ]
       },
       "inquiries": {

@@ -113,7 +113,12 @@
         }
       ]
     },
-    "guideLink": "Autóval érkezik? Olvassa el útikalauzunkat: útvonal, távolságok és strandok."
+    "guideLink": "Autóval érkezik? Olvassa el útikalauzunkat: útvonal, távolságok és strandok.",
+    "map": {
+      "show": "Térkép megjelenítése",
+      "open": "Megnyitás a Google Térképen",
+      "note": "A térképet a Google biztosítja, és sütiket használhat."
+    }
   },
   "team": {
     "label": "Az Önök házigazdái",
@@ -242,7 +247,7 @@
   },
   "cookies": {
     "title": "Sütik",
-    "text": "Sütiket használunk a látogatottsági statisztikákhoz és a hirdetésekhez. Hozzájárulása nélkül semmilyen adatot nem gyűjtünk.",
+    "text": "Sütiket használunk a látogatottsági statisztikákhoz, a hirdetésekhez és a Google-térképhez. Hozzájárulása nélkül semmilyen adatot nem gyűjtünk.",
     "decline": "Elutasítom",
     "accept": "Elfogadom",
     "settings": "Süti beállítások"
@@ -458,7 +463,7 @@
       "map": {
         "heading": "Google-térkép",
         "text": [
-          "A kezdőlapon és a helyszín oldalán Google-térkép látható. A böngésző közvetlenül a Google-tól tölti be, amikor görgetés közben a közelébe ér, függetlenül attól, hogy elfogadja-e a sütiket. A Google ekkor megkapja az IP-címét, és saját sütiket helyezhet el."
+          "A kezdőlapon és a helyszín oldalán Google-térkép jeleníthető meg. Csak akkor töltődik be, ha elfogadja a sütiket, vagy a „Térkép megjelenítése” gombra kattint. A Google ekkor megkapja az IP-címét, és saját sütiket helyezhet el."
         ]
       },
       "inquiries": {

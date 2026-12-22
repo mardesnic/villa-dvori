@@ -178,6 +178,11 @@ test('nothing loads from Google before cookie consent', () => {
         /<script[^>]*googletagmanager\.com/,
         `${locale}/${page}: gtag in static HTML`
       );
+      assert.doesNotMatch(
+        html,
+        /<iframe[^>]*google\.com/,
+        `${locale}/${page}: Google map in static HTML`
+      );
     }
   }
 });
