@@ -2,6 +2,7 @@
 
 import { useEffect, useSyncExternalStore } from 'react';
 import { useTranslations } from 'next-intl';
+import { Link } from '@/i18n/navigation';
 
 export const GA_MEASUREMENT_ID = 'G-8E0LXCYR05';
 const CONSENT_KEY = 'villadvori-consent';
@@ -104,6 +105,7 @@ export function openCookieSettings() {
 
 export default function Analytics() {
   const t = useTranslations('cookies');
+  const tp = useTranslations('privacy');
   const showBanner = useSyncExternalStore(
     subscribe,
     bannerVisible,
@@ -166,7 +168,12 @@ export default function Analytics() {
       aria-live='polite'
       aria-label={t('title')}
     >
-      <p className='cookie-banner__text'>{t('text')}</p>
+      <p className='cookie-banner__text'>
+        {t('text')}{' '}
+        <Link href='/privacy' className='footer-link'>
+          {tp('link')}
+        </Link>
+      </p>
       <div className='cookie-banner__actions'>
         <button
           type='button'

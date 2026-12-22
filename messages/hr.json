@@ -215,6 +215,13 @@
       "heading": "VODIČ ZA PUTOVANJE",
       "subtitle": "Autom do Pelješca, plaže i praktični savjeti",
       "imgAlt": "Uvala Podobuče na poluotoku Pelješcu"
+    },
+    "privacy": {
+      "title": "Privatnost i kolačići | Villa Dvori, Hrvatska",
+      "description": "Koje podatke prikuplja stranica Ville Dvori, što rade Google Analytics i Google Ads kad prihvatite kolačiće te kako promijeniti izbor ili obrisati podatke.",
+      "heading": "PRIVATNOST I KOLAČIĆI",
+      "subtitle": "Što prikupljamo i kako vi odlučujete",
+      "imgAlt": "Uvala Podobuče na poluotoku Pelješcu"
     }
   },
   "space": {
@@ -422,5 +429,56 @@
         ]
       }
     ]
+  },
+  "privacy": {
+    "link": "Privatnost",
+    "updated": "Zadnja izmjena: 22. prosinca 2026.",
+    "partnerLink": "Kako Google koristi podatke sa stranica koje koriste njegove usluge",
+    "sections": {
+      "controller": {
+        "heading": "Tko smo",
+        "text": [
+          "Ovu stranicu vodi domaćica Ville Dvori, Sanda Desnica, Podobuče, Hrvatska. Za sva pitanja o svojim podacima pišite na sanda.desnica@gmail.com."
+        ]
+      },
+      "google": {
+        "heading": "Statistika i oglašavanje (samo ako prihvatite)",
+        "text": [
+          "Ako prihvatite kolačiće, koristimo Google Analytics i Google Ads da vidimo koliko ljudi posjećuje stranicu, koje stranice otvaraju, na koje kontakte kliknu, odakle dolaze i kako rade naši oglasi. Google prima vašu IP adresu te podatke o uređaju i pregledniku i postavlja kolačiće (na primjer _ga do 2 godine i _gcl_au do 90 dana).",
+          "Ako ste prijavljeni na Google račun s uključenom personalizacijom oglasa, Google može povezati vaš posjet s podacima s vašeg računa. Mi vidimo samo zbirne izvještaje, na primjer o dobnim skupinama, interesima i korištenju na više uređaja, a nikada tko ste. Naše oglase možemo ponovno prikazati i osobama koje su posjetile ovu stranicu. Te podatke možete pregledati i obrisati u usluzi Google My Activity, a personalizaciju isključiti u My Ad Centeru.",
+          "Google Analytics čuva podatke povezane s kolačićima do 14 mjeseci nakon vašeg zadnjeg posjeta. Google podatke može obrađivati i u SAD-u, u skladu s okvirom EU-a i SAD-a za privatnost podataka (Data Privacy Framework). Pravna osnova je vaša privola."
+        ]
+      },
+      "choice": {
+        "heading": "Vaš izbor",
+        "text": [
+          "Ako odbijete, Google Analytics i Google Ads se ne učitavaju. Izbor možete promijeniti u bilo kojem trenutku klikom na „Postavke kolačića” na dnu svake stranice."
+        ]
+      },
+      "map": {
+        "heading": "Google karta",
+        "text": [
+          "Početna stranica i stranica s lokacijom prikazuju Google kartu. Preglednik je učitava izravno s Googlea kad joj se približite listanjem, bez obzira na to jeste li prihvatili kolačiće. Google tada prima vašu IP adresu i može postaviti vlastite kolačiće."
+        ]
+      },
+      "inquiries": {
+        "heading": "Upiti i rezervacije",
+        "text": [
+          "Kad nam se javite e-poštom, telefonom ili WhatsAppom, vaše podatke koristimo da vam odgovorimo, dogovorimo boravak i ispunimo zakonske obveze te ih čuvamo koliko je za to potrebno. WhatsApp i Airbnb obrađuju podatke prema vlastitim pravilima privatnosti."
+        ]
+      },
+      "technical": {
+        "heading": "Poslužitelj i pohrana u pregledniku",
+        "text": [
+          "Stranica se nalazi na usluzi GitHub Pages, a GitHub iz sigurnosnih razloga može bilježiti IP adrese posjetitelja. Preglednik pamti vaš izbor o kolačićima i jeziku; te podatke mi ne primamo."
+        ]
+      },
+      "rights": {
+        "heading": "Vaša prava",
+        "text": [
+          "Možete zatražiti uvid u svoje podatke, njihov ispravak ili brisanje, ograničenje obrade ili kopiju podataka, uložiti prigovor na obradu te u bilo kojem trenutku povući privolu. Pritužbu možete podnijeti i tijelu za zaštitu podataka u svojoj zemlji ili u Hrvatskoj (AZOP, azop.hr)."
+        ]
+      }
+    }
   }
 }

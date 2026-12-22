@@ -13,6 +13,7 @@ export default function Footer() {
   const router = useRouter();
   const tc = useTranslations('cookies');
   const tg = useTranslations('guide');
+  const tp = useTranslations('privacy');
 
   const switchLocale = (next: string) => {
     rememberLanguageChoice();
@@ -63,6 +64,10 @@ export default function Footer() {
           {' · '}
           <Link href='/guide' className='footer-link'>
             {tg('footerLink')}
+          </Link>
+          {' · '}
+          <Link href='/privacy' className='footer-link'>
+            {tp('link')}
           </Link>
           {' · '}
           <button

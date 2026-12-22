@@ -215,6 +215,13 @@
       "heading": "PRZEWODNIK",
       "subtitle": "Samochodem na Pelješac, plaże i praktyczne wskazówki",
       "imgAlt": "Zatoka Podobuče na półwyspie Pelješac"
+    },
+    "privacy": {
+      "title": "Prywatność i pliki cookie | Villa Dvori, Chorwacja",
+      "description": "Jakie dane zbiera strona Villa Dvori, co robią Google Analytics i Google Ads po akceptacji plików cookie oraz jak zmienić wybór lub usunąć dane.",
+      "heading": "PRYWATNOŚĆ I PLIKI COOKIE",
+      "subtitle": "Co zbieramy i jak możesz o tym decydować",
+      "imgAlt": "Zatoka Podobuče na półwyspie Pelješac"
     }
   },
   "space": {
@@ -422,5 +429,56 @@
         ]
       }
     ]
+  },
+  "privacy": {
+    "link": "Prywatność",
+    "updated": "Ostatnia aktualizacja: 22 grudnia 2026",
+    "partnerLink": "Jak Google wykorzystuje dane ze stron korzystających z jego usług",
+    "sections": {
+      "controller": {
+        "heading": "Kim jesteśmy",
+        "text": [
+          "Tę stronę prowadzi gospodyni Villa Dvori, Sanda Desnica, Podobuče, Chorwacja. W sprawie swoich danych napisz na adres sanda.desnica@gmail.com."
+        ]
+      },
+      "google": {
+        "heading": "Statystyki i reklama (tylko za Twoją zgodą)",
+        "text": [
+          "Jeśli zaakceptujesz pliki cookie, używamy Google Analytics i Google Ads, aby sprawdzić, ile osób odwiedza stronę, które podstrony otwierają, które przyciski kontaktu klikają, skąd przychodzą i jak działają nasze reklamy. Google otrzymuje Twój adres IP oraz dane o urządzeniu i przeglądarce i zapisuje pliki cookie (na przykład _ga do 2 lat i _gcl_au do 90 dni).",
+          "Jeśli korzystasz z zalogowanego konta Google z włączoną personalizacją reklam, Google może powiązać Twoją wizytę z danymi z tego konta. Widzimy tylko zbiorcze raporty, na przykład o grupach wiekowych, zainteresowaniach i korzystaniu z różnych urządzeń, nigdy to, kim jesteś. Możemy też ponownie wyświetlać nasze reklamy osobom, które odwiedziły tę stronę. Te dane możesz przejrzeć i usunąć w Google My Activity, a personalizację wyłączyć w My Ad Center.",
+          "Google Analytics przechowuje dane powiązane z plikami cookie do 14 miesięcy od Twojej ostatniej wizyty. Google może przetwarzać dane także w USA, na podstawie Ram ochrony danych UE–USA (Data Privacy Framework). Podstawą prawną jest Twoja zgoda."
+        ]
+      },
+      "choice": {
+        "heading": "Twój wybór",
+        "text": [
+          "Jeśli odmówisz, Google Analytics i Google Ads nie zostaną wczytane. Wybór możesz zmienić w każdej chwili, klikając „Ustawienia cookie” na dole każdej strony."
+        ]
+      },
+      "map": {
+        "heading": "Mapa Google",
+        "text": [
+          "Na stronie głównej i na stronie z lokalizacją znajduje się mapa Google. Przeglądarka wczytuje ją bezpośrednio z Google, gdy przewiniesz stronę w jej pobliże, niezależnie od zgody na pliki cookie. Google otrzymuje wtedy Twój adres IP i może zapisać własne pliki cookie."
+        ]
+      },
+      "inquiries": {
+        "heading": "Zapytania i rezerwacje",
+        "text": [
+          "Gdy kontaktujesz się z nami e-mailem, telefonicznie lub przez WhatsApp, używamy Twoich danych, aby odpowiedzieć, uzgodnić pobyt i wypełnić obowiązki prawne, i przechowujemy je tak długo, jak to konieczne. WhatsApp i Airbnb przetwarzają dane według własnych zasad prywatności."
+        ]
+      },
+      "technical": {
+        "heading": "Hosting i pamięć przeglądarki",
+        "text": [
+          "Strona działa w usłudze GitHub Pages, a GitHub może ze względów bezpieczeństwa rejestrować adresy IP odwiedzających. Przeglądarka zapamiętuje Twój wybór dotyczący plików cookie i języka; tych danych nie otrzymujemy."
+        ]
+      },
+      "rights": {
+        "heading": "Twoje prawa",
+        "text": [
+          "Możesz zażądać dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania lub kopii, wnieść sprzeciw oraz w każdej chwili wycofać zgodę. Możesz też złożyć skargę do organu ochrony danych w swoim kraju lub w Chorwacji (AZOP, azop.hr)."
+        ]
+      }
+    }
   }
 }

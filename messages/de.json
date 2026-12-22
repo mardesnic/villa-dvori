@@ -215,6 +215,13 @@
       "heading": "REISEFÜHRER",
       "subtitle": "Mit dem Auto nach Pelješac, Strände und praktische Tipps",
       "imgAlt": "Bucht von Podobuče auf der Halbinsel Pelješac"
+    },
+    "privacy": {
+      "title": "Datenschutz & Cookies | Villa Dvori, Kroatien",
+      "description": "Welche Daten die Website der Villa Dvori erfasst, was Google Analytics und Google Ads nach Ihrer Zustimmung tun und wie Sie Ihre Wahl ändern oder Daten löschen.",
+      "heading": "DATENSCHUTZ & COOKIES",
+      "subtitle": "Was wir erfassen und wie Sie entscheiden",
+      "imgAlt": "Bucht von Podobuče auf der Halbinsel Pelješac"
     }
   },
   "space": {
@@ -422,5 +429,56 @@
         ]
       }
     ]
+  },
+  "privacy": {
+    "link": "Datenschutz",
+    "updated": "Zuletzt aktualisiert: 22. Dezember 2026",
+    "partnerLink": "Wie Google Daten von Websites nutzt, die seine Dienste verwenden",
+    "sections": {
+      "controller": {
+        "heading": "Wer wir sind",
+        "text": [
+          "Diese Website wird von der Gastgeberin der Villa Dvori, Sanda Desnica, Podobuče, Kroatien, betrieben. Bei Fragen zu Ihren Daten schreiben Sie an sanda.desnica@gmail.com."
+        ]
+      },
+      "google": {
+        "heading": "Statistik und Werbung (nur mit Ihrer Zustimmung)",
+        "text": [
+          "Wenn Sie Cookies akzeptieren, nutzen wir Google Analytics und Google Ads, um zu sehen, wie viele Personen die Website besuchen, welche Seiten sie öffnen, welche Kontakt-Schaltflächen sie anklicken, woher sie kommen und wie unsere Anzeigen wirken. Google erhält Ihre IP-Adresse sowie Daten zu Gerät und Browser und setzt Cookies (zum Beispiel _ga für bis zu 2 Jahre und _gcl_au für bis zu 90 Tage).",
+          "Wenn Sie in einem Google-Konto mit aktivierter personalisierter Werbung angemeldet sind, kann Google Ihren Besuch mit Daten aus Ihrem Konto verknüpfen. Wir sehen nur zusammengefasste Berichte, zum Beispiel zu Altersgruppen, Interessen und der Nutzung mehrerer Geräte, nie, wer Sie sind. Wir können unsere Anzeigen auch Personen erneut zeigen, die diese Website besucht haben. Sie können diese Daten in Google My Activity ansehen und löschen und die Personalisierung im My Ad Center ausschalten.",
+          "Google Analytics speichert mit Cookies verknüpfte Daten bis zu 14 Monate nach Ihrem letzten Besuch. Google kann Daten auch in den USA verarbeiten, auf Grundlage des EU-US Data Privacy Framework. Rechtsgrundlage ist Ihre Einwilligung."
+        ]
+      },
+      "choice": {
+        "heading": "Ihre Wahl",
+        "text": [
+          "Wenn Sie ablehnen, werden Google Analytics und Google Ads nicht geladen. Sie können Ihre Wahl jederzeit über „Cookie-Einstellungen“ am Ende jeder Seite ändern."
+        ]
+      },
+      "map": {
+        "heading": "Google-Karte",
+        "text": [
+          "Die Startseite und die Seite zur Lage zeigen eine Google-Karte. Ihr Browser lädt sie direkt von Google, sobald Sie in ihre Nähe scrollen, unabhängig davon, ob Sie Cookies akzeptieren. Google erhält dann Ihre IP-Adresse und kann eigene Cookies setzen."
+        ]
+      },
+      "inquiries": {
+        "heading": "Anfragen und Buchungen",
+        "text": [
+          "Wenn Sie uns per E-Mail, Telefon oder WhatsApp kontaktieren, verwenden wir Ihre Angaben, um Ihnen zu antworten, Ihren Aufenthalt zu vereinbaren und gesetzliche Pflichten zu erfüllen, und bewahren sie so lange auf, wie es dafür nötig ist. WhatsApp und Airbnb verarbeiten Daten nach ihren eigenen Datenschutzbestimmungen."
+        ]
+      },
+      "technical": {
+        "heading": "Hosting und Browserspeicher",
+        "text": [
+          "Die Website wird bei GitHub Pages gehostet; GitHub kann aus Sicherheitsgründen IP-Adressen der Besucher protokollieren. Ihr Browser merkt sich Ihre Cookie- und Sprachauswahl; diese Angaben erhalten wir nicht."
+        ]
+      },
+      "rights": {
+        "heading": "Ihre Rechte",
+        "text": [
+          "Sie können Auskunft über Ihre Daten, deren Berichtigung, Löschung, die Einschränkung der Verarbeitung oder eine Kopie verlangen, der Verarbeitung widersprechen und Ihre Einwilligung jederzeit widerrufen. Sie können sich auch bei der Datenschutzbehörde in Ihrem Land oder in Kroatien (AZOP, azop.hr) beschweren."
+        ]
+      }
+    }
   }
 }

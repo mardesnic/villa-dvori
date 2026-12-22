@@ -215,6 +215,13 @@
       "heading": "TRAVEL GUIDE",
       "subtitle": "By car to Pelješac, beaches and practical tips",
       "imgAlt": "Podobuče bay on the Pelješac peninsula"
+    },
+    "privacy": {
+      "title": "Privacy & Cookies | Villa Dvori, Croatia",
+      "description": "Which data the Villa Dvori website collects, what Google Analytics and Google Ads do after you accept cookies, and how to change your choice or delete your data.",
+      "heading": "PRIVACY & COOKIES",
+      "subtitle": "What we collect and how you decide",
+      "imgAlt": "Podobuče bay on the Pelješac peninsula"
     }
   },
   "space": {
@@ -422,5 +429,56 @@
         ]
       }
     ]
+  },
+  "privacy": {
+    "link": "Privacy",
+    "updated": "Last updated: 22 December 2026",
+    "partnerLink": "How Google uses data from sites that use its services",
+    "sections": {
+      "controller": {
+        "heading": "Who we are",
+        "text": [
+          "This website is run by the host of Villa Dvori, Sanda Desnica, Podobuče, Croatia. For any question about your data, write to sanda.desnica@gmail.com."
+        ]
+      },
+      "google": {
+        "heading": "Statistics and advertising (only if you accept)",
+        "text": [
+          "If you accept cookies, we use Google Analytics and Google Ads to see how many people visit the site, which pages they open, which contact buttons they click, where they come from and how our ads perform. Google receives your IP address and data about your device and browser, and sets cookies (for example _ga for up to 2 years and _gcl_au for up to 90 days).",
+          "If you are signed in to a Google account with ads personalization turned on, Google may link your visit with data from your account. We see only aggregated reports, for example on age groups, interests and use across devices, never who you are. We may also show our ads again to people who have visited this site. You can view and delete this data in Google My Activity and turn personalization off in My Ad Center.",
+          "Google Analytics keeps data linked to cookies for up to 14 months after your last visit. Google may also process data in the United States, under the EU–US Data Privacy Framework. The legal basis is your consent."
+        ]
+      },
+      "choice": {
+        "heading": "Your choice",
+        "text": [
+          "If you decline, Google Analytics and Google Ads are not loaded. You can change your choice at any time with “Cookie settings” at the bottom of every page."
+        ]
+      },
+      "map": {
+        "heading": "Google map",
+        "text": [
+          "The home page and the location page show a Google map. Your browser loads it directly from Google when you scroll near it, whether or not you accept cookies. Google then receives your IP address and may set its own cookies."
+        ]
+      },
+      "inquiries": {
+        "heading": "Inquiries and bookings",
+        "text": [
+          "When you contact us by e-mail, phone or WhatsApp, we use your details to answer you, arrange your stay and meet our legal obligations, and keep them for as long as that requires. WhatsApp and Airbnb process data under their own privacy policies."
+        ]
+      },
+      "technical": {
+        "heading": "Hosting and browser storage",
+        "text": [
+          "The site is hosted on GitHub Pages, and GitHub may log visitors’ IP addresses for security. Your browser remembers your cookie choice and language choice; we do not receive these."
+        ]
+      },
+      "rights": {
+        "heading": "Your rights",
+        "text": [
+          "You can ask to see, correct or delete your data, to restrict or object to its use, or to receive a copy, and you can withdraw your consent at any time. You can also complain to the data protection authority in your country or in Croatia (AZOP, azop.hr)."
+        ]
+      }
+    }
   }
 }

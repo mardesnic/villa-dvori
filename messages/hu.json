@@ -215,6 +215,13 @@
       "heading": "ÚTIKALAUZ",
       "subtitle": "Autóval a Pelješacra, strandok és gyakorlati tippek",
       "imgAlt": "A podobučei öböl a Pelješac-félszigeten"
+    },
+    "privacy": {
+      "title": "Adatvédelem és sütik | Villa Dvori, Horvátország",
+      "description": "Milyen adatokat gyűjt a Villa Dvori weboldala, mit tesz a Google Analytics és a Google Ads a sütik elfogadása után, és hogyan módosíthatja döntését vagy törölheti adatait.",
+      "heading": "ADATVÉDELEM ÉS SÜTIK",
+      "subtitle": "Mit gyűjtünk, és hogyan dönthet róla",
+      "imgAlt": "A podobučei öböl a Pelješac-félszigeten"
     }
   },
   "space": {
@@ -422,5 +429,56 @@
         ]
       }
     ]
+  },
+  "privacy": {
+    "link": "Adatvédelem",
+    "updated": "Utolsó frissítés: 2026. december 22.",
+    "partnerLink": "Hogyan használja a Google a szolgáltatásait használó webhelyek adatait",
+    "sections": {
+      "controller": {
+        "heading": "Kik vagyunk",
+        "text": [
+          "Ezt a weboldalt a Villa Dvori házigazdája, Sanda Desnica (Podobuče, Horvátország) üzemelteti. Az adataival kapcsolatos kérdéseit a sanda.desnica@gmail.com címre írhatja."
+        ]
+      },
+      "google": {
+        "heading": "Statisztika és hirdetés (csak ha elfogadja)",
+        "text": [
+          "Ha elfogadja a sütiket, a Google Analytics és a Google Ads segítségével látjuk, hányan látogatják az oldalt, mely oldalakat nyitják meg, mely kapcsolati gombokra kattintanak, honnan érkeznek, és hogyan teljesítenek a hirdetéseink. A Google megkapja az IP-címét, valamint az eszköz és a böngésző adatait, és sütiket helyez el (például _ga legfeljebb 2 évig, _gcl_au legfeljebb 90 napig).",
+          "Ha olyan Google-fiókba van bejelentkezve, amelyben be van kapcsolva a hirdetések személyre szabása, a Google összekapcsolhatja a látogatását a fiókja adataival. Mi csak összesített jelentéseket látunk, például korcsoportokról, érdeklődési körökről és több eszköz használatáról, azt soha, hogy Ön kicsoda. Hirdetéseinket újra megjeleníthetjük azoknak is, akik jártak ezen az oldalon. Ezeket az adatokat a Google My Activity oldalon tekintheti meg és törölheti, a személyre szabást pedig a My Ad Centerben kapcsolhatja ki.",
+          "A Google Analytics a sütikhez kapcsolt adatokat az utolsó látogatásától számított legfeljebb 14 hónapig őrzi meg. A Google az Egyesült Államokban is kezelhet adatokat az EU–USA adatvédelmi keret (Data Privacy Framework) alapján. A jogalap az Ön hozzájárulása."
+        ]
+      },
+      "choice": {
+        "heading": "Az Ön döntése",
+        "text": [
+          "Ha elutasítja, a Google Analytics és a Google Ads nem töltődik be. Döntését bármikor módosíthatja minden oldal alján a „Süti beállítások” gombbal."
+        ]
+      },
+      "map": {
+        "heading": "Google-térkép",
+        "text": [
+          "A kezdőlapon és a helyszín oldalán Google-térkép látható. A böngésző közvetlenül a Google-tól tölti be, amikor görgetés közben a közelébe ér, függetlenül attól, hogy elfogadja-e a sütiket. A Google ekkor megkapja az IP-címét, és saját sütiket helyezhet el."
+        ]
+      },
+      "inquiries": {
+        "heading": "Érdeklődés és foglalás",
+        "text": [
+          "Ha e-mailben, telefonon vagy WhatsAppon keres minket, adatait arra használjuk, hogy válaszoljunk, megszervezzük a tartózkodását és teljesítsük jogi kötelezettségeinket, és addig őrizzük meg, ameddig ehhez szükséges. A WhatsApp és az Airbnb a saját adatvédelmi szabályzata szerint kezeli az adatokat."
+        ]
+      },
+      "technical": {
+        "heading": "Tárhely és böngészőtároló",
+        "text": [
+          "Az oldal a GitHub Pages szolgáltatáson fut, a GitHub pedig biztonsági okból naplózhatja a látogatók IP-címét. A böngésző megjegyzi a sütikre és a nyelvre vonatkozó választását; ezeket mi nem kapjuk meg."
+        ]
+      },
+      "rights": {
+        "heading": "Az Ön jogai",
+        "text": [
+          "Kérheti adatai megtekintését, helyesbítését, törlését, kezelésük korlátozását vagy másolatát, tiltakozhat az adatkezelés ellen, és hozzájárulását bármikor visszavonhatja. Panaszt tehet a saját országa vagy Horvátország adatvédelmi hatóságánál is (AZOP, azop.hr)."
+        ]
+      }
+    }
   }
 }

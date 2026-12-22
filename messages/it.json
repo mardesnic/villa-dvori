@@ -215,6 +215,13 @@
       "heading": "GUIDA DI VIAGGIO",
       "subtitle": "In auto a Pelješac, spiagge e consigli pratici",
       "imgAlt": "La baia di Podobuče sulla penisola di Pelješac"
+    },
+    "privacy": {
+      "title": "Privacy e cookie | Villa Dvori, Croazia",
+      "description": "Quali dati raccoglie il sito di Villa Dvori, cosa fanno Google Analytics e Google Ads se accetti i cookie e come cambiare la tua scelta o eliminare i dati.",
+      "heading": "PRIVACY E COOKIE",
+      "subtitle": "Cosa raccogliamo e come puoi decidere",
+      "imgAlt": "La baia di Podobuče sulla penisola di Pelješac"
     }
   },
   "space": {
@@ -422,5 +429,56 @@
         ]
       }
     ]
+  },
+  "privacy": {
+    "link": "Privacy",
+    "updated": "Ultimo aggiornamento: 22 dicembre 2026",
+    "partnerLink": "Come Google utilizza i dati dei siti che usano i suoi servizi",
+    "sections": {
+      "controller": {
+        "heading": "Chi siamo",
+        "text": [
+          "Questo sito è gestito dalla padrona di casa di Villa Dvori, Sanda Desnica, Podobuče, Croazia. Per qualsiasi domanda sui tuoi dati scrivi a sanda.desnica@gmail.com."
+        ]
+      },
+      "google": {
+        "heading": "Statistiche e pubblicità (solo se accetti)",
+        "text": [
+          "Se accetti i cookie, utilizziamo Google Analytics e Google Ads per sapere quante persone visitano il sito, quali pagine aprono, su quali pulsanti di contatto cliccano, da dove arrivano e come funzionano i nostri annunci. Google riceve il tuo indirizzo IP e i dati su dispositivo e browser e imposta cookie (per esempio _ga fino a 2 anni e _gcl_au fino a 90 giorni).",
+          "Se hai effettuato l’accesso a un account Google con la personalizzazione degli annunci attiva, Google può associare la tua visita ai dati del tuo account. Noi vediamo solo rapporti aggregati, per esempio su fasce d’età, interessi e uso di più dispositivi, mai chi sei. Possiamo anche mostrare di nuovo i nostri annunci a chi ha visitato questo sito. Puoi consultare ed eliminare questi dati in Google My Activity e disattivare la personalizzazione in My Ad Center.",
+          "Google Analytics conserva i dati collegati ai cookie fino a 14 mesi dopo la tua ultima visita. Google può trattare i dati anche negli Stati Uniti, nell’ambito del Data Privacy Framework UE–USA. La base giuridica è il tuo consenso."
+        ]
+      },
+      "choice": {
+        "heading": "La tua scelta",
+        "text": [
+          "Se rifiuti, Google Analytics e Google Ads non vengono caricati. Puoi cambiare la tua scelta in qualsiasi momento con «Impostazioni cookie» in fondo a ogni pagina."
+        ]
+      },
+      "map": {
+        "heading": "Mappa di Google",
+        "text": [
+          "La home page e la pagina sulla posizione mostrano una mappa di Google. Il browser la carica direttamente da Google quando, scorrendo la pagina, ti avvicini alla mappa, che tu accetti o meno i cookie. Google riceve allora il tuo indirizzo IP e può impostare i propri cookie."
+        ]
+      },
+      "inquiries": {
+        "heading": "Richieste e prenotazioni",
+        "text": [
+          "Quando ci contatti per e-mail, telefono o WhatsApp, usiamo i tuoi dati per risponderti, organizzare il soggiorno e rispettare gli obblighi di legge, e li conserviamo per il tempo necessario. WhatsApp e Airbnb trattano i dati secondo le proprie norme sulla privacy."
+        ]
+      },
+      "technical": {
+        "heading": "Hosting e memoria del browser",
+        "text": [
+          "Il sito è ospitato su GitHub Pages e GitHub può registrare gli indirizzi IP dei visitatori per motivi di sicurezza. Il browser ricorda la tua scelta su cookie e lingua; noi non riceviamo queste informazioni."
+        ]
+      },
+      "rights": {
+        "heading": "I tuoi diritti",
+        "text": [
+          "Puoi chiedere di accedere ai tuoi dati, correggerli, eliminarli, limitarne il trattamento o riceverne una copia, opporti al trattamento e revocare il consenso in qualsiasi momento. Puoi anche presentare un reclamo all’autorità per la protezione dei dati del tuo paese o della Croazia (AZOP, azop.hr)."
+        ]
+      }
+    }
   }
 }

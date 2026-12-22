@@ -215,6 +215,13 @@
       "heading": "GUIDE DE VOYAGE",
       "subtitle": "En voiture à Pelješac, plages et conseils pratiques",
       "imgAlt": "La baie de Podobuče sur la péninsule de Pelješac"
+    },
+    "privacy": {
+      "title": "Confidentialité et cookies | Villa Dvori, Croatie",
+      "description": "Quelles données le site de la Villa Dvori collecte, ce que font Google Analytics et Google Ads si vous acceptez les cookies, et comment changer d’avis ou supprimer vos données.",
+      "heading": "CONFIDENTIALITÉ ET COOKIES",
+      "subtitle": "Ce que nous collectons et comment vous décidez",
+      "imgAlt": "La baie de Podobuče sur la péninsule de Pelješac"
     }
   },
   "space": {
@@ -422,5 +429,56 @@
         ]
       }
     ]
+  },
+  "privacy": {
+    "link": "Confidentialité",
+    "updated": "Dernière mise à jour : 22 décembre 2026",
+    "partnerLink": "Comment Google utilise les données des sites qui utilisent ses services",
+    "sections": {
+      "controller": {
+        "heading": "Qui sommes-nous",
+        "text": [
+          "Ce site est géré par l’hôte de la Villa Dvori, Sanda Desnica, Podobuče, Croatie. Pour toute question sur vos données, écrivez à sanda.desnica@gmail.com."
+        ]
+      },
+      "google": {
+        "heading": "Statistiques et publicité (seulement avec votre accord)",
+        "text": [
+          "Si vous acceptez les cookies, nous utilisons Google Analytics et Google Ads pour savoir combien de personnes visitent le site, quelles pages elles ouvrent, sur quels boutons de contact elles cliquent, d’où elles viennent et comment fonctionnent nos annonces. Google reçoit votre adresse IP et des données sur votre appareil et votre navigateur, et dépose des cookies (par exemple _ga jusqu’à 2 ans et _gcl_au jusqu’à 90 jours).",
+          "Si vous êtes connecté à un compte Google avec la personnalisation des annonces activée, Google peut associer votre visite aux données de votre compte. Nous ne voyons que des rapports agrégés, par exemple sur les tranches d’âge, les centres d’intérêt et l’utilisation de plusieurs appareils, jamais votre identité. Nous pouvons aussi montrer de nouveau nos annonces aux personnes qui ont visité ce site. Vous pouvez consulter et supprimer ces données dans Google My Activity et désactiver la personnalisation dans My Ad Center.",
+          "Google Analytics conserve les données liées aux cookies jusqu’à 14 mois après votre dernière visite. Google peut aussi traiter des données aux États-Unis, dans le cadre du Data Privacy Framework UE–États-Unis. La base légale est votre consentement."
+        ]
+      },
+      "choice": {
+        "heading": "Votre choix",
+        "text": [
+          "Si vous refusez, Google Analytics et Google Ads ne sont pas chargés. Vous pouvez changer d’avis à tout moment avec « Paramètres des cookies » en bas de chaque page."
+        ]
+      },
+      "map": {
+        "heading": "Carte Google",
+        "text": [
+          "La page d’accueil et la page de localisation affichent une carte Google. Votre navigateur la charge directement depuis Google lorsque vous faites défiler la page jusqu’à proximité de la carte, que vous acceptiez ou non les cookies. Google reçoit alors votre adresse IP et peut déposer ses propres cookies."
+        ]
+      },
+      "inquiries": {
+        "heading": "Demandes et réservations",
+        "text": [
+          "Lorsque vous nous contactez par e-mail, téléphone ou WhatsApp, nous utilisons vos coordonnées pour vous répondre, organiser votre séjour et respecter nos obligations légales, et les conservons aussi longtemps que nécessaire. WhatsApp et Airbnb traitent les données selon leurs propres règles de confidentialité."
+        ]
+      },
+      "technical": {
+        "heading": "Hébergement et stockage du navigateur",
+        "text": [
+          "Le site est hébergé sur GitHub Pages, et GitHub peut enregistrer les adresses IP des visiteurs pour des raisons de sécurité. Votre navigateur mémorise votre choix de cookies et de langue ; nous ne recevons pas ces informations."
+        ]
+      },
+      "rights": {
+        "heading": "Vos droits",
+        "text": [
+          "Vous pouvez demander l’accès à vos données, leur rectification, leur suppression, la limitation du traitement ou une copie, vous opposer au traitement et retirer votre consentement à tout moment. Vous pouvez aussi déposer une plainte auprès de l’autorité de protection des données de votre pays ou de Croatie (AZOP, azop.hr)."
+        ]
+      }
+    }
   }
 }

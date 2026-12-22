@@ -285,3 +285,21 @@ test('guide pages show every section and link back to the location page', () => 
     );
   }
 });
+
+test('privacy pages show every section and are linked from the footer', () => {
+  for (const locale of locales) {
+    const html = decode(read(outFile(locale, 'privacy')));
+    for (const { heading, text } of Object.values(
+      loadMessages(locale).privacy.sections
+    )) {
+      assert.ok(html.includes(heading), `${locale}: "${heading}" missing`);
+      for (const p of text)
+        assert.ok(html.includes(p), `${locale}: "${heading}" text missing`);
+    }
+    const prefix = locale === 'en' ? '' : `/${locale}`;
+    assert.ok(
+      read(outFile(locale, '')).includes(`href="${prefix}/privacy/"`),
+      `${locale}: footer link missing`
+    );
+  }
+});

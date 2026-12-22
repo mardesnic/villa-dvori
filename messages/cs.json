@@ -215,6 +215,13 @@
       "heading": "PRŮVODCE",
       "subtitle": "Autem na Pelješac, pláže a praktické tipy",
       "imgAlt": "Zátoka Podobuče na poloostrově Pelješac"
+    },
+    "privacy": {
+      "title": "Soukromí a cookies | Villa Dvori, Chorvatsko",
+      "description": "Jaké údaje shromažďuje web Villa Dvori, co dělají Google Analytics a Google Ads po přijetí cookies a jak změnit volbu nebo smazat údaje.",
+      "heading": "SOUKROMÍ A COOKIES",
+      "subtitle": "Co shromažďujeme a jak o tom rozhodujete",
+      "imgAlt": "Zátoka Podobuče na poloostrově Pelješac"
     }
   },
   "space": {
@@ -422,5 +429,56 @@
         ]
       }
     ]
+  },
+  "privacy": {
+    "link": "Soukromí",
+    "updated": "Poslední aktualizace: 22. prosince 2026",
+    "partnerLink": "Jak Google využívá údaje z webů, které používají jeho služby",
+    "sections": {
+      "controller": {
+        "heading": "Kdo jsme",
+        "text": [
+          "Tento web provozuje hostitelka Villa Dvori, Sanda Desnica, Podobuče, Chorvatsko. S dotazy ke svým údajům pište na sanda.desnica@gmail.com."
+        ]
+      },
+      "google": {
+        "heading": "Statistika a reklama (pouze s vaším souhlasem)",
+        "text": [
+          "Pokud přijmete cookies, používáme Google Analytics a Google Ads, abychom viděli, kolik lidí web navštěvuje, které stránky otevírají, na která kontaktní tlačítka klikají, odkud přicházejí a jak fungují naše reklamy. Google obdrží vaši IP adresu a údaje o zařízení a prohlížeči a uloží cookies (například _ga až na 2 roky a _gcl_au až na 90 dní).",
+          "Pokud jste přihlášeni k účtu Google se zapnutou personalizací reklam, Google může vaši návštěvu propojit s údaji z vašeho účtu. My vidíme pouze souhrnné přehledy, například o věkových skupinách, zájmech a používání více zařízení, nikdy to, kdo jste. Naše reklamy můžeme také znovu zobrazit lidem, kteří tento web navštívili. Tyto údaje si můžete prohlédnout a smazat v Google My Activity a personalizaci vypnout v My Ad Center.",
+          "Google Analytics uchovává údaje spojené s cookies až 14 měsíců od vaší poslední návštěvy. Google může údaje zpracovávat i v USA v rámci ochrany údajů EU–USA (Data Privacy Framework). Právním základem je váš souhlas."
+        ]
+      },
+      "choice": {
+        "heading": "Vaše volba",
+        "text": [
+          "Pokud odmítnete, Google Analytics ani Google Ads se nenačtou. Volbu můžete kdykoli změnit pomocí „Nastavení cookies“ v dolní části každé stránky."
+        ]
+      },
+      "map": {
+        "heading": "Mapa Google",
+        "text": [
+          "Úvodní stránka a stránka s polohou zobrazují mapu Google. Prohlížeč ji načte přímo z Googlu, když se k ní při posouvání stránky přiblížíte, bez ohledu na to, zda přijmete cookies. Google pak obdrží vaši IP adresu a může uložit vlastní cookies."
+        ]
+      },
+      "inquiries": {
+        "heading": "Poptávky a rezervace",
+        "text": [
+          "Když nás kontaktujete e-mailem, telefonicky nebo přes WhatsApp, použijeme vaše údaje k odpovědi, domluvě pobytu a splnění zákonných povinností a uchováváme je tak dlouho, jak je k tomu potřeba. WhatsApp a Airbnb zpracovávají údaje podle vlastních zásad ochrany soukromí."
+        ]
+      },
+      "technical": {
+        "heading": "Hosting a úložiště prohlížeče",
+        "text": [
+          "Web běží na službě GitHub Pages a GitHub může z bezpečnostních důvodů zaznamenávat IP adresy návštěvníků. Prohlížeč si pamatuje vaši volbu cookies a jazyka; tyto údaje nedostáváme."
+        ]
+      },
+      "rights": {
+        "heading": "Vaše práva",
+        "text": [
+          "Můžete požádat o přístup ke svým údajům, jejich opravu, výmaz, omezení zpracování nebo kopii, vznést námitku a kdykoli odvolat souhlas. Stížnost můžete podat u úřadu pro ochranu údajů ve své zemi nebo v Chorvatsku (AZOP, azop.hr)."
+        ]
+      }
+    }
   }
 }
