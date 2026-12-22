@@ -222,10 +222,10 @@
       "imgAlt": "Zátoka Podobuče na poloostrově Pelješac"
     },
     "privacy": {
-      "title": "Soukromí a cookies | Villa Dvori, Chorvatsko",
+      "title": "Impressum a soukromí | Villa Dvori, Chorvatsko",
       "description": "Jaké údaje shromažďuje web Villa Dvori, co dělají Google Analytics a Google Ads po přijetí cookies a jak změnit volbu nebo smazat údaje.",
-      "heading": "SOUKROMÍ A COOKIES",
-      "subtitle": "Co shromažďujeme a jak o tom rozhodujete",
+      "heading": "IMPRESSUM A SOUKROMÍ",
+      "subtitle": "Kdo jsme, co shromažďujeme a jak o tom rozhodujete",
       "imgAlt": "Zátoka Podobuče na poloostrově Pelješac"
     }
   },
@@ -437,13 +437,23 @@
   },
   "privacy": {
     "link": "Soukromí",
+    "footerLink": "Impressum a soukromí",
     "updated": "Poslední aktualizace: 22. prosince 2026",
     "partnerLink": "Jak Google využívá údaje z webů, které používají jeho služby",
     "sections": {
-      "controller": {
-        "heading": "Kdo jsme",
+      "imprint": {
+        "heading": "Impressum",
         "text": [
-          "Tento web provozuje hostitelka Villa Dvori, Sanda Desnica, Podobuče, Chorvatsko. S dotazy ke svým údajům pište na sanda.desnica@gmail.com."
+          "Pronajímatel: Siniša Desnica, Podobuče bb, 20250 Orebić, Chorvatsko",
+          "Kontakt: Sanda Desnica, sanda.desnica@gmail.com, +385 91 471 4378",
+          "Ubytování: Villa Dvori, Podobuče. Tři apartmány v soukromém ubytování, kategorie 3 hvězdičky, až 12 hostů.",
+          "Povolení k pronájmu: Ured državne uprave u Dubrovačko-neretvanskoj županiji, Ispostava u Korčuli, 14. října 2015, č. UP/I-335-03/15-01/543, 2117-03/07-15-3, číslo v registru 4535"
+        ]
+      },
+      "controller": {
+        "heading": "Kdo odpovídá za vaše údaje",
+        "text": [
+          "Tento web provozuje rodina Desnica a pronajímatelem je Siniša Desnica (viz Impressum). S dotazy ke svým údajům pište Sandě Desnica na sanda.desnica@gmail.com."
         ]
       },
       "google": {

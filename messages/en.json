@@ -222,10 +222,10 @@
       "imgAlt": "Podobuče bay on the Pelješac peninsula"
     },
     "privacy": {
-      "title": "Privacy & Cookies | Villa Dvori, Croatia",
+      "title": "Imprint & Privacy | Villa Dvori, Croatia",
       "description": "Which data the Villa Dvori website collects, what Google Analytics and Google Ads do after you accept cookies, and how to change your choice or delete your data.",
-      "heading": "PRIVACY & COOKIES",
-      "subtitle": "What we collect and how you decide",
+      "heading": "IMPRINT & PRIVACY",
+      "subtitle": "Who we are, what we collect and how you decide",
       "imgAlt": "Podobuče bay on the Pelješac peninsula"
     }
   },
@@ -437,13 +437,23 @@
   },
   "privacy": {
     "link": "Privacy",
+    "footerLink": "Imprint & privacy",
     "updated": "Last updated: 22 December 2026",
     "partnerLink": "How Google uses data from sites that use its services",
     "sections": {
-      "controller": {
-        "heading": "Who we are",
+      "imprint": {
+        "heading": "Imprint",
         "text": [
-          "This website is run by the host of Villa Dvori, Sanda Desnica, Podobuče, Croatia. For any question about your data, write to sanda.desnica@gmail.com."
+          "Accommodation provider: Siniša Desnica, Podobuče bb, 20250 Orebić, Croatia",
+          "Contact: Sanda Desnica, sanda.desnica@gmail.com, +385 91 471 4378",
+          "Accommodation: Villa Dvori, Podobuče. Three apartments in private accommodation, 3-star category, up to 12 guests.",
+          "Rental permit: Ured državne uprave u Dubrovačko-neretvanskoj županiji, Ispostava u Korčuli, 14 October 2015, ref. UP/I-335-03/15-01/543, 2117-03/07-15-3, register no. 4535"
+        ]
+      },
+      "controller": {
+        "heading": "Responsible for your data",
+        "text": [
+          "This website is run by the Desnica family; the accommodation provider is Siniša Desnica (see Imprint). For any question about your data, write to Sanda Desnica at sanda.desnica@gmail.com."
         ]
       },
       "google": {

@@ -11,6 +11,7 @@ interface Props {
 type Section = { heading: string; text: string[] };
 
 const SECTIONS = [
+  'imprint',
   'controller',
   'google',
   'choice',
@@ -21,7 +22,7 @@ const SECTIONS = [
 ] as const;
 
 /**
- * Privacy and cookies. Keep it in step with what the site does: Analytics.tsx
+ * Imprint, privacy and cookies. Keep it in step with what the site does: Analytics.tsx
  * (consent, cookies), the map in MapEmbed.tsx, and the Google signals
  * and data retention settings in Google Analytics.
  */

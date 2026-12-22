@@ -222,10 +222,10 @@
       "imgAlt": "Zatoka Podobuče na półwyspie Pelješac"
     },
     "privacy": {
-      "title": "Prywatność i pliki cookie | Villa Dvori, Chorwacja",
+      "title": "Impressum i prywatność | Villa Dvori, Chorwacja",
       "description": "Jakie dane zbiera strona Villa Dvori, co robią Google Analytics i Google Ads po akceptacji plików cookie oraz jak zmienić wybór lub usunąć dane.",
-      "heading": "PRYWATNOŚĆ I PLIKI COOKIE",
-      "subtitle": "Co zbieramy i jak możesz o tym decydować",
+      "heading": "IMPRESSUM I PRYWATNOŚĆ",
+      "subtitle": "Kim jesteśmy, co zbieramy i jak możesz o tym decydować",
       "imgAlt": "Zatoka Podobuče na półwyspie Pelješac"
     }
   },
@@ -437,13 +437,23 @@
   },
   "privacy": {
     "link": "Prywatność",
+    "footerLink": "Impressum i prywatność",
     "updated": "Ostatnia aktualizacja: 22 grudnia 2026",
     "partnerLink": "Jak Google wykorzystuje dane ze stron korzystających z jego usług",
     "sections": {
-      "controller": {
-        "heading": "Kim jesteśmy",
+      "imprint": {
+        "heading": "Impressum",
         "text": [
-          "Tę stronę prowadzi gospodyni Villa Dvori, Sanda Desnica, Podobuče, Chorwacja. W sprawie swoich danych napisz na adres sanda.desnica@gmail.com."
+          "Wynajmujący: Siniša Desnica, Podobuče bb, 20250 Orebić, Chorwacja",
+          "Kontakt: Sanda Desnica, sanda.desnica@gmail.com, +385 91 471 4378",
+          "Obiekt: Villa Dvori, Podobuče. Trzy apartamenty w kwaterze prywatnej, kategoria 3 gwiazdki, do 12 gości.",
+          "Zezwolenie na wynajem: Ured državne uprave u Dubrovačko-neretvanskoj županiji, Ispostava u Korčuli, 14 października 2015, nr UP/I-335-03/15-01/543, 2117-03/07-15-3, numer w rejestrze 4535"
+        ]
+      },
+      "controller": {
+        "heading": "Kto odpowiada za Twoje dane",
+        "text": [
+          "Tę stronę prowadzi rodzina Desnica, a wynajmującym jest Siniša Desnica (zob. Impressum). W sprawie swoich danych napisz do Sandy Desnicy na adres sanda.desnica@gmail.com."
         ]
       },
       "google": {

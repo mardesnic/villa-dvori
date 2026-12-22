@@ -67,7 +67,7 @@ export default function Footer() {
           </Link>
           {' · '}
           <Link href='/privacy' className='footer-link'>
-            {tp('link')}
+            {tp('footerLink')}
           </Link>
           {' · '}
           <button

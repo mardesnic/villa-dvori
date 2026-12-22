@@ -222,10 +222,10 @@
       "imgAlt": "Bucht von Podobuče auf der Halbinsel Pelješac"
     },
     "privacy": {
-      "title": "Datenschutz & Cookies | Villa Dvori, Kroatien",
+      "title": "Impressum & Datenschutz | Villa Dvori, Kroatien",
       "description": "Welche Daten die Website der Villa Dvori erfasst, was Google Analytics und Google Ads nach Ihrer Zustimmung tun und wie Sie Ihre Wahl ändern oder Daten löschen.",
-      "heading": "DATENSCHUTZ & COOKIES",
-      "subtitle": "Was wir erfassen und wie Sie entscheiden",
+      "heading": "IMPRESSUM & DATENSCHUTZ",
+      "subtitle": "Wer wir sind, was wir erfassen und wie Sie entscheiden",
       "imgAlt": "Bucht von Podobuče auf der Halbinsel Pelješac"
     }
   },
@@ -437,13 +437,23 @@
   },
   "privacy": {
     "link": "Datenschutz",
+    "footerLink": "Impressum & Datenschutz",
     "updated": "Zuletzt aktualisiert: 22. Dezember 2026",
     "partnerLink": "Wie Google Daten von Websites nutzt, die seine Dienste verwenden",
     "sections": {
-      "controller": {
-        "heading": "Wer wir sind",
+      "imprint": {
+        "heading": "Impressum",
         "text": [
-          "Diese Website wird von der Gastgeberin der Villa Dvori, Sanda Desnica, Podobuče, Kroatien, betrieben. Bei Fragen zu Ihren Daten schreiben Sie an sanda.desnica@gmail.com."
+          "Vermieter: Siniša Desnica, Podobuče bb, 20250 Orebić, Kroatien",
+          "Kontakt: Sanda Desnica, sanda.desnica@gmail.com, +385 91 471 4378",
+          "Unterkunft: Villa Dvori, Podobuče. Drei Apartments in einer Privatunterkunft, Kategorie 3 Sterne, bis zu 12 Gäste.",
+          "Vermietungsgenehmigung: Ured državne uprave u Dubrovačko-neretvanskoj županiji, Ispostava u Korčuli, 14. Oktober 2015, Az. UP/I-335-03/15-01/543, 2117-03/07-15-3, Registernummer 4535"
+        ]
+      },
+      "controller": {
+        "heading": "Verantwortlich für Ihre Daten",
+        "text": [
+          "Diese Website wird von der Familie Desnica betrieben; Vermieter ist Siniša Desnica (siehe Impressum). Bei Fragen zu Ihren Daten schreiben Sie an Sanda Desnica: sanda.desnica@gmail.com."
         ]
       },
       "google": {

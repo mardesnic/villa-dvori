@@ -222,10 +222,10 @@
       "imgAlt": "La baie de Podobuče sur la péninsule de Pelješac"
     },
     "privacy": {
-      "title": "Confidentialité et cookies | Villa Dvori, Croatie",
+      "title": "Mentions légales et confidentialité | Villa Dvori, Croatie",
       "description": "Quelles données le site de la Villa Dvori collecte, ce que font Google Analytics et Google Ads si vous acceptez les cookies, et comment changer d’avis ou supprimer vos données.",
-      "heading": "CONFIDENTIALITÉ ET COOKIES",
-      "subtitle": "Ce que nous collectons et comment vous décidez",
+      "heading": "MENTIONS LÉGALES ET CONFIDENTIALITÉ",
+      "subtitle": "Qui nous sommes, ce que nous collectons et comment vous décidez",
       "imgAlt": "La baie de Podobuče sur la péninsule de Pelješac"
     }
   },
@@ -437,13 +437,23 @@
   },
   "privacy": {
     "link": "Confidentialité",
+    "footerLink": "Mentions légales et confidentialité",
     "updated": "Dernière mise à jour : 22 décembre 2026",
     "partnerLink": "Comment Google utilise les données des sites qui utilisent ses services",
     "sections": {
-      "controller": {
-        "heading": "Qui sommes-nous",
+      "imprint": {
+        "heading": "Mentions légales",
         "text": [
-          "Ce site est géré par l’hôte de la Villa Dvori, Sanda Desnica, Podobuče, Croatie. Pour toute question sur vos données, écrivez à sanda.desnica@gmail.com."
+          "Loueur : Siniša Desnica, Podobuče bb, 20250 Orebić, Croatie",
+          "Contact : Sanda Desnica, sanda.desnica@gmail.com, +385 91 471 4378",
+          "Hébergement : Villa Dvori, Podobuče. Trois appartements chez l’habitant, catégorie 3 étoiles, jusqu’à 12 personnes.",
+          "Autorisation de location : Ured državne uprave u Dubrovačko-neretvanskoj županiji, Ispostava u Korčuli, 14 octobre 2015, réf. UP/I-335-03/15-01/543, 2117-03/07-15-3, n° de registre 4535"
+        ]
+      },
+      "controller": {
+        "heading": "Responsable de vos données",
+        "text": [
+          "Ce site est géré par la famille Desnica ; le loueur est Siniša Desnica (voir Mentions légales). Pour toute question sur vos données, écrivez à Sanda Desnica : sanda.desnica@gmail.com."
         ]
       },
       "google": {

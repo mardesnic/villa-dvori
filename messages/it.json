@@ -222,10 +222,10 @@
       "imgAlt": "La baia di Podobuče sulla penisola di Pelješac"
     },
     "privacy": {
-      "title": "Privacy e cookie | Villa Dvori, Croazia",
+      "title": "Note legali e privacy | Villa Dvori, Croazia",
       "description": "Quali dati raccoglie il sito di Villa Dvori, cosa fanno Google Analytics e Google Ads se accetti i cookie e come cambiare la tua scelta o eliminare i dati.",
-      "heading": "PRIVACY E COOKIE",
-      "subtitle": "Cosa raccogliamo e come puoi decidere",
+      "heading": "NOTE LEGALI E PRIVACY",
+      "subtitle": "Chi siamo, cosa raccogliamo e come puoi decidere",
       "imgAlt": "La baia di Podobuče sulla penisola di Pelješac"
     }
   },
@@ -437,13 +437,23 @@
   },
   "privacy": {
     "link": "Privacy",
+    "footerLink": "Note legali e privacy",
     "updated": "Ultimo aggiornamento: 22 dicembre 2026",
     "partnerLink": "Come Google utilizza i dati dei siti che usano i suoi servizi",
     "sections": {
-      "controller": {
-        "heading": "Chi siamo",
+      "imprint": {
+        "heading": "Note legali",
         "text": [
-          "Questo sito è gestito dalla padrona di casa di Villa Dvori, Sanda Desnica, Podobuče, Croazia. Per qualsiasi domanda sui tuoi dati scrivi a sanda.desnica@gmail.com."
+          "Locatore: Siniša Desnica, Podobuče bb, 20250 Orebić, Croazia",
+          "Contatto: Sanda Desnica, sanda.desnica@gmail.com, +385 91 471 4378",
+          "Alloggio: Villa Dvori, Podobuče. Tre appartamenti in alloggio privato, categoria 3 stelle, fino a 12 ospiti.",
+          "Autorizzazione all’affitto: Ured državne uprave u Dubrovačko-neretvanskoj županiji, Ispostava u Korčuli, 14 ottobre 2015, rif. UP/I-335-03/15-01/543, 2117-03/07-15-3, n. di registro 4535"
+        ]
+      },
+      "controller": {
+        "heading": "Responsabile dei tuoi dati",
+        "text": [
+          "Questo sito è gestito dalla famiglia Desnica; il locatore è Siniša Desnica (vedi Note legali). Per qualsiasi domanda sui tuoi dati scrivi a Sanda Desnica: sanda.desnica@gmail.com."
         ]
       },
       "google": {

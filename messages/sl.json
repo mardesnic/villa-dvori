@@ -222,10 +222,10 @@
       "imgAlt": "Zaliv Podobuče na polotoku Pelješac"
     },
     "privacy": {
-      "title": "Zasebnost in piškotki | Villa Dvori, Hrvaška",
+      "title": "Impresum in zasebnost | Villa Dvori, Hrvaška",
       "description": "Katere podatke zbira spletna stran Ville Dvori, kaj počneta Google Analytics in Google Ads, ko sprejmete piškotke, ter kako spremeniti izbiro ali izbrisati podatke.",
-      "heading": "ZASEBNOST IN PIŠKOTKI",
-      "subtitle": "Kaj zbiramo in kako o tem odločate",
+      "heading": "IMPRESUM IN ZASEBNOST",
+      "subtitle": "Kdo smo, kaj zbiramo in kako o tem odločate",
       "imgAlt": "Zaliv Podobuče na polotoku Pelješac"
     }
   },
@@ -437,13 +437,23 @@
   },
   "privacy": {
     "link": "Zasebnost",
+    "footerLink": "Impresum in zasebnost",
     "updated": "Zadnja posodobitev: 22. december 2026",
     "partnerLink": "Kako Google uporablja podatke s strani, ki uporabljajo njegove storitve",
     "sections": {
-      "controller": {
-        "heading": "Kdo smo",
+      "imprint": {
+        "heading": "Impresum",
         "text": [
-          "To spletno stran vodi gostiteljica Ville Dvori, Sanda Desnica, Podobuče, Hrvaška. Za vprašanja o svojih podatkih pišite na sanda.desnica@gmail.com."
+          "Najemodajalec: Siniša Desnica, Podobuče bb, 20250 Orebić, Hrvaška",
+          "Stik: Sanda Desnica, sanda.desnica@gmail.com, +385 91 471 4378",
+          "Nastanitev: Villa Dvori, Podobuče. Trije apartmaji v zasebni nastanitvi, kategorija 3 zvezdice, do 12 gostov.",
+          "Dovoljenje za oddajanje: Ured državne uprave u Dubrovačko-neretvanskoj županiji, Ispostava u Korčuli, 14. oktober 2015, št. UP/I-335-03/15-01/543, 2117-03/07-15-3, številka v registru 4535"
+        ]
+      },
+      "controller": {
+        "heading": "Kdo odgovarja za vaše podatke",
+        "text": [
+          "To spletno stran vodi družina Desnica, najemodajalec pa je Siniša Desnica (glejte Impresum). Za vprašanja o svojih podatkih pišite Sandi Desnica na sanda.desnica@gmail.com."
         ]
       },
       "google": {

@@ -222,10 +222,10 @@
       "imgAlt": "A podobučei öböl a Pelješac-félszigeten"
     },
     "privacy": {
-      "title": "Adatvédelem és sütik | Villa Dvori, Horvátország",
+      "title": "Impresszum és adatvédelem | Villa Dvori, Horvátország",
       "description": "Milyen adatokat gyűjt a Villa Dvori weboldala, mit tesz a Google Analytics és a Google Ads a sütik elfogadása után, és hogyan módosíthatja döntését vagy törölheti adatait.",
-      "heading": "ADATVÉDELEM ÉS SÜTIK",
-      "subtitle": "Mit gyűjtünk, és hogyan dönthet róla",
+      "heading": "IMPRESSZUM ÉS ADATVÉDELEM",
+      "subtitle": "Kik vagyunk, mit gyűjtünk, és hogyan dönthet róla",
       "imgAlt": "A podobučei öböl a Pelješac-félszigeten"
     }
   },
@@ -437,13 +437,23 @@
   },
   "privacy": {
     "link": "Adatvédelem",
+    "footerLink": "Impresszum és adatvédelem",
     "updated": "Utolsó frissítés: 2026. december 22.",
     "partnerLink": "Hogyan használja a Google a szolgáltatásait használó webhelyek adatait",
     "sections": {
-      "controller": {
-        "heading": "Kik vagyunk",
+      "imprint": {
+        "heading": "Impresszum",
         "text": [
-          "Ezt a weboldalt a Villa Dvori házigazdája, Sanda Desnica (Podobuče, Horvátország) üzemelteti. Az adataival kapcsolatos kérdéseit a sanda.desnica@gmail.com címre írhatja."
+          "Szállásadó: Siniša Desnica, Podobuče bb, 20250 Orebić, Horvátország",
+          "Kapcsolat: Sanda Desnica, sanda.desnica@gmail.com, +385 91 471 4378",
+          "Szállás: Villa Dvori, Podobuče. Három apartman magánszálláson, 3 csillagos kategória, legfeljebb 12 vendég.",
+          "Bérbeadási engedély: Ured državne uprave u Dubrovačko-neretvanskoj županiji, Ispostava u Korčuli, 2015. október 14., szám: UP/I-335-03/15-01/543, 2117-03/07-15-3, nyilvántartási szám: 4535"
+        ]
+      },
+      "controller": {
+        "heading": "Ki felel az adataiért",
+        "text": [
+          "Ezt a weboldalt a Desnica család üzemelteti, a szállásadó Siniša Desnica (lásd: Impresszum). Az adataival kapcsolatos kérdéseit Sanda Desnicának írhatja a sanda.desnica@gmail.com címre."
         ]
       },
       "google": {
