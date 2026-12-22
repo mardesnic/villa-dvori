@@ -1,6 +1,6 @@
 // Checks that the live site works: every sitemap page loads, the key files
-// are served, the HTTPS certificate is valid, the hourly availability run
-// and the last deploy passed. Run with `npm run health`. Exits 1 on a problem.
+// are served, the HTTPS certificate is valid, the Airbnb calendar is
+// fresh and the last deploy passed. Run with `npm run health`. Exits 1 on a problem.
 import { execSync } from 'node:child_process';
 import tls from 'node:tls';
 
@@ -85,10 +85,22 @@ const daysLeft = await new Promise(resolve => {
 if (daysLeft > 14) ok(`HTTPS certificate valid for ${daysLeft} more days`);
 else bad(`HTTPS certificate expires in ${daysLeft} days`);
 
-// 5. The hourly workflow fetches availability from Airbnb and redeploys.
-//    It commits data/availability.json only when the calendar changed, so
-//    check the scheduled runs, not the commit dates. GitHub often delays
-//    "hourly" cron runs by several hours, so allow up to 8 h.
+// 5. Every workflow run fetches availability from Airbnb, commits it with a
+//    new "generated" time and redeploys. The cron asks for a run every 15
+//    minutes, but GitHub delays or drops many, so allow up to 3 h.
+try {
+  const { generated } = JSON.parse(
+    sh(
+      'gh api -H "Accept: application/vnd.github.raw" "repos/{owner}/{repo}/contents/data/availability.json?ref=main"'
+    )
+  );
+  const hours = (Date.now() - new Date(generated)) / 3600000;
+  const msg = `calendar was read from Airbnb ${hours.toFixed(1)} h ago`;
+  if (hours <= 3) ok(msg);
+  else bad(msg);
+} catch {
+  bad('could not read data/availability.json from GitHub');
+}
 try {
   const runs = JSON.parse(
     sh(
@@ -96,16 +108,11 @@ try {
     )
   );
   const done = runs.filter(r => r.status === 'completed');
-  const lastHourly = done.find(r => r.event === 'schedule');
-  if (!lastHourly) bad('no completed hourly run found');
-  else {
-    const hours = (Date.now() - new Date(lastHourly.createdAt)) / 3600000;
-    if (lastHourly.conclusion !== 'success')
-      bad(`last hourly availability run ${lastHourly.conclusion}`);
-    else if (hours > 8)
-      bad(`last hourly availability run was ${hours.toFixed(1)} h ago`);
-    else ok(`hourly availability run passed ${hours.toFixed(1)} h ago`);
-  }
+  const lastSync = done.find(r => r.event === 'schedule');
+  if (!lastSync) bad('no completed scheduled run found');
+  else if (lastSync.conclusion !== 'success')
+    bad(`last scheduled availability run ${lastSync.conclusion}`);
+  else ok('last scheduled availability run passed');
   const lastPush = done.find(r => r.event === 'push');
   if (lastPush && lastPush.conclusion !== 'success')
     bad(

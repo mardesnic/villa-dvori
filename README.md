@@ -45,7 +45,8 @@ The availability calendar on the contact page is driven by `data/availability.js
 1. The GitHub Actions workflow (`.github/workflows/deploy.yml`) runs `node scripts/fetch-availability.mjs` before the build.
 2. The script fetches the iCal URL stored in the `ICAL_URL` repository secret, parses `DTSTART`/`DTEND` date ranges from each `VEVENT`, and writes them to `data/availability.json`.
 3. Next.js imports that file at build time — no runtime API calls, no server needed.
-4. The workflow also runs on an **hourly schedule**, so the calendar stays up to date even without a code push.
+4. The workflow also runs on a **schedule (every 15 minutes)**, so the calendar stays up to date even without a code push. GitHub delays or drops some scheduled runs, so the real interval is longer. `npm run health` fails if the last read is more than 3 hours old.
+5. If the feed fails, is incomplete or has no bookings, the run stops and the live site stays as it was.
 
 ### Setting up the iCal secret
 

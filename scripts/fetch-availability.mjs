@@ -19,6 +19,12 @@ const res = await fetch(ICAL_URL);
 if (!res.ok) throw new Error(`Failed to fetch iCal: ${res.status} ${res.statusText}`);
 const text = await res.text();
 
+// An error page or a cut-off reply must not look like an empty calendar: that
+// would show every week as free. Stop here and keep the current file.
+if (!text.includes('BEGIN:VCALENDAR') || !text.includes('END:VCALENDAR')) {
+  throw new Error('The iCal reply is not a complete calendar');
+}
+
 const booked = [];
 
 for (const block of text.split('BEGIN:VEVENT').slice(1)) {
@@ -27,6 +33,10 @@ for (const block of text.split('BEGIN:VEVENT').slice(1)) {
   if (start && end) {
     booked.push({ start: toISO(start), end: toISO(end) });
   }
+}
+
+if (booked.length === 0) {
+  throw new Error('The iCal calendar has no bookings, not updating');
 }
 
 booked.sort((a, b) => a.start.localeCompare(b.start));

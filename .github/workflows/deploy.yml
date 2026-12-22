@@ -4,7 +4,9 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '0 * * * *'  # hourly
+    # Every 15 minutes. GitHub delays or drops scheduled runs, most often at
+    # the start of the hour, so ask often and avoid minute 0.
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -47,8 +49,9 @@ jobs:
       - name: Static checks
         run: npm test
 
+      # The build downloads Google Fonts, which sometimes fails; try once more.
       - name: Build
-        run: npm run build
+        run: npm run build || (sleep 20 && npm run build)
 
       - name: Check built pages
         run: npm run test:build

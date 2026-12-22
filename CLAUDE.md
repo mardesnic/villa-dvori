@@ -4,7 +4,7 @@ Stack, deploy and the availability pipeline are described in README.md. This fil
 
 ## Before you start
 
-- Run `git pull` first. The hourly deploy job commits `data/availability.json` to `main` ("chore: update availability [skip ci]"), so a local `main` falls behind quickly and a push without a pull is rejected.
+- Run `git pull` first. The scheduled deploy job (cron every 15 minutes, in practice less often) commits `data/availability.json` to `main` ("chore: update availability [skip ci]"), so a local `main` falls behind quickly and a push without a pull is rejected.
 - Do not edit `data/availability.json` by hand. The next workflow run overwrites it from the Airbnb iCal feed (`ICAL_URL` secret).
 
 ## Pages exist twice
@@ -29,7 +29,7 @@ Stack, deploy and the availability pipeline are described in README.md. This fil
 
 - `npm run check` runs everything: `npm test` (static checks: same message keys in all locales, locale lists, twin pages, sitemap hreflang), `npm run lint`, `npm run build`, then `npm run test:build` (every locale x page in `out/` has the right lang, title, description, canonical, og tags and no untranslated keys).
 - Do not run `npm run build` (or `git stash`) while `npm run dev` is running: Turbopack in the dev server panics ("Next.js package not found") and the page keeps reloading. Stop the dev server, or restart it afterwards with `.next/dev` removed.
-- `npm run health` checks the live site (all sitemap pages, robots/llms.txt, GA tag, HTTPS certificate, hourly availability run, last deploy). The `/villa-dvori-provjera` skill runs it and adds Analytics, Ads and Search Console numbers via the browser.
+- `npm run health` checks the live site (all sitemap pages, robots/llms.txt, GA tag, HTTPS certificate, age of the Airbnb calendar data, last scheduled run, last deploy). The `/villa-dvori-provjera` skill runs it and adds Analytics, Ads and Search Console numbers via the browser.
 - Tests use the built-in `node:test`; no test framework is installed.
 - Format with Prettier (`.prettierrc`).
 
