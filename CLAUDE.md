@@ -29,7 +29,7 @@ Stack, deploy and the availability pipeline are described in README.md. This fil
 
 - `npm run check` runs everything: `npm test` (static checks: same message keys in all locales, locale lists, twin pages, sitemap hreflang), `npm run lint`, `npm run build`, then `npm run test:build` (every locale x page in `out/` has the right lang, title, description, canonical, og tags and no untranslated keys).
 - Do not run `npm run build` (or `git stash`) while `npm run dev` is running: Turbopack in the dev server panics ("Next.js package not found") and the page keeps reloading. Stop the dev server, or restart it afterwards with `.next/dev` removed.
-- `npm run health` checks the live site (all sitemap pages, robots/llms.txt, GA tag, HTTPS certificate, hourly availability run, last deploy). The `/provjera` skill runs it and adds Analytics, Ads and Search Console numbers via the browser.
+- `npm run health` checks the live site (all sitemap pages, robots/llms.txt, GA tag, HTTPS certificate, hourly availability run, last deploy). The `/villa-dvori-provjera` skill runs it and adds Analytics, Ads and Search Console numbers via the browser.
 - Tests use the built-in `node:test`; no test framework is installed.
 - Format with Prettier (`.prettierrc`).
 
