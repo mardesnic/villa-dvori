@@ -4,8 +4,9 @@ Stack, deploy and the availability pipeline are described in README.md. This fil
 
 ## Before you start
 
-- Run `git pull` first. The scheduled deploy job (cron every 15 minutes, in practice less often) commits `data/availability.json` to `main` ("chore: update availability [skip ci]"), so a local `main` falls behind quickly and a push without a pull is rejected.
+- Run `git pull` first. The deploy job, started every 30 minutes by the Cloudflare Worker in `worker/`, commits `data/availability.json` to `main` ("chore: update availability [skip ci]"), so a local `main` falls behind quickly and a push without a pull is rejected.
 - Do not edit `data/availability.json` by hand. The next workflow run overwrites it from the Airbnb iCal feed (`ICAL_URL` secret).
+- `worker/` is only a timer that starts the deploy workflow. A push does not deploy it; see README.md.
 
 ## Pages exist twice
 

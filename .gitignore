@@ -45,3 +45,7 @@ next-env.d.ts
 
 # Local Claude Code skills and settings (contain account details)
 .claude/
+
+# Cloudflare Worker local files
+.wrangler/
+.dev.vars*

@@ -86,8 +86,9 @@ if (daysLeft > 14) ok(`HTTPS certificate valid for ${daysLeft} more days`);
 else bad(`HTTPS certificate expires in ${daysLeft} days`);
 
 // 5. Every workflow run fetches availability from Airbnb, commits it with a
-//    new "generated" time and redeploys. The cron asks for a run every 15
-//    minutes, but GitHub delays or drops many, so allow up to 3 h.
+//    new "generated" time and redeploys. A Cloudflare Worker (worker/) starts
+//    one every 30 minutes. Over 3 h means it stopped, most likely because its
+//    GitHub token expired.
 try {
   const { generated } = JSON.parse(
     sh(
@@ -102,18 +103,20 @@ try {
   bad('could not read data/availability.json from GitHub');
 }
 try {
-  const runs = JSON.parse(
-    sh(
-      'gh run list --workflow deploy.yml --limit 20 --json conclusion,status,event,displayTitle,createdAt'
-    )
-  );
-  const done = runs.filter(r => r.status === 'completed');
-  const lastSync = done.find(r => r.event === 'schedule');
-  if (!lastSync) bad('no completed scheduled run found');
+  // The last finished run of one kind. A newer run cancels an older one, so
+  // cancelled runs say nothing.
+  const lastRun = event =>
+    JSON.parse(
+      sh(
+        `gh run list --workflow deploy.yml --event ${event} --limit 20 --json conclusion,status,displayTitle`
+      )
+    ).find(r => r.status === 'completed' && r.conclusion !== 'cancelled');
+  const lastSync = lastRun('workflow_dispatch');
+  if (!lastSync) bad('no completed availability run found');
   else if (lastSync.conclusion !== 'success')
-    bad(`last scheduled availability run ${lastSync.conclusion}`);
-  else ok('last scheduled availability run passed');
-  const lastPush = done.find(r => r.event === 'push');
+    bad(`last availability run ${lastSync.conclusion}`);
+  else ok('last availability run passed');
+  const lastPush = lastRun('push');
   if (lastPush && lastPush.conclusion !== 'success')
     bad(
       `last deploy of a code change ${lastPush.conclusion}: ${lastPush.displayTitle}`

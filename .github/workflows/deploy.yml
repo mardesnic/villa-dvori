@@ -4,9 +4,9 @@ on:
   push:
     branches: [main]
   schedule:
-    # Every 15 minutes. GitHub delays or drops scheduled runs, most often at
-    # the start of the hour, so ask often and avoid minute 0.
-    - cron: '7,22,37,52 * * * *'
+    # Backup only: GitHub starts scheduled runs hours late or drops them. The
+    # Cloudflare Worker in worker/ starts this workflow every 30 minutes.
+    - cron: '22 */3 * * *'
   workflow_dispatch:
 
 permissions:

@@ -1,0 +1,13 @@
+# Alarm clock for the GitHub deploy workflow; see "Availability calendar" in README.md.
+# secret (set in the Cloudflare dashboard): GITHUB_TOKEN
+name = "villa-dvori-availability"
+main = "index.mjs"
+compatibility_date = "2026-11-01"
+workers_dev = false # no public address, only the cron below
+preview_urls = false
+
+[triggers]
+crons = ["10,40 * * * *"]
+
+[observability]
+enabled = true
