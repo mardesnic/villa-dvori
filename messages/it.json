@@ -39,6 +39,28 @@
     "values": {
       "minStay": "7 notti",
       "arrival": "Sabato"
+    },
+    "families": {
+      "heading": "UNA VILLA PER TRE FAMIGLIE",
+      "intro": "Ogni famiglia ha la propria porta d'ingresso e tutti si ritrovano in piscina e a tavola. Ecco come fino a 12 ospiti condividono la villa.",
+      "items": [
+        {
+          "title": "Chi dorme dove",
+          "text": "Ognuno dei tre appartamenti ha una camera matrimoniale e una camera con due letti singoli: una famiglia di quattro persone ha quindi un appartamento tutto per sé."
+        },
+        {
+          "title": "Ingressi separati",
+          "text": "Ogni appartamento ha il proprio ingresso, un soggiorno e un bagno. I bambini possono andare a letto presto mentre gli adulti restano in terrazza."
+        },
+        {
+          "title": "Cucinare e mangiare insieme",
+          "text": "Anche la cucina in comune ha un ingresso proprio, così nessuno passa per l'appartamento degli altri. Si mangia dentro accanto al camino oppure fuori, dove ci sono due tavoli e un barbecue."
+        },
+        {
+          "title": "Due famiglie o amici",
+          "text": "Non occorre essere in 12. Anche due famiglie o un gruppo di amici hanno tutta la villa, la piscina e il giardino per sé."
+        }
+      ]
     }
   },
   "location": {
@@ -201,8 +223,8 @@
       "subtitle": "Non vediamo l'ora di ospitarti"
     },
     "accommodation": {
-      "title": "Alloggio | Villa Dvori — Pelješac, Croazia",
-      "description": "Scopri l'alloggio della Villa Dvori — tre appartamenti indipendenti, ciascuno con due camere da letto e bagno privato, per ospitare fino a 12 persone a Podobuče, Pelješac.",
+      "title": "Villa per 3 famiglie, 12 persone | Villa Dvori, Croazia",
+      "description": "Villa per vacanze per tre famiglie a Pelješac: tre appartamenti con ingressi separati, sei camere per 12 ospiti, cucina in comune e piscina privata riscaldata.",
       "heading": "ALLOGGIO",
       "subtitle": "Tre appartamenti privati · cucina in comune · piscina riscaldata",
       "imgAlt": "Alloggio di Villa Dvori"
@@ -215,8 +237,8 @@
       "imgAlt": "Piscina e giardino di Villa Dvori"
     },
     "guide": {
-      "title": "Guida: in auto a Pelješac | Villa Dvori, Croazia",
-      "description": "Come arrivare in auto a Villa Dvori su Pelješac: il ponte di Pelješac, il traghetto Ploče–Trpanj, le distanze dall’Europa centrale, vignette e pedaggi, quando venire e le spiagge vicine.",
+      "title": "Pelješac in auto e quando andare | Villa Dvori, Croazia",
+      "description": "In auto a Pelješac: il ponte, il traghetto Ploče–Trpanj, distanze e pedaggi. Quando andare: temperatura del mare, giugno e settembre, spiagge, escursioni e vino.",
       "heading": "GUIDA DI VIAGGIO",
       "subtitle": "In auto a Pelješac, spiagge e consigli pratici",
       "imgAlt": "La baia di Podobuče sulla penisola di Pelješac"
@@ -433,7 +455,30 @@
           }
         ]
       }
-    ]
+    ],
+    "season": {
+      "heading": "PELJEŠAC A GIUGNO E SETTEMBRE",
+      "intro": "Se non siete legati alle vacanze scolastiche, giugno e settembre sono un buon periodo per Pelješac: fa abbastanza caldo per fare il bagno e c'è più tranquillità che a luglio e agosto.",
+      "items": [
+        {
+          "title": "Meteo",
+          "text": "Di giorno ci sono di solito circa 25 °C. A giugno le giornate sono le più lunghe. A settembre il mare è ancora caldo dopo l'estate, ma la pioggia è un po' più probabile."
+        },
+        {
+          "title": "Escursioni",
+          "text": "Sveti Ilija (961 m), la cima più alta di Pelješac, si erge sopra Orebić. La salita è lunga e più piacevole lontano dal caldo estivo. Portate molta acqua."
+        },
+        {
+          "title": "Vino",
+          "text": "A settembre è tempo di vendemmia nei vigneti di Dingač e Postup. Le cantine familiari intorno a Potomje sono a circa 25 minuti in auto."
+        },
+        {
+          "title": "A chi è adatto",
+          "text": "A gruppi di amici, famiglie con bambini in età prescolare e a chi preferisce passeggiate e gite alla folla estiva."
+        }
+      ]
+    },
+    "seasonLink": "Guarda le settimane libere e chiedi un'offerta"
   },
   "privacy": {
     "link": "Privacy",

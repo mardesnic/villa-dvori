@@ -39,6 +39,28 @@
     "values": {
       "minStay": "7 Nächte",
       "arrival": "Samstag"
+    },
+    "families": {
+      "heading": "EINE VILLA FÜR DREI FAMILIEN",
+      "intro": "Jede Familie hat ihre eigene Haustür, und am Pool und am Tisch kommen alle zusammen. So teilen sich bis zu 12 Gäste die Villa.",
+      "items": [
+        {
+          "title": "Wer schläft wo",
+          "text": "Jedes der drei Apartments hat ein Schlafzimmer mit Doppelbett und eines mit zwei Einzelbetten. Eine vierköpfige Familie hat also ein Apartment für sich."
+        },
+        {
+          "title": "Eigene Eingänge",
+          "text": "Jedes Apartment hat einen eigenen Eingang, ein Wohnzimmer und ein Bad. Die Kinder können früh schlafen gehen, während die Erwachsenen noch auf der Terrasse sitzen."
+        },
+        {
+          "title": "Gemeinsam kochen und essen",
+          "text": "Auch die gemeinsame Küche hat einen eigenen Eingang, sodass niemand durch ein fremdes Apartment gehen muss. Gegessen wird drinnen am Kamin oder draußen, wo zwei Esstische und ein Grill stehen."
+        },
+        {
+          "title": "Zwei Familien oder Freunde",
+          "text": "Sie müssen nicht zu zwölft sein. Auch zwei Familien oder eine Gruppe von Freunden haben die ganze Villa, den Pool und den Garten für sich."
+        }
+      ]
     }
   },
   "location": {
@@ -201,8 +223,8 @@
       "subtitle": "Wir freuen uns darauf, Sie als Gäste zu begrüßen"
     },
     "accommodation": {
-      "title": "Unterkunft | Villa Dvori — Pelješac, Kroatien",
-      "description": "Entdecken Sie die Unterkunft in der Villa Dvori — drei unabhängige Apartments, jedes mit zwei Schlafzimmern und eigenem Badezimmer, für bis zu 12 Gäste in Podobuče, Pelješac.",
+      "title": "Ferienhaus für 3 Familien, 12 Personen | Villa Dvori, Kroatien",
+      "description": "Ferienhaus für drei Familien auf Pelješac: drei Apartments mit eigenem Eingang, sechs Schlafzimmer für 12 Personen, gemeinsame Küche und privater beheizter Pool.",
       "heading": "UNTERKUNFT",
       "subtitle": "Drei private Apartments · gemeinsame Küche · beheizter Pool",
       "imgAlt": "Unterkunft der Villa Dvori"
@@ -215,8 +237,8 @@
       "imgAlt": "Pool und Garten der Villa Dvori"
     },
     "guide": {
-      "title": "Reiseführer: mit dem Auto nach Pelješac | Villa Dvori, Kroatien",
-      "description": "Mit dem Auto zur Villa Dvori auf Pelješac: Pelješac-Brücke, Fähre Ploče–Trpanj, Entfernungen aus Mitteleuropa, Vignetten und Maut, beste Reisezeit und Strände in der Nähe.",
+      "title": "Pelješac: Anreise mit dem Auto und beste Reisezeit | Villa Dvori",
+      "description": "Mit dem Auto nach Pelješac: Brücke, Fähre Ploče–Trpanj, Entfernungen und Maut. Beste Reisezeit: Wassertemperatur, Juni und September, Strände, Wandern und Wein.",
       "heading": "REISEFÜHRER",
       "subtitle": "Mit dem Auto nach Pelješac, Strände und praktische Tipps",
       "imgAlt": "Bucht von Podobuče auf der Halbinsel Pelješac"
@@ -433,7 +455,30 @@
           }
         ]
       }
-    ]
+    ],
+    "season": {
+      "heading": "PELJEŠAC IM JUNI UND SEPTEMBER",
+      "intro": "Wenn Sie nicht an die Schulferien gebunden sind, sind Juni und September eine gute Zeit für Pelješac: warm genug zum Baden und ruhiger als Juli und August.",
+      "items": [
+        {
+          "title": "Wetter",
+          "text": "Tagsüber sind es meist um 25 °C. Im Juni sind die Tage am längsten. Im September ist das Meer noch warm vom Sommer, Regen ist aber etwas wahrscheinlicher."
+        },
+        {
+          "title": "Wandern",
+          "text": "Der Sveti Ilija (961 m), der höchste Gipfel von Pelješac, erhebt sich über Orebić. Der Aufstieg ist lang und außerhalb der Sommerhitze angenehmer. Nehmen Sie genug Wasser mit."
+        },
+        {
+          "title": "Wein",
+          "text": "Im September ist Weinlese in den Lagen Dingač und Postup. Die Familienweingüter rund um Potomje sind etwa 25 Autominuten entfernt."
+        },
+        {
+          "title": "Für wen es passt",
+          "text": "Für Freundesgruppen, Familien mit Kindern im Vorschulalter und alle, die Spaziergänge und Ausflüge dem Sommertrubel vorziehen."
+        }
+      ]
+    },
+    "seasonLink": "Freie Wochen ansehen und Angebot anfragen"
   },
   "privacy": {
     "link": "Datenschutz",

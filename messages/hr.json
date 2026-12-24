@@ -39,6 +39,28 @@
     "values": {
       "minStay": "7 noćenja",
       "arrival": "Subota"
+    },
+    "families": {
+      "heading": "VILA ZA TRI OBITELJI",
+      "intro": "Svaka obitelj ima svoja ulazna vrata, a svi se nalaze uz bazen i za stolom. Evo kako do 12 gostiju dijeli vilu.",
+      "items": [
+        {
+          "title": "Tko gdje spava",
+          "text": "Svaki od tri apartmana ima jednu sobu s bračnim krevetom i jednu s dva odvojena kreveta, pa četveročlana obitelj ima apartman samo za sebe."
+        },
+        {
+          "title": "Zasebni ulazi",
+          "text": "Svaki apartman ima vlastiti ulaz, dnevni boravak i kupaonicu. Djeca mogu ranije na spavanje, a odrasli ostati na terasi."
+        },
+        {
+          "title": "Zajedničko kuhanje i objedi",
+          "text": "I zajednička kuhinja ima svoj ulaz, pa nitko ne prolazi kroz tuđi apartman. Jesti možete unutra uz kamin ili vani, gdje su dva stola i roštilj."
+        },
+        {
+          "title": "Dvije obitelji ili prijatelji",
+          "text": "Ne mora vas biti 12. I dvije obitelji ili grupa prijatelja imaju cijelu vilu, bazen i vrt samo za sebe."
+        }
+      ]
     }
   },
   "location": {
@@ -201,8 +223,8 @@
       "subtitle": "Radujemo se vašem dolasku"
     },
     "accommodation": {
-      "title": "Smještaj | Villa Dvori — Pelješac, Hrvatska",
-      "description": "Istražite smještaj u Villi Dvori — tri neovisna apartmana, svaki s dvije spavaće sobe i privatnom kupaonicom, za smještaj do 12 gostiju u Podobuču, Pelješac.",
+      "title": "Vila za 3 obitelji i 12 osoba | Villa Dvori, Pelješac",
+      "description": "Vila za odmor triju obitelji na Pelješcu: tri apartmana sa zasebnim ulazima, šest spavaćih soba za 12 gostiju, zajednička kuhinja i privatni grijani bazen.",
       "heading": "SMJEŠTAJ",
       "subtitle": "Tri privatna apartmana · zajednička kuhinja · grijani bazen",
       "imgAlt": "Smještaj Ville Dvori"
@@ -215,8 +237,8 @@
       "imgAlt": "Bazen i vrt Ville Dvori"
     },
     "guide": {
-      "title": "Vodič: autom do Pelješca | Villa Dvori, Hrvatska",
-      "description": "Kako autom doći do Ville Dvori na Pelješcu: Pelješki most, trajekt Ploče–Trpanj, udaljenosti iz srednje Europe, vinjete i cestarine, kada doći i plaže u blizini.",
+      "title": "Pelješac autom i kada doći | Villa Dvori, Hrvatska",
+      "description": "Autom do Pelješca: most, trajekt Ploče–Trpanj, udaljenosti i cestarine. Kada doći: temperatura mora, kakvi su lipanj i rujan, plaže, planinarenje i vino.",
       "heading": "VODIČ ZA PUTOVANJE",
       "subtitle": "Autom do Pelješca, plaže i praktični savjeti",
       "imgAlt": "Uvala Podobuče na poluotoku Pelješcu"
@@ -433,7 +455,30 @@
           }
         ]
       }
-    ]
+    ],
+    "season": {
+      "heading": "PELJEŠAC U LIPNJU I RUJNU",
+      "intro": "Ako niste vezani uz školske praznike, lipanj i rujan dobro su vrijeme za Pelješac: dovoljno je toplo za kupanje, a mirnije je nego u srpnju i kolovozu.",
+      "items": [
+        {
+          "title": "Vrijeme",
+          "text": "Dnevne temperature obično su oko 25 °C. U lipnju su dani najduži. U rujnu je more još toplo od ljeta, ali je kiša malo vjerojatnija."
+        },
+        {
+          "title": "Planinarenje",
+          "text": "Sveti Ilija (961 m), najviši vrh Pelješca, uzdiže se iznad Orebića. Uspon je dug i ugodniji izvan ljetnih vrućina. Ponesite dovoljno vode."
+        },
+        {
+          "title": "Vino",
+          "text": "U rujnu je berba u vinogradima Dingača i Postupa. Obiteljski podrumi oko Potomja udaljeni su oko 25 minuta autom."
+        },
+        {
+          "title": "Kome odgovara",
+          "text": "Grupama prijatelja, obiteljima s djecom predškolske dobi i svima kojima su šetnje i izleti draži od ljetne gužve."
+        }
+      ]
+    },
+    "seasonLink": "Pogledajte slobodne tjedne i zatražite ponudu"
   },
   "privacy": {
     "link": "Privatnost",

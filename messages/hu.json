@@ -39,6 +39,28 @@
     "values": {
       "minStay": "7 éjszaka",
       "arrival": "Szombat"
+    },
+    "families": {
+      "heading": "VILLA HÁROM CSALÁDNAK",
+      "intro": "Minden családnak saját bejárata van, a medencénél és az asztalnál pedig mindenki találkozik. Így osztozik a villán legfeljebb 12 vendég.",
+      "items": [
+        {
+          "title": "Ki hol alszik",
+          "text": "Mindhárom apartmanban van egy franciaágyas és egy két egyszemélyes ágyas hálószoba, így egy négytagú családnak saját apartmanja van."
+        },
+        {
+          "title": "Külön bejáratok",
+          "text": "Minden apartmannak saját bejárata, nappalija és fürdőszobája van. A gyerekek korábban lefekhetnek, a felnőttek pedig kint maradhatnak a teraszon."
+        },
+        {
+          "title": "Közös főzés és étkezés",
+          "text": "A közös konyhának is külön bejárata van, így senki nem megy át a másik apartmanján. Enni bent, a kandalló mellett vagy kint lehet, ahol két asztal és grill várja Önöket."
+        },
+        {
+          "title": "Két család vagy barátok",
+          "text": "Nem kell 12 főnek lenniük. Két család vagy egy baráti társaság is egyedül használja az egész villát, a medencét és a kertet."
+        }
+      ]
     }
   },
   "location": {
@@ -201,8 +223,8 @@
       "subtitle": "Szeretettel várjuk Önöket"
     },
     "accommodation": {
-      "title": "Szállás | Villa Dvori — Pelješac, Horvátország",
-      "description": "Fedezze fel a Villa Dvori szálláslehetőségeit — három különálló apartman, mindegyik két hálószobával és saját fürdőszobával, legfeljebb 12 vendég részére Podobučéban, Pelješac.",
+      "title": "Villa 3 családnak, 12 főre | Villa Dvori, Horvátország",
+      "description": "Nyaralóvilla három családnak a Pelješacon: három apartman külön bejárattal, hat hálószoba 12 vendégnek, közös konyha és privát fűtött medence.",
       "heading": "SZÁLLÁS",
       "subtitle": "Három különálló apartman · közös konyha · fűtött medence",
       "imgAlt": "A Villa Dvori szállása"
@@ -215,8 +237,8 @@
       "imgAlt": "A Villa Dvori medencéje és mediterrán kertje"
     },
     "guide": {
-      "title": "Útikalauz: autóval a Pelješacra | Villa Dvori, Horvátország",
-      "description": "Autóval a Villa Dvoriba a Pelješacon: a Pelješaci híd, a Ploče–Trpanj komp, távolságok Közép-Európából, matricák és útdíj, mikor érdemes jönni és a közeli strandok.",
+      "title": "Pelješac autóval, és mikor érdemes jönni | Villa Dvori",
+      "description": "Autóval a Pelješacra: a híd, a Ploče–Trpanj komp, távolságok és útdíj. Mikor érdemes jönni: a tenger hőmérséklete, június és szeptember, strandok, túrázás és bor.",
       "heading": "ÚTIKALAUZ",
       "subtitle": "Autóval a Pelješacra, strandok és gyakorlati tippek",
       "imgAlt": "A podobučei öböl a Pelješac-félszigeten"
@@ -433,7 +455,30 @@
           }
         ]
       }
-    ]
+    ],
+    "season": {
+      "heading": "PELJEŠAC JÚNIUSBAN ÉS SZEPTEMBERBEN",
+      "intro": "Ha nem kötődnek az iskolai szünethez, a június és a szeptember jó időszak a Pelješacra: elég meleg van a fürdéshez, és nyugodtabb, mint júliusban és augusztusban.",
+      "items": [
+        {
+          "title": "Időjárás",
+          "text": "Napközben általában 25 °C körül van. Júniusban a leghosszabbak a nappalok. Szeptemberben a tenger még őrzi a nyár melegét, de az eső valamivel valószínűbb."
+        },
+        {
+          "title": "Túrázás",
+          "text": "A Sveti Ilija (961 m), a Pelješac legmagasabb csúcsa, Orebić fölé emelkedik. Az út felfelé hosszú, és a nyári hőségen kívül kellemesebb. Vigyenek magukkal elég vizet."
+        },
+        {
+          "title": "Bor",
+          "text": "Szeptemberben szüret van a Dingač és a Postup szőlőiben. A Potomje környéki családi pincék autóval körülbelül 25 percre vannak."
+        },
+        {
+          "title": "Kinek ajánljuk",
+          "text": "Baráti társaságoknak, óvodás korú gyerekekkel utazó családoknak és mindenkinek, aki a sétákat és kirándulásokat jobban szereti a nyári tömegnél."
+        }
+      ]
+    },
+    "seasonLink": "Szabad hetek megtekintése és ajánlatkérés"
   },
   "privacy": {
     "link": "Adatvédelem",

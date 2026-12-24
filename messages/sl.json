@@ -39,6 +39,28 @@
     "values": {
       "minStay": "7 noči",
       "arrival": "Sobota"
+    },
+    "families": {
+      "heading": "VILA ZA TRI DRUŽINE",
+      "intro": "Vsaka družina ima svoja vhodna vrata, vsi pa se srečajo ob bazenu in za mizo. Takole si vilo deli do 12 gostov.",
+      "items": [
+        {
+          "title": "Kdo kje spi",
+          "text": "Vsak od treh apartmajev ima eno spalnico z zakonsko posteljo in eno z dvema enojnima posteljama, zato ima štiričlanska družina apartma samo zase."
+        },
+        {
+          "title": "Ločeni vhodi",
+          "text": "Vsak apartma ima svoj vhod, dnevno sobo in kopalnico. Otroci gredo lahko prej spat, odrasli pa ostanejo na terasi."
+        },
+        {
+          "title": "Skupno kuhanje in obroki",
+          "text": "Tudi skupna kuhinja ima svoj vhod, zato nihče ne hodi skozi tuj apartma. Jeste lahko notri ob kaminu ali zunaj, kjer sta dve mizi in žar."
+        },
+        {
+          "title": "Dve družini ali prijatelji",
+          "text": "Ni treba, da vas je 12. Tudi dve družini ali skupina prijateljev imajo celotno vilo, bazen in vrt samo zase."
+        }
+      ]
     }
   },
   "location": {
@@ -201,8 +223,8 @@
       "subtitle": "Veselimo se vašega obiska"
     },
     "accommodation": {
-      "title": "Nastanitev | Villa Dvori — Pelješac, Hrvaška",
-      "description": "Spoznajte nastanitev v Villi Dvori — tri neodvisne enote, vsaka z dvema spalnicama in zasebno kopalnico, za do 12 gostov v Podobuču, Pelješac.",
+      "title": "Vila za 3 družine in 12 oseb | Villa Dvori, Hrvaška",
+      "description": "Počitniška vila za tri družine na Pelješcu: trije apartmaji z ločenimi vhodi, šest spalnic za 12 gostov, skupna kuhinja in zasebni ogrevani bazen.",
       "heading": "NASTANITEV",
       "subtitle": "Tri zasebna stanovanja · skupna kuhinja · ogrevan bazen",
       "imgAlt": "Nastanitev Ville Dvori"
@@ -215,8 +237,8 @@
       "imgAlt": "Bazen in vrt Villa Dvori"
     },
     "guide": {
-      "title": "Vodnik: z avtom na Pelješac | Villa Dvori, Hrvaška",
-      "description": "Kako z avtom do Ville Dvori na Pelješcu: Pelješki most, trajekt Ploče–Trpanj, razdalje iz srednje Evrope, vinjete in cestnine, kdaj priti in plaže v bližini.",
+      "title": "Pelješac z avtom in kdaj priti | Villa Dvori, Hrvaška",
+      "description": "Z avtom na Pelješac: most, trajekt Ploče–Trpanj, razdalje in cestnine. Kdaj priti: temperatura morja, kakšna sta junij in september, plaže, pohodništvo in vino.",
       "heading": "POTOVALNI VODNIK",
       "subtitle": "Z avtom na Pelješac, plaže in praktični nasveti",
       "imgAlt": "Zaliv Podobuče na polotoku Pelješac"
@@ -433,7 +455,30 @@
           }
         ]
       }
-    ]
+    ],
+    "season": {
+      "heading": "PELJEŠAC JUNIJA IN SEPTEMBRA",
+      "intro": "Če niste vezani na šolske počitnice, sta junij in september dober čas za Pelješac: dovolj toplo je za kopanje in mirneje kot julija in avgusta.",
+      "items": [
+        {
+          "title": "Vreme",
+          "text": "Čez dan je običajno okoli 25 °C. Junija so dnevi najdaljši. Septembra je morje še toplo od poletja, dež pa je nekoliko verjetnejši."
+        },
+        {
+          "title": "Pohodništvo",
+          "text": "Sveti Ilija (961 m), najvišji vrh Pelješca, se dviga nad Orebićem. Vzpon je dolg in prijetnejši zunaj poletne vročine. S seboj vzemite dovolj vode."
+        },
+        {
+          "title": "Vino",
+          "text": "Septembra je v vinogradih Dingač in Postup čas trgatve. Družinske kleti v okolici Potomja so oddaljene približno 25 minut z avtom."
+        },
+        {
+          "title": "Komu ustreza",
+          "text": "Skupinam prijateljev, družinam s predšolskimi otroki in vsem, ki so jim sprehodi in izleti ljubši od poletne gneče."
+        }
+      ]
+    },
+    "seasonLink": "Oglejte si proste tedne in povprašajte za ponudbo"
   },
   "privacy": {
     "link": "Zasebnost",

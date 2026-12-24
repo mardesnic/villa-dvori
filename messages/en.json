@@ -39,6 +39,28 @@
     "values": {
       "minStay": "7 nights",
       "arrival": "Saturday"
+    },
+    "families": {
+      "heading": "A VILLA FOR THREE FAMILIES",
+      "intro": "Each family has its own front door, and everyone meets at the pool and at the table. This is how up to 12 guests share the villa.",
+      "items": [
+        {
+          "title": "Who sleeps where",
+          "text": "Each of the three apartments has one double bedroom and one bedroom with two single beds, so a family of four has an apartment of its own."
+        },
+        {
+          "title": "Separate entrances",
+          "text": "Every apartment has its own entrance, living room and bathroom. The children can go to bed early while the adults stay out on the terrace."
+        },
+        {
+          "title": "Cooking and eating together",
+          "text": "The shared kitchen also has its own entrance, so nobody walks through someone else’s apartment. You can eat indoors by the fireplace or outside, where there are two dining tables and a barbecue."
+        },
+        {
+          "title": "Two families or friends",
+          "text": "You do not have to be 12. Two families or a group of friends also have the whole villa, the pool and the garden to themselves."
+        }
+      ]
     }
   },
   "location": {
@@ -201,8 +223,8 @@
       "subtitle": "We look forward to hosting you"
     },
     "accommodation": {
-      "title": "Accommodation | Villa Dvori — Pelješac, Croatia",
-      "description": "Explore the accommodation at Villa Dvori — three independent apartments, each with two bedrooms and a private bathroom, sleeping up to 12 guests in Podobuče, Pelješac.",
+      "title": "Croatia Villa for 3 Families, 12 Guests | Villa Dvori, Pelješac",
+      "description": "A holiday villa for three families on Pelješac: three apartments with separate entrances, six bedrooms for 12 guests, a shared kitchen and a private heated pool.",
       "heading": "ACCOMMODATION",
       "subtitle": "Three private apartments · a shared kitchen · a heated pool",
       "imgAlt": "Villa Dvori accommodation"
@@ -215,8 +237,8 @@
       "imgAlt": "Villa Dvori pool and garden"
     },
     "guide": {
-      "title": "Travel Guide: Driving to Pelješac | Villa Dvori, Croatia",
-      "description": "How to drive to Villa Dvori on Pelješac: the Pelješac Bridge, the Ploče–Trpanj ferry, distances from Central Europe, vignettes and tolls, when to come and nearby beaches.",
+      "title": "Pelješac by Car and When to Visit | Villa Dvori, Croatia",
+      "description": "Driving to Pelješac: the bridge, the Ploče–Trpanj ferry, distances and tolls. When to visit: sea temperature, what June and September are like, beaches, hiking and wine.",
       "heading": "TRAVEL GUIDE",
       "subtitle": "By car to Pelješac, beaches and practical tips",
       "imgAlt": "Podobuče bay on the Pelješac peninsula"
@@ -433,7 +455,30 @@
           }
         ]
       }
-    ]
+    ],
+    "season": {
+      "heading": "PELJEŠAC IN JUNE AND SEPTEMBER",
+      "intro": "If you are not tied to the school holidays, June and September are a good time for Pelješac: warm enough to swim, and quieter than July and August.",
+      "items": [
+        {
+          "title": "Weather",
+          "text": "Daytime temperatures are usually around 25 °C. In June the days are longest. In September the sea is still warm from the summer, but rain is a little more likely."
+        },
+        {
+          "title": "Hiking",
+          "text": "Sveti Ilija (961 m), the highest peak on Pelješac, rises above Orebić. The climb is long and more pleasant outside the summer heat. Take plenty of water."
+        },
+        {
+          "title": "Wine",
+          "text": "September is harvest time in the Dingač and Postup vineyards. The family cellars around Potomje are about 25 minutes by car."
+        },
+        {
+          "title": "Who it suits",
+          "text": "Groups of friends, families with preschool children and anyone who prefers walks and trips to the summer crowds."
+        }
+      ]
+    },
+    "seasonLink": "See the free weeks and ask for an offer"
   },
   "privacy": {
     "link": "Privacy",

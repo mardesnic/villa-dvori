@@ -3,6 +3,9 @@ import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import LanguageSuggest from '@/components/LanguageSuggest';
 import ContactSection from '@/components/ContactSection';
+import InfoItemsSection, {
+  type InfoItems,
+} from '@/components/InfoItemsSection';
 
 interface Props {
   imgAlt: string;
@@ -87,7 +90,7 @@ export default async function GuidePageContent({
 
       <section style={{ background: '#fff' }}>
         <div className='container py-5'>
-          <div className='row g-5 justify-content-center'>
+          <div className='row gy-5 gx-lg-5 justify-content-center'>
             {sections.map(({ heading, note, items }) => (
               <div key={heading} className='col-12 col-lg-5'>
                 <h2
@@ -124,6 +127,14 @@ export default async function GuidePageContent({
           </p>
         </div>
       </section>
+
+      <InfoItemsSection {...(t.raw('season') as InfoItems)}>
+        <p className='text-center mt-5 mb-0'>
+          <Link href='/contact' style={{ color: '#555' }}>
+            {t('seasonLink')}
+          </Link>
+        </p>
+      </InfoItemsSection>
 
       <ContactSection />
     </main>

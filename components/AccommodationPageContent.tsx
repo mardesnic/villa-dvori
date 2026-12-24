@@ -1,8 +1,10 @@
 import Image from 'next/image';
+import { getTranslations } from 'next-intl/server';
 import LanguageSuggest from '@/components/LanguageSuggest';
 import AccommodationSection from '@/components/AccommodationSection';
 import SpaceSection from '@/components/SpaceSection';
 import ContactSection from '@/components/ContactSection';
+import InfoItemsSection, { type InfoItems } from '@/components/InfoItemsSection';
 
 interface Props {
   imgAlt: string;
@@ -10,7 +12,9 @@ interface Props {
   subtitle: string;
 }
 
-export default function AccommodationPageContent({ imgAlt, heading, subtitle }: Props) {
+export default async function AccommodationPageContent({ imgAlt, heading, subtitle }: Props) {
+  const t = await getTranslations('accommodation');
+
   return (
     <main style={{ paddingTop: 56 }}>
       <div style={{ position: 'relative', height: 320, overflow: 'hidden' }}>
@@ -63,6 +67,7 @@ export default function AccommodationPageContent({ imgAlt, heading, subtitle }: 
       </div>
 
       <AccommodationSection />
+      <InfoItemsSection {...(t.raw('families') as InfoItems)} />
       <SpaceSection />
       <ContactSection />
     </main>

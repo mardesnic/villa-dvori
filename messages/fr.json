@@ -39,6 +39,28 @@
     "values": {
       "minStay": "7 nuits",
       "arrival": "Samedi"
+    },
+    "families": {
+      "heading": "UNE VILLA POUR TROIS FAMILLES",
+      "intro": "Chaque famille a sa propre porte d'entrée, et tout le monde se retrouve à la piscine et à table. Voici comment 12 personnes au maximum se partagent la villa.",
+      "items": [
+        {
+          "title": "Qui dort où",
+          "text": "Chacun des trois appartements a une chambre avec un lit double et une chambre avec deux lits simples : une famille de quatre a donc un appartement à elle."
+        },
+        {
+          "title": "Entrées séparées",
+          "text": "Chaque appartement a son entrée, son séjour et sa salle de bain. Les enfants peuvent se coucher tôt pendant que les adultes restent sur la terrasse."
+        },
+        {
+          "title": "Cuisiner et manger ensemble",
+          "text": "La cuisine commune a elle aussi sa propre entrée : personne ne traverse l'appartement des autres. On mange à l'intérieur près de la cheminée ou dehors, où se trouvent deux tables et un barbecue."
+        },
+        {
+          "title": "Deux familles ou des amis",
+          "text": "Inutile d'être 12. Deux familles ou un groupe d'amis ont aussi toute la villa, la piscine et le jardin pour eux."
+        }
+      ]
     }
   },
   "location": {
@@ -201,8 +223,8 @@
       "subtitle": "Au plaisir de vous accueillir chez nous"
     },
     "accommodation": {
-      "title": "Hébergement | Villa Dvori — Pelješac, Croatie",
-      "description": "Découvrez l'hébergement de la Villa Dvori — trois appartements indépendants, chacun avec deux chambres et une salle de bain privée, pour accueillir jusqu'à 12 personnes à Podobuče, Pelješac.",
+      "title": "Villa pour 3 familles, 12 personnes | Villa Dvori, Croatie",
+      "description": "Une villa de vacances pour trois familles à Pelješac : trois appartements avec entrées séparées, six chambres pour 12 personnes, cuisine commune et piscine privée chauffée.",
       "heading": "HÉBERGEMENT",
       "subtitle": "Trois appartements privés · cuisine partagée · piscine chauffée",
       "imgAlt": "Hébergement de la Villa Dvori"
@@ -215,8 +237,8 @@
       "imgAlt": "Piscine et jardin de la Villa Dvori"
     },
     "guide": {
-      "title": "Guide : venir en voiture à Pelješac | Villa Dvori, Croatie",
-      "description": "Venir en voiture à la Villa Dvori sur Pelješac : le pont de Pelješac, le ferry Ploče–Trpanj, les distances depuis l’Europe centrale, vignettes et péages, la meilleure période et les plages.",
+      "title": "Pelješac en voiture et quand venir | Villa Dvori, Croatie",
+      "description": "Venir en voiture à Pelješac : le pont, le ferry Ploče–Trpanj, distances et péages. Quand venir : température de la mer, juin et septembre, plages, randonnée et vin.",
       "heading": "GUIDE DE VOYAGE",
       "subtitle": "En voiture à Pelješac, plages et conseils pratiques",
       "imgAlt": "La baie de Podobuče sur la péninsule de Pelješac"
@@ -433,7 +455,30 @@
           }
         ]
       }
-    ]
+    ],
+    "season": {
+      "heading": "PELJEŠAC EN JUIN ET EN SEPTEMBRE",
+      "intro": "Si vous ne dépendez pas des vacances scolaires, juin et septembre sont une bonne période pour Pelješac : il fait assez chaud pour se baigner et c'est plus calme qu'en juillet et août.",
+      "items": [
+        {
+          "title": "Météo",
+          "text": "En journée, il fait généralement autour de 25 °C. En juin, les jours sont les plus longs. En septembre, la mer garde la chaleur de l'été, mais la pluie est un peu plus probable."
+        },
+        {
+          "title": "Randonnée",
+          "text": "Le Sveti Ilija (961 m), point culminant de Pelješac, domine Orebić. La montée est longue et plus agréable en dehors des grandes chaleurs. Emportez beaucoup d'eau."
+        },
+        {
+          "title": "Vin",
+          "text": "En septembre, c'est le temps des vendanges dans les vignobles de Dingač et de Postup. Les caves familiales autour de Potomje sont à environ 25 minutes en voiture."
+        },
+        {
+          "title": "Pour qui",
+          "text": "Pour les groupes d'amis, les familles avec de jeunes enfants non scolarisés et tous ceux qui préfèrent les balades et les excursions à la foule de l'été."
+        }
+      ]
+    },
+    "seasonLink": "Voir les semaines libres et demander une offre"
   },
   "privacy": {
     "link": "Confidentialité",

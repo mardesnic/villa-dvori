@@ -39,6 +39,28 @@
     "values": {
       "minStay": "7 nocy",
       "arrival": "Sobota"
+    },
+    "families": {
+      "heading": "WILLA DLA TRZECH RODZIN",
+      "intro": "Każda rodzina ma własne drzwi wejściowe, a wszyscy spotykają się przy basenie i przy stole. Tak do 12 gości dzieli się willą.",
+      "items": [
+        {
+          "title": "Kto gdzie śpi",
+          "text": "W każdym z trzech apartamentów jest jedna sypialnia z łóżkiem podwójnym i jedna z dwoma łóżkami pojedynczymi, więc czteroosobowa rodzina ma apartament tylko dla siebie."
+        },
+        {
+          "title": "Osobne wejścia",
+          "text": "Każdy apartament ma własne wejście, salon i łazienkę. Dzieci mogą wcześniej iść spać, a dorośli zostać na tarasie."
+        },
+        {
+          "title": "Wspólne gotowanie i posiłki",
+          "text": "Wspólna kuchnia też ma osobne wejście, więc nikt nie przechodzi przez cudzy apartament. Jeść można w środku przy kominku albo na zewnątrz, gdzie są dwa stoły i grill."
+        },
+        {
+          "title": "Dwie rodziny lub przyjaciele",
+          "text": "Nie musi Was być dwanaścioro. Dwie rodziny lub grupa przyjaciół też mają całą willę, basen i ogród tylko dla siebie."
+        }
+      ]
     }
   },
   "location": {
@@ -201,8 +223,8 @@
       "subtitle": "Czekamy na Twój przyjazd"
     },
     "accommodation": {
-      "title": "Zakwaterowanie | Villa Dvori — Pelješac, Chorwacja",
-      "description": "Poznaj zakwaterowanie w Villi Dvori — trzy niezależne apartamenty, każdy z dwiema sypialniami i prywatną łazienką, dla maksymalnie 12 gości w Podobuče, Pelješac.",
+      "title": "Willa dla 3 rodzin, 12 osób z basenem | Villa Dvori, Chorwacja",
+      "description": "Willa wakacyjna dla trzech rodzin na półwyspie Pelješac: trzy apartamenty z osobnymi wejściami, sześć sypialni dla 12 osób, wspólna kuchnia i prywatny podgrzewany basen.",
       "heading": "ZAKWATEROWANIE",
       "subtitle": "Trzy prywatne apartamenty · wspólna kuchnia · podgrzewany basen",
       "imgAlt": "Zakwaterowanie w Villi Dvori"
@@ -215,8 +237,8 @@
       "imgAlt": "Basen i ogród Villa Dvori"
     },
     "guide": {
-      "title": "Przewodnik: samochodem na Pelješac | Villa Dvori, Chorwacja",
-      "description": "Jak dojechać samochodem do Villa Dvori na Pelješcu: most Pelješki, prom Ploče–Trpanj, odległości z Polski i Europy, winiety i opłaty, kiedy przyjechać i plaże w okolicy.",
+      "title": "Pelješac: dojazd samochodem i kiedy jechać | Villa Dvori",
+      "description": "Samochodem na Pelješac: most, prom Ploče–Trpanj, odległości i opłaty. Kiedy jechać: temperatura morza, czerwiec i wrzesień, plaże, piesze wycieczki i wino.",
       "heading": "PRZEWODNIK",
       "subtitle": "Samochodem na Pelješac, plaże i praktyczne wskazówki",
       "imgAlt": "Zatoka Podobuče na półwyspie Pelješac"
@@ -433,7 +455,30 @@
           }
         ]
       }
-    ]
+    ],
+    "season": {
+      "heading": "PELJEŠAC W CZERWCU I WE WRZEŚNIU",
+      "intro": "Jeśli nie ograniczają Was wakacje szkolne, czerwiec i wrzesień to dobry czas na Pelješac: jest wystarczająco ciepło na kąpiel i spokojniej niż w lipcu i sierpniu.",
+      "items": [
+        {
+          "title": "Pogoda",
+          "text": "W dzień jest zwykle około 25 °C. W czerwcu dni są najdłuższe. We wrześniu morze jest jeszcze ciepłe po lecie, ale deszcz jest trochę bardziej prawdopodobny."
+        },
+        {
+          "title": "Piesze wycieczki",
+          "text": "Sveti Ilija (961 m), najwyższy szczyt półwyspu, wznosi się nad Orebiciem. Podejście jest długie i przyjemniejsze poza letnimi upałami. Zabierzcie dużo wody."
+        },
+        {
+          "title": "Wino",
+          "text": "We wrześniu w winnicach Dingač i Postup trwa winobranie. Rodzinne piwnice w okolicy Potomje są około 25 minut jazdy samochodem."
+        },
+        {
+          "title": "Dla kogo",
+          "text": "Dla grup przyjaciół, rodzin z dziećmi w wieku przedszkolnym i wszystkich, którzy wolą spacery i wycieczki od letnich tłumów."
+        }
+      ]
+    },
+    "seasonLink": "Zobacz wolne tygodnie i zapytaj o ofertę"
   },
   "privacy": {
     "link": "Prywatność",
